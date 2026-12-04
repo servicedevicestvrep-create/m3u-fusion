@@ -1,0 +1,768 @@
+{
+  "name": "Mexico VPN",
+  "image": "",
+  "author": "",
+  "url": "",
+  "info": "",
+  "groups": [
+    {
+      "name": "Canales Locales MX",
+      "image": "https://i.ibb.co/zHbSCLdT/mx.png",
+      "url": "https://azzplay.pages.dev/paises/mexico_locales.w3u"
+    },
+    {
+      "name": "CableCanales",
+      "stations": [
+        {
+          "name": "USA MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(usamexico)/variant.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "VIDEO ROLA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(videorolahd)/variant.mpd",
+          "image": "https://i.postimg.cc/B6mP5v1C/video-rola.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "EXA TV",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(13c8fed2-46b8-3bfb-90ae-34f938ae4b98)/variant.mpd",
+          "image": "https://i.postimg.cc/x1VDR3Q6/exa-tv.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HTV",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(htv)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/104/CH_LOGO/800/542/0/0/4926258407115.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "SHOW BUSINESS TV",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(showbusinesstvhd)/variant.mpd",
+          "image": "https://i.postimg.cc/8CSZQjxH/show-business-tv.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "KANAL D DRAMA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(kanalddrama)/variant.mpd",
+          "image": "https://i.ibb.co/4FhKdh9/vive-kanal-d-drama.jpg",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TNT NOVELAS OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tntnovelashd)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/114/CH_LOGO/800/542/0/0/98175226078201.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "PASIONES",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(pasioneshd)/variant.mpd",
+          "image": "https://i.postimg.cc/fW0mKH04/pasiones.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CORAZÓN",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(aztecacorazon)/variant.mpd",
+          "image": "https://i.ibb.co/8xN76pJ/TV-Azteca-Corazn.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "NOVELÍSIMA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(novelisima)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/2484/CH_LOGO/800/542/0/0/68355397076898.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "VE PLUS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(veplus)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/1761/CH_LOGO/800/542/0/0/2565660807177.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CLIC",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(aztecaclichd)/variant.mpd",
+          "image": "https://i.postimg.cc/FKzHx3ZB/Azteca-Clic.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TNT SERIES OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tntseries)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/117/CH_LOGO/800/542/0/0/68097404073421.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "USA México OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(usamexico)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/488/CH_LOGO/800/542/0/0/81694330078327.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ADULT SWIM OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(adultswim)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/118/CH_LOGO/800/542/0/0/32013737078382.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "AZTECA DEPORTES NETWORK",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(aztecadeporteshd)/variant.mpd",
+          "image": "https://i.ibb.co/pLzvPJ3/aztecadeportes.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "AYM SPORTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(aymsports)/variant.mpd",
+          "image": "https://i.postimg.cc/W4LJJq48/aym-sports.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TVC DEPORTES",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tvcdeportes)/variant.mpd",
+          "image": "https://i.postimg.cc/fycyXBf4/tvc-deportes.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "GINX ESPORTS TV",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(ginxesportstvhd)/variant.mpd",
+          "image": "https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/6065f675b5e4ea52f80b73de_ginx.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FIGHT BOX HD",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(fightboxhd)/variant.mpd",
+          "image": "https://spiintl.com/data/files/zdjecie/c0/de/c0de4296cb6087762e595bb1387ddf8852d9ecbde582e0e35c7e4af1bfc5e342.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FAST&FUN BOX HD",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(fastandfunhd)/variant.mpd",
+          "image": "https://spiintl.com/data/files/zdjecie/8c/56/8c56d85b6be673fc6e0aa365cb321983ec4ea990edf333923b864bc71f07d447.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "GAMETOON HD",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(gametoon)/variant.mpd",
+          "image": "http://gametoon.com/images/logo.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CLARO SPORTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(clarosports)/variant.mpd",
+          "image": "https://i.postimg.cc/gJ2Phcpd/claro-sports-1.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TYC SPORTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tycsports)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/1981/CH_LOGO/800/542/0/0/28233186072861.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(espn)/manifest.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/21/CH_LOGO/800/542/0/0/25899985073189.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN 2 OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(espn_2)/manifest.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/84/CH_LOGO/800/542/0/0/32397574073429.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN 3 OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(espn_3)/manifest.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/85/CH_LOGO/800/542/0/0/85904894074972.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN 4 OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(espn_extra)/manifest.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/83/CH_LOGO/800/542/0/0/16514023071132.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FOX SPORTS PREMIUM OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(foxsportsprhd)/variant.mpd",
+          "image": "https://i.postimg.cc/Z5mtsW2k/fsp.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FOX SPORTS OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(foxsportshd)/variant.mpd",
+          "image": "https://i.postimg.cc/dt8gCq15/fs-mx.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FOX SPORTS 2 OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(foxsports2hd)/variant.mpd",
+          "image": "https://i.postimg.cc/XqgcVDjk/fs2-mx.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FOX SPORTS 3 OP2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(foxsports3hd)/variant.mpd",
+          "image": "https://i.postimg.cc/MKTjMGdS/fs3-mx.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "🇲🇽 MX  🌍TV INTERNACIONAL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(aztecainternacionalhd)/variant.mpd",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "MVSTV",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(mvshd)/variant.mpd",
+          "image": "https://i.postimg.cc/ncDfBwys/mvstv.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "Canal 6",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(multimediosplus)/variant.mpd",
+          "image": "https://i.postimg.cc/jq6zDXJf/canal6.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FIX&FOXI",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(fixandfoxihd)/variant.mpd",
+          "image": "https://i.postimg.cc/0QQLQtGy/fixandfoxi.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "DHE",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(dnehd)/variant.mpd",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/63/CH_LOGO/800/542/0/0/76775190072352.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "MULTIPREMIER",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(526dd1aa-3af4-bca0-f021-f48180f1974a)/manifest.mpd",
+          "image": "https://i.ibb.co/nBtJNY3/multipremier.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "MULTICINEMA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(6f29f4bb-a84c-6924-9782-a5647d2146a0)/manifest.mpd",
+          "image": "https://i.postimg.cc/Wb2GbNVm/multicinema.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "Claro Cinema",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(clarocinemahd)/variant.mpd",
+          "image": "https://i.ibb.co/HGk3MYp/clarocinema.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "Cinema",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(aztecacinemahd)/variant.mpd",
+          "image": "https://i.postimg.cc/t4TyN6Zf/az-cinema.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "Cine Latino",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(b4540d49-0e51-9219-ced1-8624e83e6bf3)/manifest.mpd",
+          "image": "https://i.ibb.co/1M0Jbv5/ar-cine-latino.png",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "COMEDY CENTRAL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(50dd60bc-94f1-a686-3a3f-a093154f9229)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CINELATINO",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(b4540d49-0e51-9219-ced1-8624e83e6bf3)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "EXA TV",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(13c8fed2-46b8-3bfb-90ae-34f938ae4b98)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "MC",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(6f29f4bb-a84c-6924-9782-a5647d2146a0)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "MILENIO HD",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(mileniohd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "MTV",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(83640aad-3943-f226-67b6-94086f915fd5)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "MC MULTIPREMIER",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(526dd1aa-3af4-bca0-f021-f48180f1974a)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "MVS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(mvshd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ANTENA3",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(f20abae4-d469-344f-5bb4-4fc88c1d683b)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HOLA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(93b5438f-d00d-3a75-e257-95bdb326e721)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HBO XTREME MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(c0d08eba-2d62-97ad-fbc6-821201567186)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HBO POP MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(d46beb3e-6178-5996-6106-413fbc44e12f)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HBO MUNDI MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(8bd5b62b-fad1-7abc-2cec-cb781f5f5f20)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HBO SIGNATURE MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(fdde0576-5d28-3fd0-68f9-71719e2cccfe)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HBO PLUS MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(e8dd8035-5c7e-f820-eec5-65a93cc4b912)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HBO FAMILY MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(462e4822-6eac-91a1-f974-311a8ed1b829)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HBO 2 MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(59866a3c-83ad-17d1-3025-d9f794babca9)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HBO HD MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(a4bb2449-4f30-142f-1e65-d757b3d53b78)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "BABYFIRST",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(648fabb8-962b-0e85-93d5-44d56a12851e)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "Nickelodeon",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(Nickelodeon)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "NICK JR",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(nickjrhd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "AMC",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(amc)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ANIMAL PLANET",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(animalplanethd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CARTOON NETWORK",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(cartoonnetworks)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CINEMAX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(cinemax)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CNN",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(cnn)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "DISCOVERY CHANNEL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(discoverychannelhd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "DISCOVERY H&H",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(discoveryhomeandhealthhd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "Investigation Discovery",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(investigationdiscoveryhd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "DISCOVERY TURBO",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(discoveryturbohd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN 2 MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(espn_2)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN 3 MX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(espn_3)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN EXTRA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(espn_extra)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FX",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(fx)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HISTORY",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(history)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "E!",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(e_entertainment_hd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(espn)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FILM & ARTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(film_and_arts)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TNT",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tnt)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "SPACE",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(space)/variant.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TNT SERIES",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tntseries)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "STAR CHANNEL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(start_channel)/variant.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "STUDIO UNIVERSAL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(studio_universal)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "LIFETIME",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(lifetimehd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TLC",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tlchd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "EL GOURMET",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(e_gourment)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "EUROPA EUROPA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(europa_europa)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "UNIVERSAL CHANNEL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(universal_channel)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "SONY",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(sony)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "WARNER CHANNEL",
+          "url": "https://live1-ott.izzigo.tv/13/out/u/dash/GOLDEN-EDGE-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "UNIVERSAL PREMIERE",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(UniversalPremiereWest)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "UNIVERSAL CINEMA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(UniversalCinemaWest)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "UNIVERSAL CRIME",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(UniversalCrime)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "UNIVERSAL REALITY",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(UniversalReality)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "UNIVERSAL COMEDY",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(universalcomedy)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "OUTDOOR CHANNEL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(outdoor)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "HTV",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(htv)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "GOLF CHANNEL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(golflatin)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "AYM SPORTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(aymsports)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "DISCOVERY KIDS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(discoverykids)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TELEFORMULA",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(teleformula)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "A3 SERIES",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(a3series)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "PX SPORTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(pxsports)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TRACE SPORTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tracesports)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "GAMETOON",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(gametoon)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CLARO SPORTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(clarosports)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TYC SPORTS INT",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tycsports)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FAST AND FUN HD",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(fastandfunhd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "FIGHTBOX HD",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(fightboxhd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TVC DEPORTES",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(tvcdeportes)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "GINXSPORTS",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(ginxesportstvhd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "H2",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(history2hd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "A&E",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(aehd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CARTOONITO",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(cartoonitohd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "CNN INTERNATIONAL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(cnninternacional)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        },
+        {
+          "name": "TELEMUNDO INTERNACIONAL",
+          "url": "https://dish.akamaized.net/Content/DASH/Live/channel(telemundohd)/manifest.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RbvVgvIg9Dj4lkUNgwaj8g\",\"k\":\"WCxrp/ZLvA8tkcawwmV2DA\"}],\"type\":\"temporary\"}"
+        }
+      ]
+    }
+  ]
+}

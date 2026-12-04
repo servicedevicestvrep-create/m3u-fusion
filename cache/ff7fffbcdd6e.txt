@@ -1,0 +1,1149 @@
+{
+  "name": "Mexico NO requiere VPN",
+  "image": "https://images.icon-icons.com/2088/PNG/96/mx_icon_128060.png",
+  "author": "TVLIBRE",
+  "url": "",
+  "info": "",
+  "groups": [
+    {
+      "name": "🌎 INTERNACIONAL",
+      "stations": [
+        {
+          "name": "TVE",
+          "image": "https://i.postimg.cc/sx9zMMSL/tve-2026.png",
+          "url": "https://aca-live4-ott.izzigo.tv/15/out/u/dash/TVE-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"6ca/+bcUGh4okGGoM0w0yw\",\"k\":\"xkT1eyU8moHXI/4lLFMHmg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://webclient.ctcplus.com.ar/"
+          }
+        },
+        {
+          "name": "France 24 Español",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/1813/CH_LOGO/400/400/0/0/85662193074124.png",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/FRANCE-24-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"YZgVMap8QOz9BxZvb4fQmw\",\"k\":\"a5DLB2zpGinaHhl6i2mV3Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "BBC NEWS",
+          "image": "https://i.ibb.co/g7qY9zb/BBC-World-News-2022-Boxed-svg.png",
+          "url": "https://aca-live4-ott.izzigo.tv/15/out/u/dash/BBC-NEWS-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"8lTfhijZqlSegoDfjoRIFw\",\"k\":\"L01PCc7jFIJPpwLlpZpDzw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky One",
+          "image": "https://i.postimg.cc/tg23Y682/sky-one.png",
+          "url": "https://aca-live4-ott.izzigo.tv/6/out/u/dash/SKY-ONE-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"S2a/tT5ZgKgqECKkWEEOFw\",\"k\":\"iDjnrWG/5Cn2uBATB40w0Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "⚽ DEPORTES",
+      "stations": [
+        {
+          "name": "ESPN MX",
+          "image": "https://i.postimg.cc/TPKcqwGz/espn.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/ESPN-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"OLY/mqp7fHqCLI4UyKchLg\",\"k\":\"1rH0WlnS2sGnMMf1bHSXGg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "ESPN 2 MX",
+          "image": "https://i.postimg.cc/4NXb2ws3/espn-2.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/ESPN-2-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"pJEUlX0VXKyy4CevFEULlA\",\"k\":\"D+1lmah0CHminxpJ7G1IKg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "ESPN 3 MX",
+          "image": "https://i.postimg.cc/hGQ9Q51B/espn-3.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/ESPN-3-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3DwaCD6uWTYxtbUBni77eA\",\"k\":\"aGk/tm3DHKhk2FTNF2xExg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "ESPN 4 MX",
+          "image": "https://i.postimg.cc/d36dKPw6/espn-4.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/ESPN-EXTRA-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"obgJm2Ryarx3I+F4KbQ6VQ\",\"k\":\"kIqT/kGs8HU4yIwbMCd2Vg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "TNT",
+          "image": "https://i.postimg.cc/5NP3RrN2/tnt.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/TNT-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3KhZfxL41pKLVcEpHHuzAA\",\"k\":\"Nsiz9R1HS5Xwra1wiZND4Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "SPACE",
+          "image": "https://i.postimg.cc/yNPgTC2x/space-hd.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/SPACE-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"z/Y2oGNPRoM9DM2dUiVJkw\",\"k\":\"sx2iojNkkDs2lFVlhVbHTA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Canal 5",
+          "image": "https://i.ibb.co/V310Z0q/canal5.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/CANAL-5-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"V493wuD7ezGxZ2t1tX/pIg\",\"k\":\"bl7iZrES5YoOJ+Q4SwPtdg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "NU9VE Nacional",
+          "image": "https://i.postimg.cc/brhs1y8K/nu9ve-nacional.png",
+          "url": "https://aca-live4-ott.izzigo.tv/out/u/dash/CDMX1/NUEVE-RDF-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"prYlF8pLtZ2e8LiIYWp2Wg\",\"k\":\"8YwIC6ydB05KW2QdV2cGXw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Las Estrellas",
+          "image": "https://i.postimg.cc/Bt996SPz/las-estrellas.png",
+          "url": "https://aca-live4-ott.izzigo.tv/out/u/dash/CDMX1/LAS-ESTRELLAS-RDF-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3cmZlUHa1nn0yteLCn5CRw\",\"k\":\"upUUOStZDXwfOwwGoQ48iA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Azteca 7",
+          "image": "https://www.izzigo.tv/images/ch/18/LOGO/m/0",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/AZTECA-7-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"zo+G0vDRY4V0I3raisLoKg\",\"k\":\"ZCdy6/GDLx8vpYy36Pz9BQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "TUDN",
+          "image": "https://i.postimg.cc/gJPNzpFs/tudn.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/TUDN-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"AQ77FyQdL1DIDTylIYdw9A\",\"k\":\"7P7Cegoa1ABEiCY8M7Uenw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Sports 16",
+          "image": "https://i.postimg.cc/G2YVKzdm/sky-sport-16.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/SKY-SPORTS-16-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"y4Dh59dZjq+Ysdu+bcFO6Q\",\"k\":\"EDrlXHlIyh0VnWdDYZ0mxA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Sports 21",
+          "image": "https://i.postimg.cc/W1yjByM9/sky-sport-21.png",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/SKY-SPORTS-21-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"mZCQMjicbuQcPS8+yCn4BA\",\"k\":\"QfvFdcjvHNrB3KmQyaDfnQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Sports 24",
+          "image": "https://i.postimg.cc/zXq6wnM1/sky-sport-24.png",
+          "url": "https://aca-live4-ott.izzigo.tv/15/out/u/dash/SKY-SPORTS-24-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"2NWCPZKp75MGpMxL1jS0tA\",\"k\":\"35+9qg756QW3X0aS8hOvGQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Sports",
+          "image": "https://i.postimg.cc/yYv7PxWH/sky-sport.png",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/SKY-SPORTS-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"M1UR398NA7wG8f3q1YcLWg\",\"k\":\"GgIvszrT3k1FebBJZlUUiA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Sports F1 H265",
+          "image": "https://i.postimg.cc/851ytp78/sky-sport-f1.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/F1-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"rn8WGR4q36rNm1Nu1Yopig\",\"k\":\"MxmzylzW8K8vPUvZp2MKiw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Sports F1",
+          "image": "https://i.postimg.cc/851ytp78/sky-sport-f1.png",
+          "url": "https://vod-cua-orbit3-s1.izzigo.tv/out/u/startover/dash/F1-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"qDncWojOYtofzHungWGrwg\",\"k\":\"MKLw1ECNOKpZaPCKeEw3rQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Live Event 1",
+          "image": "https://i.postimg.cc/Nf7YBs3z/sky-sport-event-1.png",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/SKY-LIVE-EVENT-1-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"o2NqUSJ/ozjN3fWJLYpiHA\",\"k\":\"FETuPE0IvzlFS5FPeXlo6w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Live Event 2",
+          "image": "https://i.postimg.cc/6QTNrd8J/sky-sport-event-2.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/SKY-LIVE-EVENT-2-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"HSIJh7E6WUsUTRu7a+3VaA\",\"k\":\"sXeOTCIAo6iFlXUAsT9TNQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sky Live Event 4",
+          "image": "https://i.ibb.co/sJFN5k78/sky-sport-event-4.webp",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/SKY-LIVE-EVENT-4-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"qTGy6VNpX/sM/ThXPpe6Mw\",\"k\":\"Td2ZzE+xaNfw4gvooyhxAA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozila",
+            "Referer": "https://www.izzigo.tv/"
+          }
+        },
+        {
+          "name": "Sky Live Event 5",
+          "image": "https://i.ibb.co/6352xxv/sky-sport-event-5.webp",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/SKY-LIVE-EVENT-5-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"bInoTFLq4EKLfSyOiHpI7A\",\"k\":\"dYoUhPkgoPGqc+ldXyviJQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozila",
+            "Referer": "https://www.izzigo.tv/"
+          }
+        },
+        {
+          "name": "GOLF CHANNEL LATIN AMERICA",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/224/CH_LOGO/160/160/0/0/6885621707734.png",
+          "url": "https://aca-live4-ott.izzigo.tv/6/out/u/dash/GOLF-CHANNEL-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"uN95fgcbDvHxojjIrBitLQ\",\"k\":\"plvOKc9LtTkMaG6gy7vEzQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "NFL NETWORK",
+          "image": "https://i.postimg.cc/xdnppLvX/NFL.png",
+          "url": "https://aca-live4-ott.izzigo.tv/6/out/u/dash/NFL-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"sSt213aFOk8BV4aut2htOA\",\"k\":\"1pUXj0sr5MLO9TXLTKVX/w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Basket Américas",
+          "image": "https://i.postimg.cc/G2HhmWFH/basket-americas.png",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/BASKET-AMERICAS-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"M3ffmj4853NXk1Qd60lleg\",\"k\":\"31W33w9dP9s0/1aXeqcznQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Latin American Sports",
+          "image": "https://i.postimg.cc/T36wJHx3/LAS.png",
+          "url": "https://aca-live4-ott.izzigo.tv/14/out/u/dash/LATIN-AMERICAN-SPORTS-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"khO/v3wC4b6tp129OJYIpQ\",\"k\":\"qKSL1AoaYuYlioXmg6f6eA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Béisbol Latino TV",
+          "image": "https://i.postimg.cc/sxvRGbKM/beisbol-latino.png",
+          "url": "https://aca-live4-ott.izzigo.tv/14/out/u/dash/BEISBOL-LATINO-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Xb8UiIvZmnsBo8mwOGwp7Q\",\"k\":\"HuX2BCspLPs2blsuwn7PIg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Hi Sports",
+          "image": "https://i.postimg.cc/nhxDp91D/hi-sports.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/HI-SPORTS-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"8pZq1TPlKhnD3tHHueQDcA\",\"k\":\"LguyDj7bPOf8DWFrP/KHSA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "ITV Deportes",
+          "image": "https://i.postimg.cc/Pr8hcbyv/itv-deportes.png",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/ITV-DEPORTES-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"TQXFIMQOXkDdu9oEHR4oEQ\",\"k\":\"9+JI3B0ybxcsYhiVyQM4oA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "AYM SPORTS",
+          "image": "https://i.postimg.cc/282gDssm/aym-sports.png",
+          "url": "https://aca-live4-ott.izzigo.tv/14/out/u/dash/AYM-SPORTS-TV-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"EVBeSY3DVxyBjDUNNlY9+w\",\"k\":\"HcobI3me8Gzk+FGjlotzuA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Adrenalina Sports Network",
+          "image": "https://i.postimg.cc/3x24hrK1/adrenalina-sports.webp",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/ADRENALINA-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"beCma1KEAcA3jFWXEvdGQw\",\"k\":\"+aJAzqdfWFrdhAU3WtHXhw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "México Al Aire Libre",
+          "image": "https://i.postimg.cc/442NjxTV/mx-al-aire-libre.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/MEXICO-AL-AIRE-LIBRE-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"EhNLGt6eLFW+FEoSFujl+g\",\"k\":\"EMSaq9lFGMzUuMP3/Sus2w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🍿 PACK HBO I",
+      "stations": [
+        {
+          "name": "HBO",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/100/CH_LOGO/800/542/0/0/228799490721.png",
+          "url": "https://aca-live4-ott.izzigo.tv/7/out/u/dash/HBO-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Am2yipZrHQIsvqqIFuVSWw\",\"k\":\"7T+IXyiBAtneF4ve87fkUQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "HBO 2",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/101/CH_LOGO/800/542/0/0/36093751072127.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/HBO2-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"jO6TlJWIB1clprNSikFa4Q\",\"k\":\"qyv2T/OgVOVlJ7zpXJCfgg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "HBO Family",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/102/CH_LOGO/800/542/0/0/7354519807335.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/HBO-FAMILY-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Iwps+l5/1GZbFbbdzLlkWQ\",\"k\":\"k5w/Ybn7ITUY5Jwk7O6rhQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "HBO Mundi",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/107/CH_LOGO/800/542/0/0/61157416071448.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/HBO-MUNDI-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"lrI3C9zJrLbKoM/VqjXc9A\",\"k\":\"tzKgKRiqMuc55DlS23aMxg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "HBO Plus",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/124/CH_LOGO/800/542/0/0/10237380072165.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/HBO-PLUS-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"vPIbC2hd9pUQsnCfGL79Fw\",\"k\":\"GfiCFvUt4hFJzaKMMB9dlg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "HBO Pop",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/109/CH_LOGO/800/542/0/0/68908128073927.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/HBO-POP-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"BKtM79J78mNSYfpxSviD1g\",\"k\":\"WhKC7oCYJrmypWNpcHMNpg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "HBO Signature",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/49/CH_LOGO/800/542/0/0/3657655307500.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/HBO-SIGNATURE-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"y9ocs4RVjY7G/TzDhButhw\",\"k\":\"DrpZDP/FZe1I7mGXDIvy3A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "HBO Xtreme",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/108/CH_LOGO/800/542/0/0/6041444607334.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/HBO-XTREME-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"q/MEKQvsfJgucGsfrlkq6g\",\"k\":\"c+HQHMhruIwYT7yjEpKXfw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "📺 CINE & SERIES",
+      "stations": [
+        {
+          "name": "Cinecanal",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/46/CH_LOGO/800/542/0/0/53485573073445.png",
+          "url": "https://aca-live4-ott.izzigo.tv/14/out/u/dash/CINECANAL-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"XofSTte1RXaJVUj/pl6rHQ\",\"k\":\"Hl18nmckivOOSOxW0iQVBw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Cinemax",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/47/CH_LOGO/800/542/0/0/60951863073142.png",
+          "url": "https://aca-live4-ott.izzigo.tv/15/out/u/dash/CINEMAX-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"+m0bUt2YbY+qucymrbiHSw\",\"k\":\"YCIlm6ntsf5mtFB7UeHBLw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Comedy Central",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/862/CH_LOGO/400/400/0/0/33860159072069.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/COMEDY-CENTRAL-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"KmG3p5EgZKzGKgamriKsXA\",\"k\":\"W/s3TWRHA1UPBjdTK8oEkQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "AXN",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/55/CH_LOGO/800/542/0/0/77211152071862.png",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/AXN-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"l21wPLlSAqgIlyxyJUT64Q\",\"k\":\"Vid1sXBALG4jCf9pueSOgg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "FX",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/97/CH_LOGO/800/542/0/0/35224800072040.png?worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/FX-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"jOHsPiQCoXDL4Tt5zpuzDw\",\"k\":\"gv3P3jLMAmc1R+WLUOK1rg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sony Channel",
+          "image": "https://i.postimg.cc/vTK3N70T/sony-channel.png",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/SONY-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"R7jREYBHxH/515T8psmZeg\",\"k\":\"l6+Cmy3QN/uFVQuFsHV2hQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Sony Movies",
+          "image": "https://i.ibb.co/HFpZ6CC/sony-movies.png",
+          "url": "https://aca-live4-ott.izzigo.tv/14/out/u/dash/SONY-MOVIES-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"1sCypabXqnL29282BzZM6g\",\"k\":\"KXcrRQOTFG6NG1YQf1Fjog\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "SPACE",
+          "image": "https://i.postimg.cc/yNPgTC2x/space-hd.png",
+          "url": "https://aca-live4-ott.izzigo.tv/6/out/u/dash/SPACE-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"AQxFfZZ9WqLFfHJ/3dxe0w\",\"k\":\"XiFMFwUsxIQW5nb/cS4Z8w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "TNT",
+          "image": "https://i.postimg.cc/5NP3RrN2/tnt.png",
+          "url": "https://aca-live4-ott.izzigo.tv/6/out/u/dash/TNT-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"N5cdR8nmTXWEBY78/cQksw\",\"k\":\"mUTs2kjvPWMlzPiasyvvgw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "TNT Series",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/117/CH_LOGO/400/400/0/0/18783550073421.png|worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/TNT-SERIES-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"jHw8egWBKlJF1kwOztCKQQ\",\"k\":\"5WxN7fpsUfYXzHydLWH3qA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "UNIVERSAL TV",
+          "image": "https://i.postimg.cc/GpZq6zN8/universal-tv.jpg",
+          "url": "https://aca-live4-ott.izzigo.tv/7/out/u/dash/UNIVERSAL-CHANNEL-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"SiunlgFaljahbYZC32G3jA\",\"k\":\"Sl+9WC5V1gd7M7G/M5XD/w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Studio Universal",
+          "image": "https://i.ibb.co/s9JprFc/unnamed-7.jpg",
+          "url": "https://aca-live4-ott.izzigo.tv/7/out/u/dash/STUDIO-UNIVERSAL-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"buDD9kBWMpGYX+A2bc7tZQ\",\"k\":\"INz80DDEuqDgpzFhnhoBhw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Golden",
+          "image": "https://i.ibb.co/s1yPj71/worldtv2.png",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/GOLDEN-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"vA5MffsQ1IM1dXIAAYDMpQ\",\"k\":\"JHNROC/Nch8ocsS9oVxSRQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Golden Multiplex",
+          "image": "https://i.ibb.co/BTjfF3p/golden-multiplex.png",
+          "url": "https://aca-live4-ott.izzigo.tv/14/out/u/dash/GOLDEN-MULTIPLEX/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"8jYBmXvAJOqWtrnR4riz/A\",\"k\":\"Uhos/dP2SalUNCLcQfpMoA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Golden Edge",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/315/CH_LOGO/800/542/0/0/86179590071069.png",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/GOLDEN-EDGE-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"mKqQy2ILlyoNDWalHNrKVg\",\"k\":\"bovVM3g1btf1ED2R77XlTg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Golden Plus",
+          "image": "https://i.postimg.cc/J4hMqVDX/golden-plus.png",
+          "url": "https://aca-live4-ott.izzigo.tv/14/out/u/dash/GOLDEN-PLUS-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"NVWCTuagnWcaI2Lzf1o5uQ\",\"k\":\"8kDlteiifKhVDyOlU0UakA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Golden Premier",
+          "image": "https://i.ibb.co/6D60Brn/golden-premier.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/GOLDEN-PREMIER-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"NPo1yDI8Ecu4PLOBvlW9ZA\",\"k\":\"AszGrgfZl729i5eGXWm7NQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Golden Premier 2",
+          "image": "https://i.postimg.cc/DZFK4t3Q/golden-premier-2.png",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/GOLDEN-PREMIER-2HR-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"cXMkwsTmaUut2s/V+9OiDw\",\"k\":\"qsvs+38dpEGkIKWCQAEC2g\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "De Película",
+          "image": "https://i.ibb.co/DCxcBBw/DPel-cula-2021.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/DE-PELICULA-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"IIAS0VS/USjcBEM8IuAGmA\",\"k\":\"0XkTZxpxgh7X5MSTfNL7pQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "De Película Plus",
+          "image": "https://i.postimg.cc/4ddtMWbg/DPelicula-Plus.png",
+          "url": "https://aca-live4-ott.izzigo.tv/14/out/u/dash/DE-PELICULA-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"cKOrHqPEXdVw2ipmCuXu2g\",\"k\":\"Cp2w4I0Lc35qZOyu1SXUyw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "👨‍👩‍👦 INFANTILES",
+      "stations": [
+        {
+          "name": "Tooncast",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/501/CH_LOGO/800/542/0/0/5456596307880.png? worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/TOONCAST-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"XJQYxXKegiT5mUDPW2wMRQ\",\"k\":\"M2zX79HXoYKdDz0iwsjcCg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Discovery Kids",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/67/CH_LOGO/800/542/0/0/43430600073531.png? worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/DISCOVERY-KIDS-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"kgHAeTG3TDfE4wqelrZMMA\",\"k\":\"jhzk8bEYX2TkL5l0y60UQg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Disney Channel",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/50/CH_LOGO/800/542/0/0/77798092074367.png? worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/DISNEY-CHANNEL-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"8EfqGr3KbwMRdFTE3gttWw\",\"k\":\"sDjIyPEUxWiVbUKOgK441w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Disney Jr.",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/70/CH_LOGO/800/542/0/0/4140286707756.png? worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/15/out/u/dash/DISNEY-JR-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"1B0q6bDYdboS6XxaPz7sgg\",\"k\":\"OkQ4kuGtEVjG/Sv5yRRutg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "DreamWorks",
+          "image": "https://i.ibb.co/10jGH2z/dreamworks.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/DREAM-WORKS-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"olXhOE2z6c5+A0noqpufdw\",\"k\":\"QEzE+0X4LJp9/9PSSWzKIA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Edye TV",
+          "image": "https://www.izzigo.tv/images/ch/1993/LOGO/m/0",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/EDYE-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"aVfRsmjeUtcKaa0oeWCDng\",\"k\":\"AK61g6/DIefHWpWwgMcEQQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "BabyFirst",
+          "image": "https://i.postimg.cc/Y2ZLY9Vy/babyfirst.png",
+          "url": "https://aca-live4-ott.izzigo.tv/15/out/u/dash/SKY-BABY-FIRST-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Mg4csjzxWqj0Gp7dUrqmVQ\",\"k\":\"Y8XleuKivH2rPGfKwabJVg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🐢 CULTURA",
+      "stations": [
+        {
+          "name": "CURIOSITY CHANNEL",
+          "image": "https://www.izzigo.tv/images/ch/1593/LOGO/m/0",
+          "url": "https://aca-live4-ott.izzigo.tv/7/out/u/dash/CURIOSITY-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"0a/vG2xPKG6/3B3ODhdKFw\",\"k\":\"yCXt55x/Y6qcFoRPZ+4rRQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "History",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/103/CH_LOGO/800/542/0/0/9019422407178.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/HISTORY-CHANNEL-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"EmTjZnYWtSBgAoviVATWpA\",\"k\":\"RwcgphUhV6XTxd6J3huQnA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Maussan Televisión",
+          "image": "https://www.izzigo.tv/images/ch/2006/LOGO/m/0",
+          "url": "https://aca-live-ott.izzigo.tv/out/u/dash/CDMX1/MAUSSAN-TV-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RFmHAp9ooV1y90ncaVTaHg\",\"k\":\"sLTAaBs3GVAUbb0DzmOy1w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Discovery H&H",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/65/CH_LOGO/800/542/0/0/11000383072218.png?worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/DISCOVERY-HOME-AND-HEALTH-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"B2X2duMLG5g4YjC1Lu01GA\",\"k\":\"MmJm0WKW47vh38wnSFPa2w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Discovery Science",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/261/CH_LOGO/800/542/0/0/9654717907493.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/DISCOVERY-SCIENCE-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"tqHfzgbK9GPSm5H8iQuq0Q\",\"k\":\"TOUMLuA6T77F3b9XvI5siw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Discovery Channel",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/64/CH_LOGO/400/400/0/0/24951383073066.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/DISCOVERY-CHANNEL-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"fyxtikYoD+Ur8jxe/2uavA\",\"k\":\"hfRdIw79aXN12ns3PmggUw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "National Geographic",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/110/CH_LOGO/400/400/0/0/83674247072710.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/NAT-GEO-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"FXwPsr/cMjUh1Sq0O3+hMQ\",\"k\":\"bErze2q8csvNkap3FpaDNg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "📺 NOVELAS y VARIEDADES",
+      "stations": [
+        {
+          "name": "TV Globo",
+          "image": "https://i.ibb.co/S5V0kxb/tv-globo.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/TV-GLOBO-SD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"p73q/j6gWL4AKnRtt4fEkA\",\"k\":\"c7DmW5aCV9qq5GHIZfKBdw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Telefe",
+          "image": "https://i.postimg.cc/bw3SVmgw/telefe-int.png",
+          "url": "https://aca-live4-ott.izzigo.tv/6/out/u/dash/TELEFE-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"9AwHrBRP5UkD1rDRS6kKlQ\",\"k\":\"OvXVovguqGPAkVlYLJCSpg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Antena 3",
+          "image": "https://i.ibb.co/bRbxkWF/antena3-int.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/ANTENA-3-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"XNUiIOX9k4D+MCB+NlhaHA\",\"k\":\"23VtwcRmQTCpjbSIiRetVw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Azteca 7",
+          "image": "https://i.ibb.co/Bqd8Qjw/azteca7.png",
+          "url": "https://vod-sev-orbit2-s2.izzigo.tv/out/u/startover/dash/AZTECA-7-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"zo+G0vDRY4V0I3raisLoKg\",\"k\":\"ZCdy6/GDLx8vpYy36Pz9BQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Azteca Uno",
+          "image": "https://i.postimg.cc/LXbbTLK7/az-uno.png",
+          "url": "https://aca-live4-ott.izzigo.tv/out/u/dash/CDMX1/AZTECA-UNO-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"bAFDXtToOZlvQPjuCJZTJA\",\"k\":\"dOt7VFEORj6lHcz/gKU/Pg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Canal 5",
+          "image": "https://i.ibb.co/V310Z0q/canal5.png",
+          "url": "https://aca-live4-ott.izzigo.tv/out/u/dash/CDMX1/CANAL-5-RDF-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"KowtUIg3f1H4Jdhx5Wi+GQ\",\"k\":\"61qNtkyhmSOJZy7blEfHEQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Las Estrellas",
+          "image": "https://i.postimg.cc/Bt996SPz/las-estrellas.png",
+          "url": "https://aca-live4-ott.izzigo.tv/out/u/dash/CDMX1/LAS-ESTRELLAS-RDF-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3cmZlUHa1nn0yteLCn5CRw\",\"k\":\"upUUOStZDXwfOwwGoQ48iA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Televisa Monterrey",
+          "image": "https://i.postimg.cc/d0gqJXkD/4-monterrey.png",
+          "url": "https://aca-live4-ott.izzigo.tv/out/u/dash/CDMX1/XEFB-CANAL-34-LOCAL-MTY-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"o3jf5iUeMwPFk04X1+Fa9A\",\"k\":\"XHRoRDiawbaYp2fDXw7k8w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Televisa Guadalajara",
+          "image": "https://i.postimg.cc/ncZDsvKy/4-guadalajara.png",
+          "url": "https://aca-live4-ott.izzigo.tv/out/u/dash/ZAP1/CANAL-4-GDL-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"JAJeT1z6xJcRnsq8U8UBNg\",\"k\":\"XJZ7YrQgvegD8wGP/EXLnA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "MTV",
+          "image": "https://i.ibb.co/HqPNtN1/mtv.png?worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/MTV-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"rBG6dT/KvFa5ZeGAH/jfGQ\",\"k\":\"ZKeFLMdzdRWsccAX8D/dMg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "E! Entertainment",
+          "image": "https://i.postimg.cc/02nDpBGh/e.png?worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/E-Entertainment-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"ZqXYljCj4iY/Y/QiIaTz6A\",\"k\":\"NiuNSqKJBC5HPtBkpyJhGw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Lifetime",
+          "image": "https://geo.edge.pontiscloud.com:9002/images/313/CH_LOGO/800/542/0/0/30883628072788.png?worldtv2",
+          "url": "https://aca-live4-ott.izzigo.tv/13/out/u/dash/LIFETIME-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"ZWGAG3WrJYGfx+3jZTdd9w\",\"k\":\"NVWzRMVCBNXwKnU9NU0vjA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Unicable",
+          "image": "https://i.ibb.co/z2BBVfR/unicable.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/UNICABLE-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"9JyAmpnQRUmBrmcA0lug+w\",\"k\":\"GZm1+/0Fi8GirPPTzbenjQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "🎵 MÚSICA & RADIOS",
+      "stations": [
+        {
+          "name": "Stingray iConcerts",
+          "image": "https://i.postimg.cc/2ygd92x5/stingray-iconcerts.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/SKY-STINGRAY-CONCERT-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"g8WUlWZ2YzpHsW3HnLQc3w\",\"k\":\"8FmPMUfP5qY77bqlH1h04A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Stingray Classica",
+          "image": "https://i.postimg.cc/Fzk3S0Xx/stingray-classica.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/SKY-STINGRAY-CLASSICA-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"/HH1vYywUvP0EWnRlIkdkQ\",\"k\":\"V+Azv4V4JrDVRFHlbZLr5g\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Stingray Juicebox",
+          "image": "https://i.postimg.cc/MZcjG0DV/stingray-juicebox.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/SKY-STINGRAY-JUICEBOX-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"2tfZTIahmgFUnlqvY375Zw\",\"k\":\"IPmlV7WON5gDcLvccYpETg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Stingray Hits!",
+          "image": "https://i.postimg.cc/mZFt4LLJ/stingray-hits.png",
+          "url": "https://aca-live4-ott.izzigo.tv/6/out/u/dash/SKY-STINGRAY-HITS-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"HC79hNjC2ur6r2tsw45D6Q\",\"k\":\"lzu4DG0uq0G4PaDr6nynEA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Stingray Retro",
+          "image": "https://i.postimg.cc/4yC4ycft/stingray-retro.png",
+          "url": "https://aca-live4-ott.izzigo.tv/8/out/u/dash/STINGRAY-RETRO-HD-H265/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"IcQ0I77EM8UpCIJGcOoRyQ\",\"k\":\"fYVOSbdQxw8pup7RXmsZKg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Telehit",
+          "image": "https://i.ibb.co/5Y4C401/telehit.png",
+          "url": "https://aca-live4-ott.izzigo.tv/15/out/u/dash/TELEHIT-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"btNsX30HdeIfB0jdF1ILyQ\",\"k\":\"ZUJWzFk59tUClptPu8Ryhg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Telehit Música",
+          "image": "https://i.ibb.co/p4243Nf/Telehit-M-sica.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/TELEHIT-MUSICA-SD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"rn2BC9S4nTFIdXf772t0eg\",\"k\":\"GrRZ2xus9jkX3w01oRB8lA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Telehit Música Plus",
+          "image": "https://i.postimg.cc/G36X3gB3/telehit-musica-plus.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/TELEHIT-MUSICA-PLUS-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"1kgNed0+aM0/0vDlcROqdA\",\"k\":\"CDs82P1kLkq3rGAf3FO9bA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2",
+            "Referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "TeleRitmo",
+          "image": "https://i.postimg.cc/bwscY8fp/tele-ritmo.png",
+          "url": "https://aca-live4-ott.izzigo.tv/11/out/u/dash/TELERITMO-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"LPI5j6kD8wCWKgdxUSqT8Q\",\"k\":\"80Xhs1w1f6cTfnMlBZ2VsQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        },
+        {
+          "name": "Bandamax",
+          "image": "https://i.ibb.co/0D7TMmZ/Bandamax.png",
+          "url": "https://aca-live4-ott.izzigo.tv/12/out/u/dash/BANDAMAX-HD/default.mpd",
+          "license_type": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"0BS0x/ItSQ9W4tfT/hJcFQ\",\"k\":\"aYZK1LmNBun88kMO1ntsMw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Sky+/11.5.1(18)_prd skymas ahh (Linux;Android 16) AndroidXMedia3/1.0.2",
+            "referer": "https://www.izzigo.tv/webclient/"
+          }
+        }
+      ]
+    }
+  ]
+}

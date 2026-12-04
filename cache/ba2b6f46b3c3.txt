@@ -1,0 +1,2323 @@
+{
+  "name": "Canales Argentina (VPN AR/UY/PY)",
+  "image": "https://cdn-icons-png.flaticon.com/512/4483/4483683.png",
+  "author": "TVLIBRE",
+  "epg": {
+    "id": "argentina",
+    "name": "EPG Argentina",
+    "url": "https://iptv-epg.org/files/epg-ar.xml",
+    "priority": 100
+  },
+  "url": "",
+  "info": "",
+  "groups": [
+    {
+      "name": "Deportes",
+      "stations": [
+        {
+          "name": "TNT SPORTS PREMIUM",
+          "image": "https://i.ibb.co/zGzJ3jw/tnt-sports-premium.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/TNT_Sports_HD/SA_Live_dash_cenc/TNT_Sports_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"n7VjAbx2h7rwsaYd75oAeg\",\"k\":\"lH0ilLpnJWgn6Ol_Jn5x4A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TYC SPORTS",
+          "image": "https://i.ibb.co/tK20mxz/tycsports.png",
+          "tvgId": "TyCSports.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/TyCSport/SA_Live_dash_enc/TyCSport.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/TyCSport/SA_Live_dash_cenc/TyCSport.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Cx5oJTUPobwAMvjzYofgBg\",\"k\":\"EfxUCkU50Y-RzUA6XtQihA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TYC SPORTS INTERNACIONAL",
+          "image": "https://i.ibb.co/tK20mxz/tycsports.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/TyC_Internacional/SA_Live_dash_enc/TyC_Internacional.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/TyC_Internacional/SA_Live_dash_cenc/TyC_Internacional.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"WOHr512UT2qY6mexx8Clcg\",\"k\":\"HDEbBp284xzo5ipufiQz6w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ESPN PREMIUM",
+          "image": "https://i.ibb.co/LrNsJsP/espnpremium.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Fox_Sports_Premiun_HD/SA_Live_dash_cenc/Fox_Sports_Premiun_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"xQKJLgN6nzSCcUeysk5Czw\",\"k\":\"JTG9NL7GwOj6Tgeu2yYa3g\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ESPN",
+          "image": "https://i.ibb.co/s37NZCT/espn-1B.png",
+          "tvgId": "ESPN.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/ESPN2HD/SA_Live_dash_enc/ESPN2HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/ESPN2HD/SA_Live_dash_cenc/ESPN2HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"6IS3EasRG-uKe6HnvL3Jvw\",\"k\":\"y4nuOWFZnj5kilqtYIlfNA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ESPN 2",
+          "image": "https://i.ibb.co/RCMYFsv/espn-2B.png",
+          "tvgId": "ESPN2.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/ESPN2_Arg/SA_Live_dash_enc/ESPN2_Arg.mpd?*",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/ESPN2_Arg/SA_Live_dash_cenc/ESPN2_Arg.mpd?*",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"5uq1PPjqliuZnFnCmFlqZQ\",\"k\":\"EMEDrnb5liDWb6dfLAMwKg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ESPN 3",
+          "image": "https://i.ibb.co/TLcGvdv/espn-3B.png",
+          "tvgId": "ESPN3.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/ESPN3/SA_Live_dash_enc/ESPN3.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/ESPN3/SA_Live_dash_cenc/ESPN3.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3u7Q9ExrReBk9NUGRIboIQ\",\"k\":\"v4nO65NWTdxgO6av2Mkmag\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ESPN 4",
+          "image": "https://i.ibb.co/pJK6xQ0/espn-4B.png",
+          "tvgId": "ESPN4.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/ESPNHD/SA_Live_dash_enc/ESPNHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/ESPNHD/SA_Live_dash_cenc/ESPNHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"0CmB5vrqzvSckP2wU6tkHQ\",\"k\":\"ZF4TYk6TOEGx6jXNobVb0Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ESPN 5",
+          "image": "https://i.ibb.co/6bvjxGP/espn-5B.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/ESPN4/SA_Live_dash_enc/ESPN4.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/ESPN4/SA_Live_dash_cenc/ESPN4.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"z2Jt48rdm_rwuFwGqv0s0A\",\"k\":\"vCqn2eY1Tkl57mKw7FWVxQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ESPN 6",
+          "image": "https://i.ibb.co/CsyhPz4/espn-6B.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/FoxSports3_UY/SA_Live_dash_enc/FoxSports3_UY.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/FoxSports3_UY/SA_Live_dash_cenc/FoxSports3_UY.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"_aybRfGZWbhI9JjI7-FdEg\",\"k\":\"wqbnrKvDcO95L_rMXiYQqQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ESPN 7",
+          "image": "https://i.ibb.co/LSQFzkw/espn-7B.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/FoxSports2_UY/SA_Live_dash_enc/FoxSports2_UY.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/FoxSports2_UY/SA_Live_dash_cenc/FoxSports2_UY.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"_aybRfGZWbhI9JjI7-FdEg\",\"k\":\"wqbnrKvDcO95L_rMXiYQqQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FOX SPORTS",
+          "image": "https://i.ibb.co/zbWxZ95/fs1.png",
+          "tvgId": "FOX Sports",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/FoxSports/SA_Live_dash_enc/FoxSports.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/FoxSports/SA_Live_dash_cenc/FoxSports.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"N3MLAKX5IITEeoEp6EVZ8w\",\"k\":\"ouIKRaBX_058C8KtSebz5Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FOX SPORTS 2",
+          "image": "https://i.ibb.co/YjrQ0CQ/fs2.png",
+          "tvgId": "FOXSports2.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/FoxSports2HD/SA_Live_dash_enc/FoxSports2HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/FoxSports2HD/SA_Live_dash_cenc/FoxSports2HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Gwq2gO-UoYQhhfp4qDDL1w\",\"k\":\"IxKatVcq7adgfJIGVcDb6g\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FOX SPORTS 3",
+          "image": "https://i.ibb.co/SBkkDxq/fs3.png",
+          "tvgId": "FOXSports3.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/FoxSports3HD/SA_Live_dash_enc/FoxSports3HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/FoxSports3HD/SA_Live_dash_cenc/FoxSports3HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Rim9CuMMDnKvER-5SPraHA\",\"k\":\"eGQVTGeedp5_Fkugg8j60w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DEPORTV",
+          "image": "https://i.ibb.co/br0L72h/deportv.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/DeporTVHD/SA_Live_dash_enc/DeporTVHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/DeporTVHD/SA_Live_dash_cenc/DeporTVHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"82IJeBWJKkuDlQ8dEG_wsg\",\"k\":\"Q0nkLoHDGoOJ9KQvzSmJKA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "AMÉRICA SPORTS SATELITAL ",
+          "image": "https://i.ibb.co/LtCNCcJ/america-sports.png",
+          "tvgId": "AmericaSports.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/America_Sports/SA_Live_dash_enc/America_Sports.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/America_Sports/SA_Live_dash_cenc/America_Sports.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"oKoBM3ohSL2h4hhiKVrgNw\",\"k\":\"_uD4egUnSXNR_FTONq0d4g\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "GOLF CHANNEL",
+          "image": "https://i.ibb.co/PN7c3nL/golf-channel.png",
+          "tvgId": "GolfChannel.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Golf_Channel/SA_Live_dash_enc/Golf_Channel.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Golf_Channel/SA_Live_dash_cenc/Golf_Channel.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"ONYia3zSz6hrS5zapFXn1w\",\"k\":\"JPDvK_eHZHzALfhwQX7tKw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "GARAGE TV",
+          "image": "https://i.ibb.co/Fw5WYjp/GarageTV.png",
+          "tvgId": "ElGarageTv.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/El_Garage/SA_Live_dash_enc/El_Garage.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/El_Garage/SA_Live_dash_cenc/El_Garage.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"o-qcuzTn9Nv2FWpo-RPW1w\",\"k\":\"HAD0M85ILiuHZqagIGNJRw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "PX SPORTS",
+          "image": "https://i.ibb.co/LQPW5ny/pxsports-orig.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/PX_Sports/SA_Live_dash_enc/PX_Sports.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/PX_Sports/SA_Live_dash_cenc/PX_Sports.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"k5MyHa7xRj_H4uBgKY24Ug\",\"k\":\"vmvJHheBb2fmJZa-1GPFrQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "NBA",
+          "image": "https://i.ibb.co/82QvHTH/ar-nba-tv.png",
+          "tvgId": "NBATV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/NBA_TV/SA_Live_dash_enc/NBA_TV.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/NBA_TV/SA_Live_dash_cenc/NBA_TV.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"0MON48mETk6fl13_s-_4rQ\",\"k\":\"FByg_fbrrfpxB1drjgnhFw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SHOW SPORTS CÓRDOBA",
+          "image": "https://i.ibb.co/QnqdqBV/ss.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Show_Sports/SA_Live_dash_enc/Show_Sports.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Show_Sports/SA_Live_dash_cenc/Show_Sports.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3z7WJFu5rxoDRjeejkdd_w\",\"k\":\"-G-EV0ONTkSdU7lWzBvmZA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Entretenimiento",
+      "stations": [
+        {
+          "name": "ADULT SWIM",
+          "image": "https://i.ibb.co/jZxhrBD/adult-swim.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Adult_Swim/SA_Live_dash_enc/Adult_Swim.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Adult_Swim/SA_Live_dash_cenc/Adult_Swim.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"m-FDLh5ZTI0GSKRNPZ8MRg\",\"k\":\"jmx4WxTZc8UEB0sZIPEbFQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "WARNER CHANNEL",
+          "image": "https://i.ibb.co/xGcXKj5/warner-tv.png",
+          "tvgId": "WarnerChannel.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/WarnerHD/SA_Live_dash_enc/WarnerHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/WarnerHD/SA_Live_dash_cenc/WarnerHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"B87wKkFlFkLMNZRsGw-8SQ\",\"k\":\"vlc0LHz25wqoUcDRB00RwA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "USA NETWORK LATAM",
+          "image": "https://i.ibb.co/fN4bsYz/usa-network.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/USA_Network/SA_Live_dash_enc/USA_Network.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/USA_Network/SA_Live_dash_cenc/USA_Network.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"x1S1IrO4fcK6LaPjUVTsFA\",\"k\":\"FBpR6eg4Ya6ZtLIXQxcQsw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "GOLDEN",
+          "image": "https://i.ibb.co/s1yPj71/19d8ad2b2b4e8ec851d2bcbf42691efe.png",
+          "tvgId": "Golden.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Golden/SA_Live_dash_enc/Golden.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Golden/SA_Live_dash_cenc/Golden.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"9s14TltTIIJh3YGjRZCEAA\",\"k\":\"sSX9d9fYh1LcBF5X7c-ZQw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "UNIVERSAL CHANNEL",
+          "image": "https://i.ibb.co/1qksDfg/Universal-Channel-Brasil-svg.png",
+          "tvgId": "UniversalTV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Universal_Channel_HD/SA_Live_dash_enc/Universal_Channel_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Universal_Channel_HD/SA_Live_dash_cenc/Universal_Channel_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"4Lt9tw3u5r6biBpb0a9kUw\",\"k\":\"iMcvhiap16nKIi_tYuHmrw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "AXN",
+          "image": "https://i.ibb.co/N1nyvmH/axn.png",
+          "tvgId": "AXN.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/AXNHD/SA_Live_dash_enc/AXNHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/AXNHD/SA_Live_dash_cenc/AXNHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"lbnIhKl0R-yrQj0FTMSZqg\",\"k\":\"9XSZ8UMrtw6cuaDr--8tpA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "A&E",
+          "image": "https://i.ibb.co/7nbf44D/i-Vrvs-XOo-400x400.jpg",
+          "tvgId": "AandE.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/AEHD/SA_Live_dash_enc/AEHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/AEHD/SA_Live_dash_cenc/AEHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RtTdpj7fIh2uhqMsbhyP2w\",\"k\":\"QNZsuAbsH6D1ZJ2ACkPsRA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "AMC",
+          "image": "https://i.ibb.co/1TGDyyn/amc.png",
+          "tvgId": "AMC.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/AMC/SA_Live_dash_enc/AMC.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/AMC/SA_Live_dash_cenc/AMC.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"MP_nondlN-jOxwINeDU2-Q\",\"k\":\"e08yNXashdiTj1vrwkUTHA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TCM",
+          "image": "https://i.ibb.co/Z6qftsS/TCM-Latam-logo-svg.png",
+          "tvgId": "TCM.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/TCM/SA_Live_dash_enc/TCM.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/TCM/SA_Live_dash_cenc/TCM.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"1A6rNt_3QUmExvUbcXS-DA\",\"k\":\"67JZp_dr53n43X1o9V4AmA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "STUDIO UNIVERSAL",
+          "image": "https://i.ibb.co/s9JprFc/unnamed-7.jpg",
+          "tvgId": "StudioUniversal.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Studio_Universal/SA_Live_dash_enc/Studio_Universal.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Studio_Universal/SA_Live_dash_cenc/Studio_Universal.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"2-XZzgF0AHb9yVy8AlO57g\",\"k\":\"2KjvQ0v_roDkXiA_b39JiA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "EUROPA EUROPA",
+          "image": "https://i.ibb.co/55MWDF3/EUROPAEUROPALOGO2016.png",
+          "tvgId": "EuropaEuropa.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Europa_Europa/SA_Live_dash_enc/Europa_Europa.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Europa_Europa/SA_Live_dash_cenc/Europa_Europa.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"ArpOS3aeTBSCUOw_LyBuRg\",\"k\":\"ZZUw4hfRTCSCaJm976xI6Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CINECANAL",
+          "image": "https://i.ibb.co/2hxpkFN/ar-cinecanal-1-m.png",
+          "tvgId": "Cinecanal.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/CinecanalHD/SA_Live_dash_enc/CinecanalHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/CinecanalHD/SA_Live_dash_cenc/CinecanalHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"mLMaChJdge9MnK8Wg_VURA\",\"k\":\"fsPfB3H-hsn0BXZc6ftSBA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TNT",
+          "image": "https://i.ibb.co/ZHPqHRZ/tnthd.png",
+          "tvgId": "TNT.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/TNT_HD_Arg/SA_Live_dash_enc/TNT_HD_Arg.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/TNT_HD_Arg/SA_Live_dash_cenc/TNT_HD_Arg.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"YdmHPh8oHNAiOsznc8wIsA\",\"k\":\"PdoNiezjfCRO2Mt-kBU1VQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TNT SERIES",
+          "image": "https://i.ibb.co/1MfdpmM/tntseries.png",
+          "tvgId": "TNTSeries.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/TNTSeries/SA_Live_dash_enc/TNTSeries.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/TNTSeries/SA_Live_dash_cenc/TNTSeries.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"YTo9wlsdPtQYbio5msfwgQ\",\"k\":\"e1zxz3rtpEY1m7zSO1dxtg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CINEMAX",
+          "image": "https://i.ibb.co/wzZgvLD/cinemax.webp",
+          "tvgId": "Cinemax.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Cinemax/SA_Live_dash_enc/Cinemax.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Cinemax/SA_Live_dash_cenc/Cinemax.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"_YTbGDhmkWsVNmtIUuaNqA\",\"k\":\"EgGx8O0pmkbd_6u1yFU3kw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DHE",
+          "image": "https://i.ibb.co/wCQcFwJ/dhe.png",
+          "tvgId": "DiscoveryHomeAndHealth.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/DHE/SA_Live_dash_enc/DHE.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/DHE/SA_Live_dash_cenc/DHE.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"dlDd-1Niu3IWJYc9JGtxzA\",\"k\":\"UcKDkYOx9QVtlP4LdeRGYg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FX",
+          "image": "https://i.ibb.co/4MpBMnc/channels4-profile-4.jpg",
+          "tvgId": "FX.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/FXHD/SA_Live_dash_enc/FXHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/FXHD/SA_Live_dash_cenc/FXHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"lwGTLKsOSqO4B4F21dVN0A\",\"k\":\"doGQJliLFv1wg0NrK5RIXg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SPACE",
+          "image": "https://i.ibb.co/YtxhdTM/co-space-hd.png",
+          "tvgId": "Space.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Space/SA_Live_dash_enc/Space.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Space/SA_Live_dash_cenc/Space.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"MmhLZ1Q50Selqx4HsqVyQg\",\"k\":\"4Wn2Jd9HXW0cAUzKGlKiUQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "STAR CHANNEL",
+          "image": "https://i.ibb.co/VHFMnkP/star-channel.png",
+          "tvgId": "StarChannel.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/FOXHD/SA_Live_dash_enc/FOXHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/FOXHD/SA_Live_dash_cenc/FOXHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"gCPoXvnRdWHuG0JBebGxXg\",\"k\":\"R3rRifH80rrsAmBoEH-GLw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "PARAMOUNT NETWORK",
+          "image": "https://i.ibb.co/kKhQh90/Paramount-Network-2024.png",
+          "tvgId": "ParamountNetwork.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Paramount/SA_Live_dash_enc/Paramount.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Paramount/SA_Live_dash_cenc/Paramount.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"uFtxDs_z448x_I4kmxwc7w\",\"k\":\"oVRMGT3eb4hYyTWO5ppgpw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FILM & ARTS",
+          "image": "https://i.ibb.co/KmT9Hbw/ar-film-arts.png",
+          "tvgId": "filmAndarts.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Film_Arts/SA_Live_dash_enc/Film_Arts.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Film_Arts/SA_Live_dash_cenc/Film_Arts.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"RM7Q-NOYJzVkkN_bJk2aCw\",\"k\":\"rwIjNfq80-LfkWsrU642hQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "COMEDY CENTRAL",
+          "image": "https://i.ibb.co/GM5tY4R/comedy-central.png",
+          "tvgId": "ComedyCentral.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/ComedyCentral/SA_Live_dash_enc/ComedyCentral.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/ComedyCentral/SA_Live_dash_cenc/ComedyCentral.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"eX65fRG37jHn2kViSEZIeQ\",\"k\":\"k6VOI9b7Xn0FQgonmSOYjA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SONY CHANNEL",
+          "image": "https://i.ibb.co/HgyS8tL/sony-channel.png",
+          "tvgId": "Sony.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/SonyHD/SA_Live_dash_enc/SonyHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/SonyHD/SA_Live_dash_cenc/SonyHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"_ZYZ-dfC1RFaM5lBJ54LSw\",\"k\":\"v1VjXmWR-QVln6J6s8ooEg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SONY MOVIES",
+          "image": "https://i.ibb.co/HFpZ6CC/sony-movies.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Sony_Movies/SA_Live_dash_enc/Sony_Movies.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Sony_Movies/SA_Live_dash_cenc/Sony_Movies.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"92Iz5W1RAoZ8K8VBiHGtBw\",\"k\":\"FrOPD3p5ezu4eYPr9YeYFA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ATRESCINE",
+          "image": "https://i.ibb.co/RgWH92w/720x540-1.jpg",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/A3_Cine/SA_Live_dash_enc/A3_Cine.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/A3_Cine/SA_Live_dash_cenc/A3_Cine.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"1v-IGm8HmGqA1q1vBBtX1A\",\"k\":\"tAHIfCqxGhpIjuHEdLEJrg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ATRESERIES",
+          "image": "https://i.ibb.co/4R0WQfr/a3s.png",
+          "tvgId": "Atreseries.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/A3_Series/SA_Live_dash_enc/A3_Series.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/A3_Series/SA_Live_dash_cenc/A3_Series.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"aqUogAirOxwBzLL8Vb3RUQ\",\"k\":\"C-BJUnzLxb-txC94RaXTXg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Premium",
+      "stations": [
+        {
+          "name": "HBO",
+          "image": "https://i.ibb.co/VjjgVWW/hbo.png",
+          "tvgId": "HBO.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/HBOHD/SA_Live_dash_enc/HBOHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/HBOHD/SA_Live_dash_cenc/HBOHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"sFnNv8eHoy9X-8tuUtvAoA\",\"k\":\"UGSNeAZiTrjVP7KuzIsa8Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HBO 2",
+          "image": "https://i.ibb.co/mRXxtcT/hbo2.png",
+          "tvgId": "HBO2.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/HBO_2/SA_Live_dash_enc/HBO_2.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/HBO_2/SA_Live_dash_cenc/HBO_2.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"kb1vgp0GSYwh4hKs8cX6Bw\",\"k\":\"FIo1goRonkCyIHTCRMU12g\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HBO FAMILY",
+          "image": "https://i.ibb.co/bJYvCRv/hbofamily.png",
+          "tvgId": "HBOFamily.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/HBO_Family/SA_Live_dash_enc/HBO_Family.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/HBO_Family/SA_Live_dash_cenc/HBO_Family.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"l2j0I-USHe0jY39UJFUGog\",\"k\":\"q9KNzoPILSbVlTtBbbDlKg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HBO MUNDI",
+          "image": "https://i.ibb.co/ZXhsTTP/hbomundi.png",
+          "tvgId": "HBOMundi.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/HBO_Mundi/SA_Live_dash_enc/HBO_Mundi.mpd?*",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/HBO_Mundi/SA_Live_dash_cenc/HBO_Mundi.mpd?*",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"VvwUVJIQlZDYLPj2DFXU9Q\",\"k\":\"xxMkFXlDbg1f4kgLbrex_Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HBO PLUS",
+          "image": "https://i.ibb.co/4RvrQtL/hbomas.png",
+          "tvgId": "HBOPlus(Panamericano).ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/HBO_Plus/SA_Live_dash_enc/HBO_Plus.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/HBO_Plus/SA_Live_dash_cenc/HBO_Plus.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"wceAZHqY1Gw-WGfPIE0Smg\",\"k\":\"AG1E8CvlXCjzS5EG15qCqQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HBO POP",
+          "image": "https://i.ibb.co/7p0mzQW/hbopop.png",
+          "tvgId": "HBOPop.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/HBO_POP/SA_Live_dash_enc/HBO_POP.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/HBO_POP/SA_Live_dash_cenc/HBO_POP.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"eCvmqgXi5T8fB2msITNZdQ\",\"k\":\"vFTv4k68YSfe4mRwTN1UOw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HBO SIGNATURE",
+          "image": "https://i.ibb.co/1zvrLR0/hbosignature.png",
+          "tvgId": "HBOSignature.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/HBO_Signature/SA_Live_dash_enc/HBO_Signature.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/HBO_Signature/SA_Live_dash_cenc/HBO_Signature.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"SRjTvzmaI36O4GXrPr9zJw\",\"k\":\"dHF5KWrjcOm4dGoJkEtThQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HBO XTREME",
+          "image": "https://i.ibb.co/WsV16kp/hboxtreme.png",
+          "tvgId": "HBOXtreme.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/HBO_Extreme/SA_Live_dash_enc/HBO_Extreme.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/HBO_Extreme/SA_Live_dash_cenc/HBO_Extreme.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"scUYxIWbHqwaxAndenEhVQ\",\"k\":\"2a4p1jbhQHTaEDYHZe5MtQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "UNIVERSAL CINEMA",
+          "image": "https://i.ibb.co/7R9vphx/unicinema.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Universal_Cinema/SA_Live_dash_enc/Universal_Cinema.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Universal_Cinema/SA_Live_dash_cenc/Universal_Cinema.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"bCuio5HC7cWimQhBxcMGNg\",\"k\":\"iSBhuH8HxtgW8jShMow0IA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "UNIVERSAL COMEDY",
+          "image": "https://i.ibb.co/YLq4CZk/unicomedy.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Universal_Comedy/SA_Live_dash_enc/Universal_Comedy.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Universal_Comedy/SA_Live_dash_cenc/Universal_Comedy.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"G1F659f5khn1bdSoThW4HA\",\"k\":\"M5xOZoVH2Dw1wy6XoKFFPg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "UNIVERSAL CRIME",
+          "image": "https://i.ibb.co/Pj1z13N/unicrime.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/universal_Crime/SA_Live_dash_enc/universal_Crime.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/universal_Crime/SA_Live_dash_cenc/universal_Crime.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"2KIUK2bVS1gWWXPhN7708A\",\"k\":\"8wkAvqtzfQ85tUPlg0S6Lw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "UNIVERSAL PREMIERE",
+          "image": "https://i.ibb.co/TLfZbYS/unipremiere.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Universal_Premiere/SA_Live_dash_enc/Universal_Premiere.mpd?*",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Universal_Premiere/SA_Live_dash_cenc/Universal_Premiere.mpd?*",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"kJ63WJMFzQDhtoJ_rddEEQ\",\"k\":\"Q6nlVwE2lDTfSJIkDZdBwg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "UNIVERSAL REALITY",
+          "image": "https://i.ibb.co/Zz9MB5Y/unireality.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Universal_Reality/SA_Live_dash_enc/Universal_Reality.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Universal_Reality/SA_Live_dash_cenc/Universal_Reality.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"jruVNdehmih2odFQ_mE8iA\",\"k\":\"wa1gmpgx9WEm88dv-8TKBA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Nacionales",
+      "stations": [
+        {
+          "name": "EL TRECE",
+          "image": "https://i.ibb.co/RT2dTYB/el-trece.png",
+          "tvgId": "ELTrece.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/ArtearHD/SA_Live_dash_enc/ArtearHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/ArtearHD/SA_Live_dash_cenc/ArtearHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"SqjsEPkrISwMuqqOBZG0aA\",\"k\":\"F5ha6qww5i5trUX034TMLA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "EL TRECE INTERNACIONAL",
+          "image": "https://i.ibb.co/0qTfhWG/eltrece-internacional.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Artear_Internacional/SA_Live_dash_enc/Artear_Internacional.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Artear_Internacional/SA_Live_dash_cenc/Artear_Internacional.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"xfe0kaGRBIkxqq8DFFWLxw\",\"k\":\"ZHdSK0NMrSAgtftNBVcgsA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "EL NUEVE",
+          "image": "https://i.ibb.co/ZWkQJfH/el-nueve.png",
+          "tvgId": "ELNueve.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Canal9/SA_Live_dash_enc/Canal9.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Canal9/SA_Live_dash_cenc/Canal9.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Pd9iv0TmjwamrbgQGZ33Ew\",\"k\":\"Ks4VtP--cJQP3wTPl-EU5w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "AMERICA TV",
+          "image": "https://i.ibb.co/cNXpgSJ/america.png",
+          "tvgId": "AmericaTV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/AmericaTV/SA_Live_dash_enc/AmericaTV.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_dash_cenc/AmericaTV.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"PXr8Q9q5QNaZthRmskU2nw\",\"k\":\"cStRZf-ZAVbmyeWAsLTfWQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TVP",
+          "image": "https://i.ibb.co/GkcZSm4/tv-publica.png",
+          "tvgId": "TVPublica.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Canal7/SA_Live_dash_enc/Canal7.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Canal7/SA_Live_dash_cenc/Canal7.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"WJ9bb0r-wLM2LNa-KrHrNg\",\"k\":\"bWhfMVFzDKakvndlpG0wpQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "C5N",
+          "image": "https://i.ibb.co/L6qCp0d/c5n.png",
+          "tvgId": "C5N.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/C5N/SA_Live_dash_enc/C5N.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/C5N/SA_Live_dash_cenc/C5N.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"75itOkpbn27a6IXov0UNPA\",\"k\":\"hhhzxsaetm3wr8MDSgKnlg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TN TODO NOTICIAS",
+          "image": "https://i.ibb.co/NLWRMrb/todo-noticias.png",
+          "tvgId": "TN.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/TodoNoticias/SA_Live_dash_enc/TodoNoticias.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/TodoNoticias/SA_Live_dash_cenc/TodoNoticias.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"d11BE9dr6sgjHpLtcy4n1g\",\"k\":\"CFSla-ZVv6kFXvDkmA9GdA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "LA NACIÓN MÁS",
+          "image": "https://i.ibb.co/x7NshVq/la-nacion-mas.png",
+          "tvgId": "LN+.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/La_Nacion/SA_Live_dash_enc/La_Nacion.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/La_Nacion/SA_Live_dash_cenc/La_Nacion.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"NWGUWhWohgOu4g6hXGBdbA\",\"k\":\"ehZ2u2zGy7Mo9BYm2AhFlA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CRÓNICA TV",
+          "image": "https://i.ibb.co/kyD7h7q/cronica.png",
+          "tvgId": "CronicaTV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/CronicaTV/SA_Live_dash_enc/CronicaTV.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/CronicaTV/SA_Live_dash_cenc/CronicaTV.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"M97Tf--qbD1oeODVVd-v_Q\",\"k\":\"ngJMEK8g8kCh6jW5TRR_KA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "A24",
+          "image": "https://i.ibb.co/5x2JFTx/america-24.png",
+          "tvgId": "A24.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/America24/SA_Live_dash_enc/America24.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/America24/SA_Live_dash_cenc/America24.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"cRM-qOGUEyOiGstQkMXEaQ\",\"k\":\"9GF45HWB1BAAilBe7tdZ_g\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL 26",
+          "image": "https://i.ibb.co/SB9pjpJ/canal-26.png",
+          "tvgId": "Canal26.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/26_TV_HD/SA_Live_dash_enc/26_TV_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/26_TV_HD/SA_Live_dash_cenc/26_TV_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"UuVcMpjy4Hy_5Z60j_2pQA\",\"k\":\"D7WRahQYjl7tVq-xEOgq9w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "IP NOTICIAS",
+          "image": "https://i.postimg.cc/zfy267WM/informacion-periodistica.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Investigacion_Periodistica/SA_Live_dash_enc/Investigacion_Periodistica.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Investigacion_Periodistica/SA_Live_dash_cenc/Investigacion_Periodistica.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"cj2NkY1hzuH3COyEm2SYog\",\"k\":\"tLSM_Mwc3cxzvHp99Gy1MQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "NET TV",
+          "image": "https://i.ibb.co/1mdbZfR/net-tv.png",
+          "tvgId": "NetTV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Net_TV/SA_Live_dash_enc/Net_TV.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Net_TV/SA_Live_dash_cenc/Net_TV.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"QoA_2MLP-Dv8oOZJMcQtKw\",\"k\":\"coyq4pToZLZqq-dTxy3wXg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL E",
+          "image": "https://i.ibb.co/zftBZ5j/canal-e.webp",
+          "url": "https://unlimited1-buenosaires.dps.live/perfiltv/perfiltv.smil/playlist.m3u8"
+        },
+        {
+          "name": "VOLVER",
+          "image": "https://i.ibb.co/JHyJb6g/volver.png",
+          "tvgId": "Volver.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Volver/SA_Live_dash_enc/Volver.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Volver/SA_Live_dash_cenc/Volver.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"J33xy-K8htVVeA1Z638nQA\",\"k\":\"MGywJ0rNV79wx-r8ZD67TQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CINE.AR",
+          "image": "https://i.ibb.co/cg1pSBg/cinear.png",
+          "tvgId": "CineAr.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/INCAA_Tv/SA_Live_dash_enc/INCAA_Tv.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/INCAA_Tv/SA_Live_dash_cenc/INCAA_Tv.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"ehGji3jypEOAvzlUsWkGbg\",\"k\":\"ToTnOi3fyoyPRzAjAz4GSQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ENCUENTRO",
+          "image": "https://i.ibb.co/H4Y4nPr/encuentro.png",
+          "tvgId": "Encuentro.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Encuentro/SA_Live_dash_enc/Encuentro.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Encuentro/SA_Live_dash_cenc/Encuentro.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"E-Fmsg2ZcTpC5Cv-kcczCw\",\"k\":\"QToGZdJmvMdqcGzPziokEA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL RURAL",
+          "image": "https://i.ibb.co/c8vRQqm/canal-rural.png",
+          "tvgId": "CanalRural.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Canal_Rural/SA_Live_dash_enc/Canal_Rural.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Canal_Rural/SA_Live_dash_cenc/Canal_Rural.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"sCxWgWPBTP2k3blYoKq3Qg\",\"k\":\"72SnCshaZjozCL5kdmEKrQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Locales",
+      "stations": [
+        {
+          "name": "SOMOS NORTE",
+          "image": "https://i.ibb.co/9y1bXhZ/somos.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Somos_Norte/SA_Live_dash_enc/Somos_Norte.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Somos_Norte/SA_Live_dash_cenc/Somos_Norte.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"7opsw1_bSret7tnRZZNFnw\",\"k\":\"XKd0g41ciH96jX3uZLmmsA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS MAR DEL PLATA NECOCHEA",
+          "image": "https://i.ibb.co/Mpxwj59/somos-mar-del-plata.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Canal_Ciudad_MDQ/SA_Live_dash_enc/Canal_Ciudad_MDQ.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Canal_Ciudad_MDQ/SA_Live_dash_cenc/Canal_Ciudad_MDQ.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"tXdjuNnCBdYJ6lCUMiAfrA\",\"k\":\"pHbPeRkP5IEO_dgeMjF_8w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS LA PLATA",
+          "image": "https://i.ibb.co/vBWtKxB/somos-la-plata.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Somos_La_Plata/SA_Live_dash_enc/Somos_La_Plata.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Somos_La_Plata/SA_Live_dash_cenc/Somos_La_Plata.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"v_07RHqkSkKacDJFg25G-g\",\"k\":\"E74xwLy3ayixJIv2SrOSbg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS SANTA FE",
+          "image": "https://i.ibb.co/jLvNjBM/somos-santa-fe.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c5eds/Somos_STF/SA_Live_dash_enc/Somos_STF.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c5eds/Somos_STF/SA_Live_dash_cenc/Somos_STF.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"E0ThjkXm5uXsCjAtdpyOUg\",\"k\":\"kTz-kLs68tQC6tpq1QziLQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS ROSARIO",
+          "image": "https://i.ibb.co/BCtZVZT/somos-rosario.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c5eds/Somos_Rosario/SA_Live_dash_enc/Somos_Rosario.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c5eds/Somos_Rosario/SA_Live_dash_cenc/Somos_Rosario.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"hj7X8mz1GFC57XNVRceIzg\",\"k\":\"eJ7fGQ14uu-1aejKCayGwg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS EL VALLE",
+          "image": "https://i.ibb.co/bdxBzMQ/somos-el-valle.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Somos_El_Valle/SA_Live_dash_enc/Somos_El_Valle.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Somos_El_Valle/SA_Live_dash_cenc/Somos_El_Valle.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"UT8gVr9A2RI5GP15OfvwZQ\",\"k\":\"B17m3Ztn2IvlZC6qUQ6Ryw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS RAFAELA",
+          "image": "https://i.ibb.co/b5KqPnJ/somos-rafaela.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Somos_Rafaela/SA_Live_dash_enc/Somos_Rafaela.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Somos_Rafaela/SA_Live_dash_cenc/Somos_Rafaela.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"cHG1syg869N20bqcblO6bg\",\"k\":\"h6bEyLqu-wcycOkvCStMJQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS SALTA-JUJUY",
+          "image": "https://i.ibb.co/qnXjFGd/somos-salta.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Somos_Salta/SA_Live_dash_enc/Somos_Salta.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Somos_Salta/SA_Live_dash_cenc/Somos_Salta.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"mHlUa8_YpCMc51AgYvQk-w\",\"k\":\"4HFpOv6j5Y-LKL9bIxHj_A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS CORRIENTES",
+          "image": "https://i.ibb.co/Jy849HS/somos-corrientes.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Somos_Corrientes/SA_Live_dash_enc/Somos_Corrientes.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Somos_Corrientes/SA_Live_dash_cenc/Somos_Corrientes.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"8BeaS6n0B9_e4FejP48iDA\",\"k\":\"4MPxHLHX-NF7ehUy8p7bCw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS BAHÍA BLANCA",
+          "image": "https://i.postimg.cc/dVXg9Y6G/somos-bahia-blanca.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Somos_Bahia_Blanca/SA_Live_dash_enc/Somos_Bahia_Blanca.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Somos_Bahia_Blanca/SA_Live_dash_cenc/Somos_Bahia_Blanca.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"ZMfp7U45MLVNAgwIpnkvEA\",\"k\":\"c3tjdNRJLowjPKLC66ybhQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS CHACO",
+          "image": "https://i.postimg.cc/kMf1cCXD/somos-chaco.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Somos_Resistencia/SA_Live_dash_enc/Somos_Resistencia.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Somos_Resistencia/SA_Live_dash_cenc/Somos_Resistencia.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"p8NXmvh1YKHbxZnIglFvlQ\",\"k\":\"zf4DM2zIDvfD3Z6xnymNBA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SOMOS RÍO CUARTO / RÍO TERCERO",
+          "image": "https://i.postimg.cc/bv6zJspx/somos-rio-4to-3ro.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Somos_Rio_4to/SA_Live_dash_enc/Somos_Rio_4to.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Somos_Rio_4to/SA_Live_dash_cenc/Somos_Rio_4to.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"UVgWWPe-NkE25pouXNUZHA\",\"k\":\"rZQZ08vgVy3ZKERdg_Qscg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL UNIVERSIDAD DE LA PLATA",
+          "image": "https://i.ibb.co/HFWVTGS/UNLP-TV.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Canal_Universidad/SA_Live_dash_enc/Canal_Universidad.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Canal_Universidad/SA_Live_dash_cenc/Canal_Universidad.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"k8QM7lil9BWCjMMtDIDTEQ\",\"k\":\"0AkG1x7mlRXNTcoRYtWufw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ELNUEVE TV BAHÍA BLANCA",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Elnuevetv_bahia_blanca_logocolor.svg/526px-Elnuevetv_bahia_blanca_logocolor.svg.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Canal9_Bahia_Blanca/SA_Live_dash_enc/Canal9_Bahia_Blanca.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Canal9_Bahia_Blanca/SA_Live_dash_cenc/Canal9_Bahia_Blanca.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"fM_II_rth4gys-Smn8tyog\",\"k\":\"1os5Srdo9KLsFIq4zaxG7w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL SIETE BAHÍA BLANCA",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Canal_Siete_Bahia_Blanca.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Canal7_Bahia_Blanca/SA_Live_dash_enc/Canal7_Bahia_Blanca.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Canal7_Bahia_Blanca/SA_Live_dash_cenc/Canal7_Bahia_Blanca.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"oVJDMgwKed76iBQlLj6MBw\",\"k\":\"BlnbBWMsAGHBJtt6ElgkmQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "9 NORDESTE",
+          "image": "https://i.ibb.co/KFLZJ1K/canal-9-de-resistencia.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/CH_9_Resistencia/SA_Live_dash_enc/CH_9_Resistencia.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/CH_9_Resistencia/SA_Live_dash_cenc/CH_9_Resistencia.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3eKXAO4EI-Gv44KMbyUSlQ\",\"k\":\"GSi2K8GRvSbDVxN9fZCYaA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL DOCE TV MISIONES",
+          "image": "https://i.ibb.co/dmC5qGD/doce-tv.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/CH_12_Posadas/SA_Live_dash_enc/CH_12_Posadas.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/CH_12_Posadas/SA_Live_dash_cenc/CH_12_Posadas.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"nJlqFGWs3cnD96Ldm4aqiA\",\"k\":\"orY-SMmb67Ur_NsYMO_dPg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ELOCHO TV TUCUMÁN",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Elocho_TV_nuevo_logo.png/456px-Elocho_TV_nuevo_logo.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Canal_8_Tucuman/SA_Live_dash_enc/Canal_8_Tucuman.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Canal_8_Tucuman/SA_Live_dash_cenc/Canal_8_Tucuman.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"d2DKoFi1G3zOFRwFOfpKjw\",\"k\":\"7dCGwQEe0sVMvoadDo2SiQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TELEFE CÓRDOBA",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Telefe_C%C3%B3rdoba_%282018%29.png",
+          "tvgId": "TelefeCordoba.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Canal_8_CBA/SA_Live_dash_enc/Canal_8_CBA.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Canal_8_CBA/SA_Live_dash_cenc/Canal_8_CBA.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"EDziFLTQTI603UNnDpVtrQ\",\"k\":\"IOAwV2uNxN8NHGjhavO8Dw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "AMÉRICA TUCUMÁN",
+          "image": "https://i.ibb.co/B6ZHDXy/america-tucuman.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/America_Tucuman/SA_Live_dash_enc/America_Tucuman.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/America_Tucuman/SA_Live_dash_cenc/America_Tucuman.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"7VQv2qRZhnHiaso-Fgr-1w\",\"k\":\"zbiAxgUjuevGG5ADxB-ASA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ELONCE TV SALTA",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Elonce_TV_Salta.png/439px-Elonce_TV_Salta.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Telefe_Salta/SA_Live_dash_enc/Telefe_Salta.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Telefe_Salta/SA_Live_dash_cenc/Telefe_Salta.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"bHpd45L4dDCOTdjyg38RFQ\",\"k\":\"nM-expIsQD1n0N95UlR1gQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TELEFE SANTA FE",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Telefe_Santa_Fe.png",
+          "tvgId": "TelefeSantaFe.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Canal_13_SFE/SA_Live_dash_enc/Canal_13_SFE.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Canal_13_SFE/SA_Live_dash_cenc/Canal_13_SFE.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"We-QVxFPRKSAti42prE3Tw\",\"k\":\"dO-XvFTfVlXDodT4Cxbo1w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL 10 TUCUMÁN",
+          "image": "https://i.ibb.co/vvknBFv/canal10-tucuman.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Ch10_Tucuman/SA_Live_dash_enc/Ch10_Tucuman.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Ch10_Tucuman/SA_Live_dash_cenc/Ch10_Tucuman.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"elN0CqUti1DMshiqtenVDg\",\"k\":\"53L6SkmXtQoP8E4u8oaoZA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL 9 LITORAL",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Canal_9_Litoral_2021.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Canal_9_Parana/SA_Live_dash_enc/Canal_9_Parana.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Canal_9_Parana/SA_Live_dash_cenc/Canal_9_Parana.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3Vc4WPNBQGa5KS72OXpcPA\",\"k\":\"WT619_rM5CQP96Xyav1H4A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TELEFE ROSARIO",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Telefe_Rosario.png",
+          "tvgId": "TelefeRosario.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Canal_5_Rosario/SA_Live_dash_enc/Canal_5_Rosario.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Canal_5_Rosario/SA_Live_dash_cenc/Canal_5_Rosario.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"xhtayOFmS_W1ROkuoll-HA\",\"k\":\"k4Q3rCXwoY4E78Ggg0ie3A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ELTRES TV ROSARIO",
+          "image": "https://i.ibb.co/jvJwYdR/eltrestv.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Canal_3_Rosario/SA_Live_dash_enc/Canal_3_Rosario.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Canal_3_Rosario/SA_Live_dash_cenc/Canal_3_Rosario.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"ZiRH31IftZC3KxoRZxwq_Q\",\"k\":\"gcIExEOYfXsXZYfWJqEkoA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANALC ARG",
+          "image": "https://i.ibb.co/F6bXsYs/canal-c.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c5eds/Canal_C/SA_Live_dash_enc/Canal_C.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c5eds/Canal_C/SA_Live_dash_cenc/Canal_C.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"moZsqYvvI1GmjkhDE5-Acw\",\"k\":\"sIkwd2U9HvhCobZdizRFWg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL LOCAL DE VILLA CARLOS PAZ",
+          "image": "https://i.ibb.co/5RH9HTB/next-multimedio.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Local_Carlos_Paz/SA_Live_dash_enc/Local_Carlos_Paz.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Local_Carlos_Paz/SA_Live_dash_cenc/Local_Carlos_Paz.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"eARgkZTccUW_KXFTJ2CW0g\",\"k\":\"A9P049CzU2La393OEN7gDA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL 7 NEUQUÉN",
+          "image": "https://3.bp.blogspot.com/-NSUeAruWY9g/WHvPTwTJjSI/AAAAAAAABZU/8JNdfvDLjlIabo6CyqiujRkpt8h9B3-wgCLcB/s1600/canal7-neuquen.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Telefe_Neuquen/SA_Live_dash_enc/Telefe_Neuquen.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Telefe_Neuquen/SA_Live_dash_cenc/Telefe_Neuquen.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"VYKLcouK_-bR1X0FACVkXQ\",\"k\":\"isEe1tDMrqw_ghhBn2W7lA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "EL DOCE CÓRDOBA",
+          "image": "https://i.ibb.co/60sFBfY/og-image.jpg",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Canal_12_CBA/SA_Live_dash_enc/Canal_12_CBA.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Canal_12_CBA/SA_Live_dash_cenc/Canal_12_CBA.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"kEImQNPoRhWfpFD4OHDtSg\",\"k\":\"q7PNlK7OGkYt8lqPIQhcyg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL 10 DE CÓRDOBA",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Canal_10_C%C3%B3rdoba_%28Logo_2018%29.png/240px-Canal_10_C%C3%B3rdoba_%28Logo_2018%29.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/Canal10_CBA_HD/SA_Live_dash_enc/Canal10_CBA_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/Canal10_CBA_HD/SA_Live_dash_cenc/Canal10_CBA_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"bYX8xwmJ0Nvo1w3XCkYpwA\",\"k\":\"qVMpAZL9XbW_eTaojsxodw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CBA 24N",
+          "image": "https://i.ibb.co/K2sJwVC/canal-u.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c4eds/CBA24/SA_Live_dash_enc/CBA24.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c4eds/CBA24/SA_Live_dash_cenc/CBA24.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"uT5s5rT7UbiQrFfYwLakAg\",\"k\":\"U-skmdjFfPb56oh8hoPFkQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL U CÓRDOBA",
+          "image": "https://i.ibb.co/K2sJwVC/canal-u.png",
+          "url": "https://stream.arcast.live/canalu/canalu/playlist.m3u8"
+        },
+        {
+          "name": "TIERRA MÍA",
+          "image": "https://i.ibb.co/N2vPTQJ/tierramia-tv.png",
+          "tvgId": "TierraMiaTV.ar",
+          "url": "https://stream-gtlc.telecentro.net.ar:443/hls/tierramiahls/main.m3u8"
+        },
+        {
+          "name": "NORTE GRANDE FEDERAL",
+          "image": "https://i.ibb.co/tmD1qDR/NORTE-GRANDE-FEDERAL.png",
+          "url": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8"
+        },
+        {
+          "name": "ELPRINGLESE",
+          "image": "https://i.ibb.co/VtK5R3B/Whats-App-Image-2023-08-09-at-8-41-47-PM.jpg",
+          "url": "https://videostream.shockmedia.com.ar:19360/elpringlense/elpringlense.m3u8"
+        },
+        {
+          "name": "MULTIVISIÓN CABLE",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTeXahKeeZUDnqJqGIhGP2kjSU5U0qCwpmGY_IpN596w&s",
+          "url": "https://videostream.shockmedia.com.ar:19360/multivisioncable/multivisioncable.m3u8"
+        },
+        {
+          "name": "MULTIVISIÓN FEDERAL",
+          "image": "https://i.ibb.co/wrt351v/CANAL-9-MULTIVISION.png",
+          "url": "https://panel.host-live.com/825000/825000/.m3u8"
+        },
+        {
+          "name": "CANAL 7 SALTA",
+          "image": "https://canal7salta.com/wp-content/uploads/2017/08/cropped-cropped-LOGO-1.png",
+          "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8"
+        },
+        {
+          "name": "CANAL 10 NORTE VISIÓN",
+          "image": "https://i.ibb.co/WGsKp4q/10-norte-vision.png",
+          "url": "https://vivo.solumedia.com:19360/nortevision/nortevision.m3u8"
+        },
+        {
+          "name": "CHILECITO TV",
+          "image": "https://diariochilecito.com/wp-content/uploads/2022/09/Chilecito-TV.jpg",
+          "url": "https://vivo.solumedia.com:19360/grupoemail/grupoemail.m3u8"
+        },
+        {
+          "name": "SPTV SAN PEDRO",
+          "image": "https://i.ibb.co/FhkmTQm/sptv32.png",
+          "url": "https://srv2.zcast.com.br/sptv32/sptv32/playlist.m3u8"
+        },
+        {
+          "name": "GEN TV",
+          "image": "https://i.ibb.co/gwqmxvD/gen-tv-ar.png",
+          "url": "https://ssh101stream.ssh101.com/akamaissh101/ssh101/gentv/chunks.m3u8"
+        },
+        {
+          "name": "STREAM MAX JUJUY",
+          "image": "https://i.ibb.co/ZVV4xjF/stream-max.png",
+          "url": "https://srv6.zcast.com.br/streamax/streamax/playlist.m3u8"
+        },
+        {
+          "name": "CHAMAMÉ TV CORRIENTES",
+          "image": "https://static-cdn.jtvnw.net/jtv_user_pictures/c14e9545-b484-473a-b31d-680b95e4de4c-profile_image-70x70.png",
+          "url": "https://srv2.zcast.com.br/chamame/chamame/playlist.m3u8"
+        },
+        {
+          "name": "EL NUEVE TELEVIDA",
+          "image": "https://i.ibb.co/s99234L/el-nueve-televida.png",
+          "url": "https://unlimited1-buenosaires.dps.live/televidaar/televidaar.smil/playlist.m3u8"
+        },
+        {
+          "name": "NEOX TV SALTA",
+          "image": "http://www.radiosargentina.com.ar/png/VINEOXTV.png",
+          "url": "https://tv.streamcasthd.com:3076/live/sonicaargentinalive.m3u8"
+        },
+        {
+          "name": "CANAL 2 JUJUY",
+          "image": "https://i.ibb.co/XLJ5cc3/descarga-1.png",
+          "url": "https://api.new.livestream.com/accounts/679322/events/3782013/live.m3u8"
+        },
+        {
+          "name": "CANAL 7 JUJUY",
+          "image": "https://i.ibb.co/ZGSTNsG/canal7jujuy.png",
+          "url": "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8"
+        },
+        {
+          "name": "CANAL 11 MACHAGAY CHACO",
+          "image": "https://oncedigital.com.ar/wp-content/uploads/2022/11/cropped-qqqqqq.png",
+          "url": "https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8"
+        },
+        {
+          "name": "CANAL 13 LA RIOJA",
+          "image": "https://i.ibb.co/1ZC4K4q/Canal-13-La-Rioja.png",
+          "url": "http://arcast.net:1935/mp/mp/playlist.m3u8"
+        },
+        {
+          "name": "MULTIPLATAFORMA FENIX LA RIOJA",
+          "image": "https://www.fenix951.com.ar/nuevo_2013/a2017/assets/imgapp/logo_2022.png",
+          "url": "https://stmv5.livecastv.com/fenixrioja/fenixrioja/chunklist_w1537275573.m3u8"
+        },
+        {
+          "name": "CANAL 9 LA RIOJA",
+          "image": "https://static.wikia.nocookie.net/logopedia/images/e/e9/Canal_9_La_Rioja_%28Logo_2020%29.png/revision/latest?cb=20200822024430",
+          "url": "https://inliveserver.com:1936/12014/12014//playlist.m3u8"
+        },
+        {
+          "name": "CANAL 6 POSADAS",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/C6Digital.png",
+          "url": "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8"
+        },
+        {
+          "name": "SILVER CHANNEL",
+          "image": "https://iot.org.ar/wp-content/uploads/2020/12/logo-silver-channel.jpg",
+          "url": "https://panel.dattalive.com:1935/8158/8158/.m3u8"
+        },
+        {
+          "name": "TELESOL SAN JUAN",
+          "image": "https://blogger.googleusercontent.com/img/a/AVvXsEh22HLOvcbVaj4pGjczTx7AzsBBzQnwK2-A2GKG0k5ra6Lb0d-ZIPtYLL6dhUtcf4JadySzyVl6iiqXHyLPvBkUSbmtVeDKAvdGXmE9CvTQj0eFL7nGokEJ685pSZY4mogX5CXzcohWwQHkzik7AWyNrbiKcLUS7T2MkwECpqm7mkilreqDen_eSF8_=s170",
+          "url": "https://cnnsanjuan.com:9999/live/telesol/playlist.m3u8"
+        },
+        {
+          "name": "BRAGADO TV",
+          "image": "https://www.bragadotv.com.ar/images/custom/logo-social.jpg",
+          "url": "https://inliveserver.com:1936/12000/12000/playlist.m3u8"
+        },
+        {
+          "name": "CANAL 4 SAN JUAN",
+          "image": "https://static.wikia.nocookie.net/logopedia/images/0/08/Cuatro093d.png",
+          "url": "https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8"
+        },
+        {
+          "name": "CANAL 4 JUJUY",
+          "image": "https://s3.amazonaws.com/static-c4-1/assets/img/logos/elcuatro-logo-100x124.png",
+          "url": "https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:manifest.smil/playlist.m3u8"
+        },
+        {
+          "name": "RTN NEUQUÉN",
+          "image": "https://i.ibb.co/Fqf4R9T/descarga.jpg",
+          "url": "http://media.neuquen.gov.ar/rtn/television/playlist.m3u8"
+        },
+        {
+          "name": "CANAL 22 BUENOS AIRES",
+          "image": "https://static.wikia.nocookie.net/tvficticia/images/9/94/Canal22.png/revision/latest?cb=20230606194222&path-prefix=es",
+          "url": "https://5f700d5b2c46f.streamlock.net:443/canal22/canal22/playlist.m3u8"
+        },
+        {
+          "name": "CANAL 34 SAN JUAN",
+          "image": "https://i.ibb.co/ySBWJKL/canal-34-san-juan.png",
+          "url": "http://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8"
+        },
+        {
+          "name": "ALBARDÓN TV",
+          "image": "https://yt3.googleusercontent.com/6vt8JAXtQs3RxTcSBs2oSDQV1STdC9cO7Q_36OXRoajKbIaCJn0kwbEIItqs45937SCj0Gca=s176-c-k-c0x00ffffff-no-rj",
+          "url": "https://vd01.streaminghd.net.ar:3293/stream/play.m3u8"
+        },
+        {
+          "name": "CANAL 7 SANTIAGO DEL ESTERO",
+          "image": "https://4.bp.blogspot.com/-6HfJdVSoY6c/VpvBVOLh5VI/AAAAAAAAApg/4i-7-4KOyL0/s1600/c7-castv-2015.png",
+          "url": "https://stream.arcast.com.ar/envivo/castv/playlist.m3u8"
+        },
+        {
+          "name": "SOMOS UNO",
+          "image": "https://i.ibb.co/TbC03fh/somos-uno.png",
+          "url": "https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8"
+        },
+        {
+          "name": "CIUDAD TV RESISTENCIA",
+          "image": "https://i.ibb.co/w4yG5bz/ciudadtv.png",
+          "url": "https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8"
+        },
+        {
+          "name": "CANAL 13 RIO CUARTO",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Canal_13_R%C3%ADo_Cuarto_%28Logo_2008%29.png/240px-Canal_13_R%C3%ADo_Cuarto_%28Logo_2008%29.png",
+          "url": "http://190.123.83.134:8080/hls/tdtv/index.m3u8"
+        },
+        {
+          "name": "CANAL 13 SAN LUIS MÁS",
+          "image": "https://i.ibb.co/D8kbHMH/canal13-san-luis.png",
+          "url": "https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8"
+        },
+        {
+          "name": "13 MAX TELEVISIÓN",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Logo_13max_HD.png",
+          "url": "http://coninfo.net:1935/13maxhd/live13maxtvnuevo/playlist.m3u8"
+        },
+        {
+          "name": "TELE POSADAS +",
+          "image": "https://i.ibb.co/r36hkJk/teleposadasplus.png",
+          "url": "https://glb.bozztv.com/glb/ssh101/teleposadasplus/index.m3u8"
+        },
+        {
+          "name": "TELE POSADAS",
+          "image": "https://i.ibb.co/Ldk9nfk/tele-posadas.png",
+          "url": "https://videostream.shockmedia.com.ar:19360/teleposadas/teleposadas.m3u8"
+        },
+        {
+          "name": "T5 SATELITAL",
+          "image": "https://i.ibb.co/tp0tdM8/T5-Satelital.png",
+          "url": "http://stream.t5satelital.blog/hls/t5satelital.m3u8"
+        },
+        {
+          "name": "5TV CORRIENTES",
+          "image": "https://i.ibb.co/vsCcXw9/5tvar.png",
+          "url": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8"
+        },
+        {
+          "name": "LAPACHO CANAL 11",
+          "image": "https://i.ibb.co/DR0Fdyv/lapacho-canal-11.png",
+          "url": "https://vivo.solumedia.com:19360/lapacho/lapacho.m3u8"
+        },
+        {
+          "name": "CANAL 3 FORMOSA",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/LOGO_CANAL_3.png/350px-LOGO_CANAL_3.png",
+          "url": "http://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "name": "Infantiles",
+      "stations": [
+        {
+          "name": "CARTOONITO",
+          "image": "https://i.ibb.co/rx04nzW/cartoonito.png",
+          "tvgId": "Cartoonito.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Boomerang/SA_Live_dash_enc/Boomerang.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Boomerang/SA_Live_dash_cenc/Boomerang.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"2w6X6WIF1UVHGsmCREzz4w\",\"k\":\"kLi_bRyM-HYfdUcPGC490Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CARTOON NETWORK",
+          "image": "https://i.ibb.co/C2PTPBd/cartoon-network.png",
+          "tvgId": "CartoonNetwork.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/CartoonNetwork/SA_Live_dash_enc/CartoonNetwork.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/CartoonNetwork/SA_Live_dash_cenc/CartoonNetwork.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"5360743HrYGR3HHQT4_Dsw\",\"k\":\"tPk5ipJh0R_NYBis_6uU0Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY KIDS",
+          "image": "https://i.ibb.co/sQVsMMN/discovery-kids.png",
+          "tvgId": "DiscoveryKids.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Discovery_Kids/SA_Live_dash_enc/Discovery_Kids.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Discovery_Kids/SA_Live_dash_cenc/Discovery_Kids.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"CiyEatkOtlxpezHhsHKLUw\",\"k\":\"nMaQepX-DEJBpxA_JWUPZA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISNEY CHANNEL",
+          "image": "https://i.ibb.co/vdfh1bd/disney-channel.png",
+          "tvgId": "DisneyChannel.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/DisneyChannelHD/SA_Live_dash_enc/DisneyChannelHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/DisneyChannelHD/SA_Live_dash_cenc/DisneyChannelHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"E4mB7V91UnIyWTr0ySyQBw\",\"k\":\"DwXHi9fovD6eD3CMFCTzSw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISNEY JR.",
+          "image": "https://i.ibb.co/KjzPznS/Disney-Jr.png",
+          "tvgId": "DisneyJunior.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/DisneyJr/SA_Live_dash_enc/DisneyJr.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/DisneyJr/SA_Live_dash_cenc/DisneyJr.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"vSnEpTjyiEXOM1gREXSUKA\",\"k\":\"RtlYn0GhHDY3wHxgSVberA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "NICKELODEON",
+          "image": "https://i.ibb.co/KN9K9xN/nickelodeon.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Nickelodeon/SA_Live_dash_enc/Nickelodeon.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Nickelodeon/SA_Live_dash_cenc/Nickelodeon.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"iaa-MqNyJVR1wD2RC-Hq6A\",\"k\":\"REasmHIEVwu-u47lpJRZAw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "NICK JR.",
+          "image": "https://i.ibb.co/CQvYQWW/nick-jr.webp",
+          "tvgId": "NickJr..ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Nick_Jr/SA_Live_dash_enc/Nick_Jr.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Nick_Jr/SA_Live_dash_cenc/Nick_Jr.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"jh-ytZudg8EUZstUsxko4g\",\"k\":\"O_GejYlW2sqR2v-3RvCLsQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "BABY TV",
+          "image": "https://i.ibb.co/S5P0N4w/baby-tv.png",
+          "tvgId": "BabyTV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/BabyTV/SA_Live_dash_enc/BabyTV.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/BabyTV/SA_Live_dash_cenc/BabyTV.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"ngnwo-y5MlguDzvGphlMjQ\",\"k\":\"bSNjt7p2gOo79ty60e-lvw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "TOONCAST",
+          "image": "https://i.ibb.co/8bgMYCy/tooncast.png",
+          "tvgId": "Tooncast.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Tooncast/SA_Live_dash_enc/Tooncast.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Tooncast/SA_Live_dash_cenc/Tooncast.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"G58L24fkWcyaAvFqWPseig\",\"k\":\"4RLnHxuZHWHdJnGeLekDtg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "PAKA PAKA",
+          "image": "https://i.ibb.co/GcBkPWT/paka-paka.png",
+          "tvgId": "Pakapaka.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/PAKA_PAKA/SA_Live_dash_enc/PAKA_PAKA.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/PAKA_PAKA/SA_Live_dash_cenc/PAKA_PAKA.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"M0ABsvJkTfm9816S0rifjw\",\"k\":\"R17IfYbtBjbbttbZ1KQ7tw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "PLIM PLIM",
+          "image": "https://i.ibb.co/HgqtG9q/plim-plim.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Plim_Plim/SA_Live_dash_enc/Plim_Plim.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Plim_Plim/SA_Live_dash_cenc/Plim_Plim.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"WzTsW-mn05Tl9JpepVrE9g\",\"k\":\"PozKb5RaOkyZhK5SjCQHuQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "KIDOO",
+          "image": "https://i.postimg.cc/vHPRwZy8/KID00.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Kidoo/SA_Live_dash_enc/Kidoo.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Kidoo/SA_Live_dash_cenc/Kidoo.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"3NiTN6UBq5KcAaA5d0CJ3A\",\"k\":\"6WzHvpE5qNWBs_Xuvr_BDQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DREAMWORKS",
+          "image": "https://i.ibb.co/10jGH2z/dreamworks.png",
+          "tvgId": "Dreamworks.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Dreamworks/SA_Live_dash_enc/Dreamworks.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Dreamworks/SA_Live_dash_cenc/Dreamworks.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"fzDEPkdURBIiH9ZCAdkvSw\",\"k\":\"-D0J11oJRrHXGqSMIBtNiw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Documentales",
+      "stations": [
+        {
+          "name": "HISTORY",
+          "image": "https://i.ibb.co/qs3nD32/history.png",
+          "tvgId": "History.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/HistoryHD/SA_Live_dash_enc/HistoryHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/HistoryHD/SA_Live_dash_cenc/HistoryHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"sQ5I6wyZQAFeKN_nY3tI-g\",\"k\":\"TfJS-V3nCSO3NvP2WYIctw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HISTORY 2",
+          "image": "https://i.ibb.co/S5wRHk1/H2-logo.png",
+          "tvgId": "History2.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/History_2/SA_Live_dash_enc/History_2.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/History_2/SA_Live_dash_cenc/History_2.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"bgjqhc2_XT0gidXppTSdjA\",\"k\":\"zNsT1tR3dYlEUqBinJhrZw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY CHANNEL",
+          "image": "https://i.ibb.co/KhqSm7y/discovery-channel.png",
+          "tvgId": "DiscoveryChannel.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/DiscoveryHD/SA_Live_dash_enc/DiscoveryHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/DiscoveryHD/SA_Live_dash_cenc/DiscoveryHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"9Vrsd12SzqQeoPgLhhVJWg\",\"k\":\"iSfzJpMcalrzjQzXzXRDOA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY H&H",
+          "image": "https://i.ibb.co/3fb7GMm/discovery-h-h-en-vivo.png",
+          "tvgId": "DiscoveryHomeAndHealth.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/DiscoveryHomeHealthHD/SA_Live_dash_enc/DiscoveryHomeHealthHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/DiscoveryHomeHealthHD/SA_Live_dash_cenc/DiscoveryHomeHealthHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"bivCs8lGTEB69tBVm7Xh6g\",\"k\":\"Q-xeaYtvYKD0HWBJCaJRhg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY ID",
+          "image": "https://i.ibb.co/x7y4DDx/Investigation-Discovery-Logo2020-svg.png",
+          "tvgId": "InvestigationDiscovery.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/ID/SA_Live_dash_enc/ID.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/ID/SA_Live_dash_cenc/ID.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"KmCUiBoUhtyKPv5r6fIgFw\",\"k\":\"3bhhOlp0mpPZu8RFWSmN4A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY SCIENCE",
+          "image": "https://i.ibb.co/PQG6JkM/discovery-science-en-vivo.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Discovery_Science/SA_Live_dash_enc/Discovery_Science.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Discovery_Science/SA_Live_dash_cenc/Discovery_Science.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"yfzZcJs4BYyiyQuD6BvAOQ\",\"k\":\"-3NuZcKnJImH5Yoqfm1Jpg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY TURBO",
+          "image": "https://i.ibb.co/XSdhyxK/discovery-turbo-en-vivo.png",
+          "tvgId": "DiscoveryTurbo.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/DiscoveryTurbo/SA_Live_dash_enc/DiscoveryTurbo.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/DiscoveryTurbo/SA_Live_dash_cenc/DiscoveryTurbo.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"D1Xsxkhryun9P1MnH8Fq2A\",\"k\":\"7rffWWn8WLV3Hy87x1Aq1Q\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY THEATER",
+          "image": "https://i.ibb.co/sCH8nhn/discovery-theater-en-vivo.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Theater_HD/SA_Live_dash_enc/Theater_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Theater_HD/SA_Live_dash_cenc/Theater_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"524N2V8hh3cKb6n3LXYA9Q\",\"k\":\"vKsw2tVSKPzQqJpTS3tPBA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY TLC",
+          "image": "https://i.ibb.co/gdBSMj7/tlc.png",
+          "tvgId": "TLC.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/TLC/SA_Live_dash_enc/TLC.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/TLC/SA_Live_dash_cenc/TLC.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"Jxj9nqNJKkd72RxR00gYXQ\",\"k\":\"l51U5Gfvyse16hjVD3TuCA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "DISCOVERY WORLD",
+          "image": "https://i.ibb.co/k1bDtQS/discovery-world-en-vivo.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Discovery_World_HD/SA_Live_dash_enc/Discovery_World_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Discovery_World_HD/SA_Live_dash_cenc/Discovery_World_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"MeS4q5m1p714EoNHAYJd2Q\",\"k\":\"_p5ujCKw0zuqrolbnQMXqg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "NATIONAL GEOGRAPHIC",
+          "image": "https://i.ibb.co/tmGdKgj/natgeo.png",
+          "tvgId": "NationalGeographic.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/NatGeoHD/SA_Live_dash_enc/NatGeoHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/NatGeoHD/SA_Live_dash_cenc/NatGeoHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"c3NcF0BGTJnMo_-0UMFYEQ\",\"k\":\"uSQdCDyQL6YV5PeACBrpJg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ANIMAL PLANET",
+          "image": "https://i.ibb.co/Wz6HfRy/animal-planet.png",
+          "tvgId": "AnimalPlanet.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/AnimalPlanet/SA_Live_dash_enc/AnimalPlanet.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/AnimalPlanet/SA_Live_dash_cenc/AnimalPlanet.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"vTORzww1aS26yha3YWniEQ\",\"k\":\"DdOSSgewpAUfbbHVfnWnAA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HGTV",
+          "image": "http://78.47.174.211/logos/hgtv.png",
+          "tvgId": "HGTV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Home_and_Garden/SA_Live_dash_enc/Home_and_Garden.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Home_and_Garden/SA_Live_dash_cenc/Home_and_Garden.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"-wuFDITO3lIGHPb4T85sww\",\"k\":\"895cidBs6Zp2vfIHA9o8wg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "SUN CHANNEL",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Sun_Channel_logo.svg/240px-Sun_Channel_logo.svg.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Sun_Channel/SA_Live_dash_enc/Sun_Channel.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Sun_Channel/SA_Live_dash_cenc/Sun_Channel.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"FYF3aSqjRj6uX04fckA-nA\",\"k\":\"HGwCb7qc9-y1dse-3ODq1A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "EL GOURMET",
+          "image": "http://78.47.174.211/logos/elgourmet.png",
+          "tvgId": "ElGourmet.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c3eds/Gourmet/SA_Live_dash_enc/Gourmet.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c3eds/Gourmet/SA_Live_dash_cenc/Gourmet.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"i95PyndXxsnxWnutpo3yug\",\"k\":\"ibp4WE92EvD8zGLSYENDPg\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Musica",
+      "stations": [
+        {
+          "name": "FLOW MUSIC",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Flow_Music_XP/SA_Live_dash_enc/Flow_Music_XP.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Flow_Music_XP/SA_Live_dash_cenc/Flow_Music_XP.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"sqrkSnQUS-iyEY4g0UErqw\",\"k\":\"inrpltEtjV1WN9EET44Itw\"}],\"type\":\"temporary\"}",
+          "image": "https://i.ibb.co/jhrG266/flow-music.png",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FLOW MUSIC 1",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Flow_Music_1/SA_Live_dash_enc/Flow_Music_1.mpd",
+          "drm_scheme": "clearkey",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"80zXcJ8JPSPU2wCRB9loYg\",\"k\":\"2KgpE42XC0XoZ8lzOjGy8A\"}],\"type\":\"temporary\"}",
+          "image": "https://i.ibb.co/hB8Tgvz/flow-music-1.png",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          },
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Flow_Music_1/SA_Live_dash_cenc/Flow_Music_1.mpd"
+        },
+        {
+          "name": "FLOW MUSIC 2",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Flow_Music_2/SA_Live_dash_enc/Flow_Music_2.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Flow_Music_2/SA_Live_dash_cenc/Flow_Music_2.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"WWtZlYCzmuLzxBP36uNpAg\",\"k\":\"LX49XTH2hpD9h3oRH4To4w\"}],\"type\":\"temporary\"}",
+          "image": "https://i.ibb.co/WD5sH68/flow-music-2.png",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "QUIERO MÚSICA TV",
+          "image": "https://i.ibb.co/4mXYMzX/quiero.png",
+          "tvgId": "Quiero.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Quiero_HD/SA_Live_dash_enc/Quiero_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Quiero_HD/SA_Live_dash_cenc/Quiero_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"o1SwyCo6cgxKb1LtWhGQ9A\",\"k\":\"RadtzITwWM-ryLlY1zA7KA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "HTV",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Htv_logo.svg/1200px-Htv_logo.svg.png",
+          "tvgId": "HTV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/HTV/SA_Live_dash_enc/HTV.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/HTV/SA_Live_dash_cenc/HTV.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"2uzvX-MvTOCDxqDGknVdag\",\"k\":\"1CJ_JDiam6dykyFLk-sNfQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "VORTERIX",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Vorterix.jpg",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Vorterix/SA_Live_dash_enc/Vorterix.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Vorterix/SA_Live_dash_cenc/Vorterix.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"6r4sIjUMJsfwrYSzSTLwjQ\",\"k\":\"OfoGg27A-B2N2bbgGjBw4w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "CANAL DE LA MUSICA",
+          "image": "https://1.bp.blogspot.com/-_tE8VO8HMnA/X0_XRjluTAI/AAAAAAAA6Ts/-pyWu9d-VyAKrBlIG1S84e2hVSWEfoHagCLcBGAsYHQ/s0/cm-elcanaldelamusica.png",
+          "tvgId": "CanalDeLaMusica.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/CM/SA_Live_dash_enc/CM.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/CM/SA_Live_dash_cenc/CM.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"aC82tXNvRWCVHKFLgNKVJA\",\"k\":\"Osy3KQZ6ObO4FD8bRHudJQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "NICKMUSIC",
+          "image": "https://i.postimg.cc/66SX0g0V/Nick-Music.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/Nickmusic/SA_Live_dash_enc/Nickmusic.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/Nickmusic/SA_Live_dash_cenc/Nickmusic.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"6ubBLMqzSeauZ1q27YpHbA\",\"k\":\"Sk_YbqnbRBfshsI30xEbGA\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "ALLEGROHD",
+          "image": "https://i.ibb.co/ts85rN6/allegro.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/AllegroHD/SA_Live_dash_enc/AllegroHD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/AllegroHD/SA_Live_dash_cenc/AllegroHD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"5V5huBuZLWwhRmiR1yFX6Q\",\"k\":\"Vm00G_cgmoiXbnXCCtesog\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "MTV",
+          "image": "https://i.ibb.co/HqPNtN1/mtv.png",
+          "tvgId": "MTV.ar",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c6eds/MTV_HD/SA_Live_dash_enc/MTV_HD.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c6eds/MTV_HD/SA_Live_dash_cenc/MTV_HD.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"DJ6z6tOKEirEYK2WqOv9Lg\",\"k\":\"Zr-_pESeuLwbz3V31b_6rQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "MTV 00s",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/MTV_00s_remaster.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/MTV00/SA_Live_dash_enc/MTV00.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/MTV00/SA_Live_dash_cenc/MTV00.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"HwwJ7Z5YQc-Ge6brPN_WHQ\",\"k\":\"gCyJxrrmokWqr89AwZhvwQ\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FLOW MUSIC",
+          "image": "https://i.ibb.co/jhrG266/flow-music.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Flow_Music_XP/SA_Live_dash_enc/Flow_Music_XP.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Flow_Music_XP/SA_Live_dash_cenc/Flow_Music_XP.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"sqrkSnQUS-iyEY4g0UErqw\",\"k\":\"inrpltEtjV1WN9EET44Itw\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FLOW MUSIC 1",
+          "image": "https://i.ibb.co/hB8Tgvz/flow-music-1.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Flow_Music_1/SA_Live_dash_enc/Flow_Music_1.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Flow_Music_1/SA_Live_dash_cenc/Flow_Music_1.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"80zXcJ8JPSPU2wCRB9loYg\",\"k\":\"2KgpE42XC0XoZ8lzOjGy8A\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        },
+        {
+          "name": "FLOW MUSIC 2",
+          "image": "https://i.ibb.co/WD5sH68/flow-music-2.png",
+          "url": "https://edge5-hr.cvattv.com.ar/tok_{token}/live/c7eds/Flow_Music_2/SA_Live_dash_enc/Flow_Music_2.mpd",
+          "license_type": "clearkey",
+          "token": "https://cdn.cvattv.com.ar/live/c7eds/Flow_Music_2/SA_Live_dash_cenc/Flow_Music_2.mpd",
+          "license_key": "{\"keys\":[{\"kty\":\"oct\",\"kid\":\"WWtZlYCzmuLzxBP36uNpAg\",\"k\":\"LX49XTH2hpD9h3oRH4To4w\"}],\"type\":\"temporary\"}",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "Origin": "https://portal.app.flow.com.py",
+            "Referer": "https://portal.app.flow.com.py/"
+          }
+        }
+      ]
+    }
+  ]
+}

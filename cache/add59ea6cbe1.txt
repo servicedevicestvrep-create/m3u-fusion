@@ -1,0 +1,74 @@
+{
+  "name": "PlayTv Canales",
+  "image": "https://static.vecteezy.com/system/resources/thumbnails/000/660/306/small/PLAY_COLORFUL_ABSTRACT_LOGO_Design.jpg",
+  "author": "Mas listas clic aqui",
+  "url": "https://linktr.ee/ILOVEMYTV",
+  "info": "Comparti esta codigo con tus amigos para que lo usen en clippy 8572580",
+  "groups": [
+    {
+      "name": "Instalá las apps",
+      "stations": [
+        {
+          "name": "TV CLASICA",
+          "image": "https://i.postimg.cc/VvyFWzQs/5ca14b41-4d30-4d40-96ad-fcea786ee5de.png",
+          "url": "https://opchannel01.tigosports.com.py/ccur-session/69fdb8d0c6/rolling-buffer/TigoSP4_WM/TigoSP4_WM/transmux/index.mpd?ccur_pg=primary",
+          "license_type": "clearkey",
+          "headers": {
+            "Origin": "https://www.tigosports.com.py",
+            "Referer": "https://www.tigosports.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "Teleplay worldtv2",
+          "image": "https://i.postimg.cc/VvyFWzQs/5ca14b41-4d30-4d40-96ad-fcea786ee5de.png",
+          "url": "https://opchannel01.tigosports.com.py/ccur-session/69ffb8d0c6/rolling-buffer/APP_CHN2/APP_CHN2/transmux/index.mpd?ccur_pg=primary",
+          "license_type": "clearkey",
+          "headers": {
+            "Origin": "https://www.tigosports.com.py",
+            "Referer": "https://www.tigosports.com.py/",
+            "User-Agent": "Mozilla//5.0 (Windows NT 10.0; Win64; x64) AppleWebKit//537.36 (KHTML, like Gecko) Chrome//147.0.0.0 Safari//537.36"
+          }
+        }
+      ]
+    },
+    {
+      "name": "UNITE A LOS CANALES",
+      "stations": [
+        {
+          "name": "T.ME/TELEPLAY24",
+          "image": "https://i.postimg.cc/VvyFWzQs/5ca14b41-4d30-4d40-96ad-fcea786ee5de.png",
+          "url": "https://opchannel01.tigosports.com.py/ccur-session/69fdb8d0c6/rolling-buffer/TigoSP4_WM/TigoSP4_WM/transmux/index.mpd?ccur_pg=primary",
+          "license_type": "clearkey",
+          "headers": {
+            "Origin": "https://www.tigosports.com.py",
+            "Referer": "https://www.tigosports.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "T.ME/WORLDTV6",
+          "image": "https://i.postimg.cc/VvyFWzQs/5ca14b41-4d30-4d40-96ad-fcea786ee5de.png",
+          "url": "https://opchannel01.tigosports.com.py/ccur-session/69fdb8d0c6/rolling-buffer/TigoSP4_WM/TigoSP4_WM/transmux/index.mpd?ccur_pg=primary",
+          "license_type": "clearkey",
+          "headers": {
+            "Origin": "https://www.tigosports.com.py",
+            "Referer": "https://www.tigosports.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          }
+        },
+        {
+          "name": "T.ME/WORLDTV2",
+          "image": "https://i.postimg.cc/VvyFWzQs/5ca14b41-4d30-4d40-96ad-fcea786ee5de.png",
+          "url": "https://opchannel01.tigosports.com.py/ccur-session/69ffb8d0c6/rolling-buffer/APP_CHN2/APP_CHN2/transmux/index.mpd?ccur_pg=primary",
+          "license_type": "clearkey",
+          "headers": {
+            "Origin": "https://www.tigosports.com.py",
+            "Referer": "https://www.tigosports.com.py/",
+            "User-Agent": "Mozilla//5.0 (Windows NT 10.0; Win64; x64) AppleWebKit//537.36 (KHTML, like Gecko) Chrome//147.0.0.0 Safari//537.36"
+          }
+        }
+      ]
+    }
+  ]
+}
