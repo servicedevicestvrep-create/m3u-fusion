@@ -1,0 +1,454 @@
+{
+  "name": "Canales España",
+  "image": "https://img.icons8.com/bubbles/1200/spain.jpg",
+  "author": "TVLIBRE",
+  "url": "",
+  "info": "",
+  "groups": [
+    {
+      "name": "España",
+      "stations": [
+        {
+          "name": "24H TV HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457969.m3u8"
+        },
+        {
+          "name": "A3series HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457970.m3u8"
+        },
+        {
+          "name": "AMC HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457972.m3u8"
+        },
+        {
+          "name": "Antena 3 HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457973.m3u8"
+        },
+        {
+          "name": "AXN HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457974.m3u8"
+        },
+        {
+          "name": "AXN White HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457975.m3u8"
+        },
+        {
+          "name": "Bemad HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457976.m3u8"
+        },
+        {
+          "name": "Betis TV HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457977.m3u8"
+        },
+        {
+          "name": "Boing HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457978.m3u8"
+        },
+        {
+          "name": "BondiaTV SD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457979.m3u8"
+        },
+        {
+          "name": "Calle 13 HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457980.m3u8"
+        },
+        {
+          "name": "Canal Cocina HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457981.m3u8"
+        },
+        {
+          "name": "Canal Extremadura HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457982.m3u8"
+        },
+        {
+          "name": "Canal sur Int. SD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457983.m3u8"
+        },
+        {
+          "name": "Clan HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457984.m3u8"
+        },
+        {
+          "name": "Crimen-investigacion HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457986.m3u8"
+        },
+        {
+          "name": "Cuatro HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457987.m3u8"
+        },
+        {
+          "name": "Dark Solo HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457988.m3u8"
+        },
+        {
+          "name": "Decasa HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457989.m3u8"
+        },
+        {
+          "name": "Divinity HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457991.m3u8"
+        },
+        {
+          "name": "El Toro TV HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457994.m3u8"
+        },
+        {
+          "name": "Energy HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457995.m3u8"
+        },
+        {
+          "name": "EnFamilia HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457996.m3u8"
+        },
+        {
+          "name": "FDF HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457997.m3u8"
+        },
+        {
+          "name": "historia HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457998.m3u8"
+        },
+        {
+          "name": "HollyWood HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/457999.m3u8"
+        },
+        {
+          "name": "IB3 Global SD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458003.m3u8"
+        },
+        {
+          "name": "La 1 HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458004.m3u8"
+        },
+        {
+          "name": "LA 2 HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458005.m3u8"
+        },
+        {
+          "name": "La sexta HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458006.m3u8"
+        },
+        {
+          "name": "Mega HD",
+          "image": "c",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458007.m3u8"
+        },
+        {
+          "name": "Mezzo HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458008.m3u8"
+        },
+        {
+          "name": "Neox HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458014.m3u8"
+        },
+        {
+          "name": "Nova HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458017.m3u8"
+        },
+        {
+          "name": "Odisea HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458018.m3u8"
+        },
+        {
+          "name": "Paramount Channel HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458019.m3u8"
+        },
+        {
+          "name": "Somos HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458022.m3u8"
+        },
+        {
+          "name": "Sundance HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458023.m3u8"
+        },
+        {
+          "name": "SyFy HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458024.m3u8"
+        },
+        {
+          "name": "TCM HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458025.m3u8"
+        },
+        {
+          "name": "Telecinco HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458026.m3u8"
+        },
+        {
+          "name": "Teledeporte HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458027.m3u8"
+        },
+        {
+          "name": "Trece FHD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458029.m3u8"
+        },
+        {
+          "name": "TV3 Cat HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458030.m3u8"
+        },
+        {
+          "name": "WarnerTV HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458031.m3u8"
+        },
+        {
+          "name": "XTRM HD",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458032.m3u8"
+        },
+        {
+          "name": "andalucia tv",
+          "image": "https://assets.discoup.com/public/tivify-1680879892.png?q=100&h=500&w=500&fit=fill&fill=solid&s=d908a0305f0e69f2eaa96b72d3191749",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/458033.m3u8"
+        },
+        {
+          "name": "LA 1",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/TVE",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456934.m3u8"
+        },
+        {
+          "name": "LA 2",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/LA2",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456931.m3u8"
+        },
+        {
+          "name": "Antena 3",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/A3",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456933.m3u8"
+        },
+        {
+          "name": "Cuatro",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/C4",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456936.m3u8"
+        },
+        {
+          "name": "Telecinco",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/T5",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456939.m3u8"
+        },
+        {
+          "name": "La Sexta",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/SEXTA",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456932.m3u8"
+        },
+        {
+          "name": "Movistar Plus+",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MPLUS",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456930.m3u8"
+        },
+        {
+          "name": "M+ Vamos",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/VAMOSD",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456940.m3u8"
+        },
+        {
+          "name": "M+ Originales",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MORIG",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456938.m3u8"
+        },
+        {
+          "name": "M+ Los 90",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/ML90",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456937.m3u8"
+        },
+        {
+          "name": "M+ Documentales",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MDOC",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456935.m3u8"
+        },
+        {
+          "name": "M+ Clásicos",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MCLAS",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456874.m3u8"
+        },
+        {
+          "name": "M+ Acción",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/CPACCI",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456877.m3u8"
+        },
+        {
+          "name": "M+ Comedia",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/CPCOME",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456873.m3u8"
+        },
+        {
+          "name": "M+ Drama",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/CPCOLE",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456867.m3u8"
+        },
+        {
+          "name": "M+ Indie",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MINDI",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456860.m3u8"
+        },
+        {
+          "name": "M+ Cine Español",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/DCESP",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456875.m3u8"
+        },
+        {
+          "name": "Max Avances",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MAXAVA",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456876.m3u8"
+        },
+        {
+          "name": "SkyShowtime 1",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/SKYSHO",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456830.m3u8"
+        },
+        {
+          "name": "TCM",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/TCM",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456827.m3u8"
+        },
+        {
+          "name": "BBC Top Gear",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/BBGEA",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456924.m3u8"
+        },
+        {
+          "name": "BE MAD",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/BEMAD",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456920.m3u8"
+        },
+        {
+          "name": "STAR Channel",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/FOXGE",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456829.m3u8"
+        },
+        {
+          "name": "Movistar HLS: AXN",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/AXN",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456921.m3u8"
+        },
+        {
+          "name": "Warner TV",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/TNT",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456818.m3u8"
+        },
+        {
+          "name": "Comedy Central",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/PCM",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456904.m3u8"
+        },
+        {
+          "name": "Calle 13",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/CL13",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456928.m3u8"
+        },
+        {
+          "name": "COSMO",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/COSMO",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456903.m3u8"
+        },
+        {
+          "name": "SYFY",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/SCI-FI",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456828.m3u8"
+        },
+        {
+          "name": "TRECE",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/13TV",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456823.m3u8"
+        },
+        {
+          "name": "Factoría de Ficción",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/FDFIC",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456884.m3u8"
+        },
+        {
+          "name": "Neox",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/NEOX",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456836.m3u8"
+        },
+        {
+          "name": "Atreseries",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/ATRESS",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456914.m3u8"
+        },
+        {
+          "name": "M+ Copa del Rey",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MCOPA",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456872.m3u8"
+        },
+        {
+          "name": "M+ LALIGA TV",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MLIGA",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456859.m3u8"
+        },
+        {
+          "name": "LALIGA TV HYPERMOTION",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MLIGS",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456881.m3u8"
+        },
+        {
+          "name": "M+ LALIGA TV 2",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MLIG1",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456858.m3u8"
+        },
+        {
+          "name": "LALIGA TV HYPERMOTION 2",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/MLIGS2",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456880.m3u8"
+        },
+        {
+          "name": "M+ Liga de Campeones",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/CHAPIO",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456855.m3u8"
+        },
+        {
+          "name": "M+ Liga de Campeones 2",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/CHAP1",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456850.m3u8"
+        },
+        {
+          "name": "M+ Liga de Campeones  3",
+          "image": "http://www.movistarplus.es/recorte/m-DPBLAN/sammos/CHAP2",
+          "url": "http://bfriday.selling-team.click:80/live/001EB8C323D6/j5PSTHE/456849.m3u8"
+        }
+      ]
+    }
+  ]
+}
