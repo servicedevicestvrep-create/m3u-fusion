@@ -12,7 +12,8 @@ CACHE = ROOT / "cache"
 UA = "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
 URL_KEYS = ("url", "uri", "link", "stream", "stream_url", "streamUrl", "src", "source", "manifest", "manifest_url", "mpd")
 GROUP_KEYS = ("group", "group_title", "group-title", "category", "genre")
-CONT_KEYS = ("groups", "stations", "channels", "items")
+CONT_KEYS = ("groups", "stations", "channels", "items", "samples", "list", "lists", "entries", "streams")
+SUBLIST = re.compile(r"\.(w3u|json)$", re.I)  # un "canal" que apunta a otra lista, no a un video
 EPG_KEYS = ("epg", "epg_url", "epgUrl", "url-tvg", "x-tvg-url", "tvg-url")
 SCHEMES = ("http://", "https://", "rtmp://", "rtmps://", "rtsp://", "udp://", "rtp://")
 
@@ -57,35 +58,48 @@ def parse_m3u(txt):
     return entries, epg
 
 
-def walk(node, group, out):
-    """Aplana grupos anidados; cada canal conserva TODOS sus campos. Pone 'group' del contenedor si no trae."""
+def is_url(v):
+    return isinstance(v, str) and v.strip().lower().startswith(SCHEMES)
+
+
+def walk(node, group, out, links):
+    """Aplana grupos anidados; cada canal conserva TODOS sus campos. Pone 'group' del contenedor si no trae.
+    Un objeto que contiene listas (groups/stations/...) SIEMPRE se recorre, aunque tenga 'url' (p. ej. la web del autor).
+    Un 'canal' cuya URL termina en .w3u/.json es otra lista: se guarda en links para descargarla también."""
     if isinstance(node, list):
         for x in node:
-            walk(x, group, out)
+            walk(x, group, out, links)
     elif isinstance(node, dict):
-        if any(isinstance(node.get(k), str) and node[k].strip().lower().startswith(SCHEMES) for k in URL_KEYS):
+        has_cont = any(isinstance(node.get(k), list) for k in CONT_KEYS)
+        if not has_cont and any(is_url(node.get(k)) for k in URL_KEYS):
+            u = st_url(node)
+            if SUBLIST.search(u.split("?")[0].split("#")[0]):
+                links.append(u)
+                return
             st = dict(node)
             if group and not any(st.get(k) for k in GROUP_KEYS):
                 st["group"] = group
             out.append(st)
             return
         nm = str(node.get("name") or node.get("title") or "").strip()
-        g = nm if nm and any(isinstance(node.get(k), list) for k in CONT_KEYS) else group
+        g = nm if nm and has_cont else group
         for v in node.values():
             if isinstance(v, (list, dict)):
-                walk(v, g, out)
+                walk(v, g, out, links)
 
 
 def parse_json(txt):
     data = json.loads(txt.strip().lstrip("\ufeff"))
-    out, epg = [], []
+    out, epg, links = [], [], []
     if isinstance(data, dict):
         for k in EPG_KEYS:
             v = data.get(k)
             if isinstance(v, str) and v.strip().startswith("http"):
                 epg += [u.strip() for u in v.split(",") if u.strip()]
-    walk(data, "", out)
-    return out, epg
+    walk(data, "", out, links)
+    if len(out) <= 3 and isinstance(data, dict):  # diagnóstico: pocas entradas = formato raro
+        print("   (diagnóstico) claves de la lista:", list(data.keys())[:12], "| enlaces a otras listas:", len(links))
+    return out, epg, links
 
 
 def st_url(st):
@@ -114,20 +128,28 @@ def main():
     urls = [l.strip() for l in (ROOT / "sources.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
     m3u, js, epg_m, epg_j = [], [], [], []
     seen_m, seen_j = set(), set()
-    for u in urls:
+    queue = [(u, 0) for u in urls]
+    visited = set()
+    while queue:
+        u, depth = queue.pop(0)
+        if u in visited or len(visited) > 60:
+            continue
+        visited.add(u)
         print("->", u)
         txt, _ = fetch(u)
         if not txt:
             continue
         try:
             if txt.lstrip("\ufeff \r\n\t")[:1] in "[{":
-                chs, e = parse_json(txt)
+                chs, e, links = parse_json(txt)
                 epg_j += e
                 for st in chs:
                     k = st_url(st)
                     if k and k not in seen_j:
                         seen_j.add(k); js.append(st)
-                print(f"   JSON: {len(chs)} canales")
+                print(f"   JSON: {len(chs)} canales, {len(links)} enlaces a otras listas")
+                if depth < 2:
+                    queue += [(l, depth + 1) for l in links]
             else:
                 ents, e = parse_m3u(txt)
                 epg_m += e
@@ -156,4 +178,3 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
-          
