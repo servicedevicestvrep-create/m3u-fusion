@@ -22,3 +22,4 @@ https://raw.githubusercontent.com/PedroGonzalez/IPTV/main/list.m3u
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/sat/ar.m3u
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/radio/countries/ar.m3u
 https://raw.githubusercontent.com/EddieLuis/IPTV/main/playlist.m3u
+https://raw.githubusercontent.com/ByD4rking/Iptv-Chile-Master-CL/main/pluto/output/playlists/pluto_all.m3u
