@@ -6,3 +6,4 @@ https://raw.githubusercontent.com/ENZO799-ui/OndoTv.apk/refs/heads/main/OndoTv.w
 https://azzplay.pages.dev/lsts/es.w3u
 https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u
 https://raw.githubusercontent.com/servicedevicestvrep-create/m3u-fusion/refs/heads/main/canales.json
+https://raw.githubusercontent.com/martinreinoso9/lista.m3u/main/canales.m3u
