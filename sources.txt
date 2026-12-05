@@ -5,3 +5,5 @@ https://azzplay.pages.dev/lsts/CanalesLatam.w3u
 https://raw.githubusercontent.com/ENZO799-ui/OndoTv.apk/refs/heads/main/OndoTv.w3u
 https://azzplay.pages.dev/lsts/es.w3u
 https://raw.githubusercontent.com/IamJony/IPTVListaLibre/refs/heads/main/es_unificado.m3u
+https://raw.githubusercontent.com/servicedevicestvrep-create/m3u-fusion/refs/heads/main/canales.json
+https://raw.githubusercontent.com/monchotv/MonchoApps/refs/heads/main/original_url.json
