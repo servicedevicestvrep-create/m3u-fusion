@@ -13,7 +13,15 @@ UA = "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 Chrome/120 Mobile Safar
 URL_KEYS = ("url", "uri", "link", "stream", "stream_url", "streamUrl", "src", "source", "manifest", "manifest_url", "mpd")
 GROUP_KEYS = ("group", "group_title", "group-title", "category", "genre")
 CONT_KEYS = ("groups", "stations", "channels", "items", "samples", "list", "lists", "entries", "streams")
-SUBLIST = re.compile(r"\.(w3u|json)$", re.I)  # un "canal" que apunta a otra lista, no a un video
+SUBLIST = re.compile(r"\.(w3u|json|m3u|txt)$", re.I)  # un "canal" que apunta a otra lista, no a un video (.m3u8 NO: es HLS)
+
+
+def is_sublist(url):
+    u = url.strip()
+    path = u.split("#")[0].split("|")[0].split("?")[0]
+    if SUBLIST.search(path):
+        return True
+    return path.lower().endswith("get.php") and "type=m3u" in u.lower()
 EPG_KEYS = ("epg", "epg_url", "epgUrl", "url-tvg", "x-tvg-url", "tvg-url")
 SCHEMES = ("http://", "https://", "rtmp://", "rtmps://", "rtsp://", "udp://", "rtp://")
 
@@ -73,7 +81,7 @@ def walk(node, group, out, links):
         has_cont = any(isinstance(node.get(k), list) for k in CONT_KEYS)
         if not has_cont and any(is_url(node.get(k)) for k in URL_KEYS):
             u = st_url(node)
-            if SUBLIST.search(u.split("?")[0].split("#")[0]):
+            if is_sublist(u):
                 links.append(u)
                 return
             st = dict(node)
