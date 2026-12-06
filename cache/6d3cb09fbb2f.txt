@@ -1,6 +1,6 @@
 #EXTM3U
 # Playlist snapshot from the public catalogs configured in TizenApp.
-# Generated: 2026-12-05T15:41:18.718Z
+# Generated: 2026-12-06T15:43:36.687Z
 # Includes Spanish-speaking countries and Latin America; geo-blocked and unresolved template links are omitted.
 # Main entry per channel comes first. Alternative links are listed under "Respaldos manuales" for manual testing.
 # Attribution: https://github.com/iptv-org/iptv | https://github.com/iptv-org/api | https://github.com/LaQuay/TDTChannels
@@ -489,6 +489,8 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="TyCSportsUSA.ar" tvg-logo="" group-title="Deportes",[AR] TyC Sports USA
 http://45.170.130.224:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-id="DTPlay.bo" tvg-logo="" group-title="Deportes",[BO] DT Play
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-id="EntelGolPlus.bo" tvg-logo="" group-title="Deportes",[BO] Entel Gol+
 http://186.33.57.100:8000/play/a2il/index.m3u8
 #EXTINF:-1 tvg-id="FTV.bo" tvg-logo="" group-title="Deportes",[BO] FTV
@@ -1168,6 +1170,8 @@ https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8
 #EXTINF:-1 tvg-id="CineramaTelevision.bo" tvg-logo="" group-title="Entretenimiento",[BO] Cinerama Television
 https://live.cineramatvbo.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MegaTVYacuiba.bo" tvg-logo="" group-title="Entretenimiento",[BO] MegaTV Yacuiba
+https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-id="13Realities.cl" tvg-logo="" group-title="Entretenimiento",[CL] 13 Realities
 https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-id="CanalChilote.cl" tvg-logo="" group-title="Entretenimiento",[CL] Canal Chilote
@@ -1982,6 +1986,8 @@ https://ares.disfrutaenlared.com:1936/activatv/activatv/playlist.m3u8
 http://45.5.118.152:8000/play/a08z/index.m3u8
 #EXTINF:-1 tvg-id="CanalGuiaABE.bo" tvg-logo="" group-title="General",[BO] Canal Guia ABE
 http://190.181.61.93:8000/play/a00q/index.m3u8
+#EXTINF:-1 tvg-id="ConectatelTV.bo" tvg-logo="" group-title="General",[BO] Conectatel TV
+https://edge.enhdtv.com/conectatel/index.m3u8
 #EXTINF:-1 tvg-id="CoralTV.bo" tvg-logo="" group-title="General",[BO] Coral TV
 https://tv.mediacp.eu:8081/coraltv/index.m3u8
 #EXTINF:-1 tvg-id="CTV.bo" tvg-logo="" group-title="General",[BO] CTV
@@ -4303,10 +4309,8 @@ http://186.33.57.100:8000/play/a1vl/index.m3u8
 #EXTINF:-1 tvg-id="TigoSports.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Tigo Sports [respaldo 3]
 http://186.33.57.100:8000/play/a2dt/index.m3u8
 #EXTINF:-1 tvg-id="TigoSports.bo" tvg-logo="" group-title="Respaldos manuales",[HN] Tigo Sports [respaldo 4]
-http://168.196.127.137:6001/play/a0ay/index.m3u8
-#EXTINF:-1 tvg-id="TigoSports.bo" tvg-logo="" group-title="Respaldos manuales",[HN] Tigo Sports [respaldo 5]
 http://186.33.57.100:8000/play/a2r7/index.m3u8
-#EXTINF:-1 tvg-id="TigoSports.bo" tvg-logo="" group-title="Respaldos manuales",[PY] Tigo Sports [respaldo 6]
+#EXTINF:-1 tvg-id="TigoSports.bo" tvg-logo="" group-title="Respaldos manuales",[PY] Tigo Sports [respaldo 5]
 https://lbgo.bozztv.com/ssh101/ssh101/events2py/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-logo="" group-title="Respaldos manuales",[CL] TNT Sports Premium ArgentinaHD [respaldo 2]
 https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
@@ -4352,6 +4356,8 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=3010
 https://cablered.iptvperu.tv:1936/cablered/liga1max.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MusicTop.ar" tvg-logo="" group-title="Respaldos manuales",[AR] MusicTop [respaldo 2]
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
+#EXTINF:-1 tvg-id="PalMundoFM.cl" tvg-logo="" group-title="Respaldos manuales",[CL] PalMundo FM [respaldo 2]
+https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/live.m3u8
 #EXTINF:-1 tvg-id="RadioEdelweiss.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Radio Edelweiss [respaldo 2]
 https://vmix.dyndns.biz/Edelweiss/index.m3u8
 #EXTINF:-1 tvg-id="RadioSuyaiTV.cl" tvg-logo="" group-title="Respaldos manuales",[CL] Radio Suyai TV [respaldo 2]
@@ -4721,6 +4727,10 @@ https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 #EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Interactivo Television [respaldo 2]
 https://mist01.homestream.fun/hls/interactivotv/index.m3u8
+#EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Interactivo Television [respaldo 3]
+https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8
+#EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Interactivo Television [respaldo 4]
+https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8
 #EXTINF:-1 tvg-id="PalenqueTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Palenque TV [respaldo 2]
 http://190.181.61.93:8000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="PalenqueTV.bo" tvg-logo="" group-title="Respaldos manuales",[BO] Palenque TV [respaldo 3]
