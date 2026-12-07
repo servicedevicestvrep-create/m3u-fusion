@@ -1,9 +1,1 @@
 # Una lista por línea (las que hoy tienes en listasExtra.canales de tu config.json)
-https://iptv-org.github.io/iptv/countries/co.m3u
-https://www.tdtchannels.com/lists/tv.json
-https://raw.githubusercontent.com/Llorchico/LG/refs/heads/main/mxlg.m3u
-https://llorchico.github.io/Runtime/runtime.m3u
-https://iptv-org.github.io/api/channels.json
-https://iptv-org.github.io/api/streams.json
-https://iptv-org.github.io/api/blocklist.json
-https://raw.githubusercontent.com/oscarbol09/Lista_M3U_VLC/refs/heads/main/canales-hispano-latino-vlc.m3u
