@@ -150,6 +150,22 @@
               ]
             },
             {
+              "name": "BOM Cine",
+              "web": "https://www.squirrelplus.com/videos/428852-bom-cine",
+              "logo": "https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg",
+              "epg_id": "BOM.TV",
+              "options": [
+                {
+                  "format": "m3u8",
+                  "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
+                  "geo2": null,
+                  "res": null,
+                  "lang": null
+                }
+              ],
+              "extra_info": []
+            },
+            {
               "name": "Squirrel",
               "web": "https://www.squirrelplus.com/videos/428849-squirrel",
               "logo": "https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg",
@@ -174,22 +190,6 @@
                 {
                   "format": "m3u8",
                   "url": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8",
-                  "geo2": null,
-                  "res": null,
-                  "lang": null
-                }
-              ],
-              "extra_info": []
-            },
-            {
-              "name": "BOM Cine",
-              "web": "https://www.squirrelplus.com/videos/428852-bom-cine",
-              "logo": "https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg",
-              "epg_id": "BOM.TV",
-              "options": [
-                {
-                  "format": "m3u8",
-                  "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
                   "geo2": null,
                   "res": null,
                   "lang": null
@@ -3361,7 +3361,7 @@
               "options": [
                 {
                   "format": "m3u8",
-                  "url": "https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8",
+                  "url": "https://liveingesta360.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8",
                   "geo2": null,
                   "res": null,
                   "lang": null
@@ -4703,7 +4703,7 @@
             },
             {
               "name": "RTV Mog\u00e1n",
-              "web": "https://www.mogan.es/45-radio-television-de-mogan/3382-ver-television-mogan",
+              "web": "https://mogan.es/es/radio-televisi%C3%B3n-de-mogan",
               "logo": "https://graph.facebook.com/radiotelevisionmogan/picture?width=200&height=200",
               "epg_id": null,
               "options": [
@@ -5057,16 +5057,10 @@
               "web": "https://www.cmmplay.es/live/469/Television",
               "logo": "https://graph.facebook.com/CMMediaes/picture?width=200&height=200",
               "epg_id": "CMM.TV",
-              "options": [
-                {
-                  "format": "m3u8",
-                  "url": "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/a.m3u8",
-                  "geo2": null,
-                  "res": null,
-                  "lang": null
-                }
-              ],
-              "extra_info": []
+              "options": [],
+              "extra_info": [
+                "EXTA"
+              ]
             },
             {
               "name": "Castilla-La Mancha Radio (CMM)",
@@ -5133,18 +5127,6 @@
                 }
               ],
               "extra_info": []
-            },
-            {
-              "name": "CanalImagen Almansa",
-              "web": "https://zonacliente.almatelecom.es/videos/canalimagen",
-              "logo": "https://graph.facebook.com/TvAlmansa/picture?width=200&height=200",
-              "epg_id": null,
-              "options": [],
-              "extra_info": [
-                "EXTA",
-                "REF"
-              ],
-              "referer": "https://zonacliente.almatelecom.es/videos/canalimagen"
             },
             {
               "name": "Ciudad Real TV",
@@ -5221,25 +5203,6 @@
                 }
               ],
               "extra_info": []
-            },
-            {
-              "name": "Canal 2000",
-              "web": "https://www.canal2000.com",
-              "logo": "https://graph.facebook.com/canal2000/picture?width=200&height=200",
-              "epg_id": null,
-              "options": [
-                {
-                  "format": "m3u8",
-                  "url": "http://canal2000.berkano-systems.net/streaming/streams/canal2000-720p.m3u8",
-                  "geo2": null,
-                  "res": null,
-                  "lang": null
-                }
-              ],
-              "extra_info": [
-                "REG",
-                "NONAV"
-              ]
             },
             {
               "name": "TeleToledo",
@@ -7569,7 +7532,7 @@
               "options": [
                 {
                   "format": "m3u8",
-                  "url": "https://limited43.todostreaming.es/live/simbana-livestream.m3u8",
+                  "url": "https://video.latinostv.es/hls/live/33tv.m3u8",
                   "geo2": null,
                   "res": null,
                   "lang": null
@@ -10236,7 +10199,7 @@
                 }
               ],
               "extra_info": [
-                "EXTA",
+                "EXTB",
                 "EMB"
               ]
             },
@@ -14180,5 +14143,5 @@
       ]
     }
   ],
-  "updated": 1795896541
+  "updated": 1796597839
 }
