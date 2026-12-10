@@ -1,11 +1,11 @@
 name: Limpiar canales
 
-# Se ejecuta cuando subes confirmados.txt (lo genera el Probador de canales de la app).
+# Se ejecuta cuando subes confirmados.txt o confirmados_fusion.txt (lo genera el Probador de canales de la app).
 # Elimina SOLO esas URLs de canales.m3u y canales.json. No prueba nada.
 # También a mano: Actions > "Limpiar canales" > Run workflow.
 on:
   push:
-    paths: ['confirmados.txt']
+    paths: ['confirmados.txt', 'confirmados_fusion.txt']
   workflow_dispatch:
 
 permissions:
