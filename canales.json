@@ -15984,16 +15984,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "FloRacing 24/7",
-   "url": "https://amg02278-amg02278c1-distrotv-us-7534.playouts.now.amagi.tv/playlist/amg02278-flosports-floracing24x7-distrotvus/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Zarok TV Sorani",
    "url": "https://zindisorani.zaroktv.com.tr/hls/stream.m3u8",
    "quality": "720p",
@@ -21478,18 +21468,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Emergency 24/7",
-   "url": "https://d3cm8xyrjwa22p.cloudfront.net/30504/88896036/hls/master.m3u8?ads.xumo_channelId=88896036",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Evidence of Evil",
    "url": "https://9e7adb64.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9FdmlkZW5jZW9mRXZpbF9ITFM/playlist.m3u8",
    "quality": "1080p",
@@ -21633,16 +21611,6 @@
    "title": "Inside Outside",
    "url": "https://all3media-international-insideoutside-2-gb.samsung.wurl.tv/playlist.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "INTER 24/7",
-   "url": "https://amg27604-amg27604c1-amgplt0002.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0002/playlist.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -24758,18 +24726,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Crime 24/7",
-   "url": "https://pb-l3ocdsysqugbb.akamaized.net/v1/aenetworks_crime247_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Crime ThrillHer",
    "url": "https://d1x6vwh5kyhcyb.cloudfront.net/v1/aenetworks_thrillher_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
    "quality": "720p",
@@ -25522,18 +25478,6 @@
    "url": "https://dwqz6akge0ila.cloudfront.net/v1/aenetworks_mysteriesxplored_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Mythical 24/7",
-   "url": "https://pb-dq7godyssgjuz.akamaized.net/Mythical247.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -27958,18 +27902,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "BBC Dinos 24/7",
-   "url": "https://amg00793-amg00793c35-vizio-us-9690.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "BBC Food",
    "url": "https://d74d877d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDRm9vZF9ITFM/playlist.m3u8",
    "quality": "1080p",
@@ -28860,18 +28792,6 @@
    "url": "https://linear-541.frequency.stream/mt/vizio/541/hls/master/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Mythical 24/7",
-   "url": "https://amg00275-amg00275c1-amgplt0022.playout.now3.amagi.tv/playlist/amg00275-amg00275c1-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -71310,28 +71230,6 @@
    "referrer": null
   },
   {
-   "channel": "Dateline247.us",
-   "feed": "SD",
-   "title": "Dateline 24/7",
-   "url": "https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Dateline247.us",
-   "feed": "SD",
-   "title": "Dateline 24/7",
-   "url": "https://aegis-cloudfront-1.tubi.video/240e3917-5be6-4a26-a1a2-878c9d40b5cf/master.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "DatingDisasters.us",
    "feed": "SD",
    "title": "Dating Disasters",
@@ -99637,16 +99535,6 @@
    "quality": "576p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Inter.ua",
-   "feed": "SD",
-   "title": "Inter",
-   "url": "http://stream.mcquack.net/174/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -194863,18 +194751,6 @@
    "title": "Vale TV",
    "url": "https://vcp2.myplaytv.com/valetv/valetv/playlist.m3u8",
    "quality": "480p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "VallenatoInternacional.us",
-   "feed": "SD",
-   "title": "Vallenato Internacional",
-   "url": "https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8",
-   "quality": "720p",
    "labels": [
     "Not 24/7"
    ],
