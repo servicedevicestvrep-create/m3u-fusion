@@ -1,0 +1,39 @@
+name: Limpiar canales
+
+# Se ejecuta cuando subes confirmados.txt (lo genera el Probador de canales de la app).
+# Elimina SOLO esas URLs de canales.m3u y canales.json. No prueba nada.
+# También a mano: Actions > "Limpiar canales" > Run workflow.
+on:
+  push:
+    paths: ['confirmados.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: limpiar-canales
+  cancel-in-progress: false
+
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Eliminar los canales confirmados
+        run: python3 limpiar_canales.py
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Limpiar canales confirmados (automático)"
+            git pull --rebase
+            git push
+          fi
