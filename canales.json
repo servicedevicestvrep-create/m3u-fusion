@@ -679,22 +679,6 @@
   },
   {
    "format": "m3u8",
-   "url": "https://ztnr.rtve.es/ztnr/5466990.m3u8",
-   "geo2": "SP",
-   "res": null,
-   "lang": null,
-   "group": "Infantiles"
-  },
-  {
-   "format": "m3u8",
-   "url": "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8",
-   "geo2": "SP",
-   "res": null,
-   "lang": null,
-   "group": "Infantiles"
-  },
-  {
-   "format": "m3u8",
    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620",
    "geo2": null,
    "res": null,
@@ -4119,14 +4103,6 @@
   },
   {
    "format": "m3u8",
-   "url": "https://cdn1.etbon.eus/oc2/index.m3u8",
-   "geo2": "SP",
-   "res": null,
-   "lang": null,
-   "group": "País Vasco"
-  },
-  {
-   "format": "m3u8",
    "url": "https://cdn1.etbon.eus/meteo/index.m3u8",
    "geo2": null,
    "res": null,
@@ -6735,14 +6711,6 @@
   },
   {
    "format": "m3u8",
-   "url": "https://canadaremar2.todostreaming.es/live/bolivia-stream.m3u8",
-   "geo2": null,
-   "res": null,
-   "lang": null,
-   "group": "Religiosos"
-  },
-  {
-   "format": "m3u8",
    "url": "https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8",
    "geo2": null,
    "res": null,
@@ -6998,16 +6966,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "History and Warfare Now",
-   "url": "https://d28gzbv9fhdm3h.cloudfront.net/playlist/amg00376-magellantv-historyandwarfarenowaunzin-samsungau/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Inside Outside",
    "url": "https://all3media-international-insideoutside-1-au.samsung.wurl.tv/playlist.m3u8",
    "quality": "720p",
@@ -7042,26 +7000,6 @@
    "feed": null,
    "title": "MTRSPT 1",
    "url": "https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "PBS History",
-   "url": "https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/playlist/amg02333-pbsdistributionfast-pbshistory-samsungau/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "PBS Science",
-   "url": "https://amg02333-pbs-amg02333c13-samsung-au-6858.playouts.now.amagi.tv/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -7788,18 +7726,6 @@
    "feed": null,
    "title": "CBC Heartland",
    "url": "https://amagi-streams.akamaized.net/hls/live/2113391/cbcheartland/master.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "CBC Kids Channel",
-   "url": "https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8",
    "quality": "1080p",
    "labels": [
     "Geo-blocked"
@@ -15922,18 +15848,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "TBN",
-   "url": "https://op-group1-swiftservehd-1.dens.tv/s/s39/index.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
-   "referrer": "https://www.dens.tv/"
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Musayof (Israel)",
    "url": "http://wowza.media-line.co.il/Musayof-Live/livestream.sdp/playlist.m3u8",
    "quality": "240p",
@@ -18670,16 +18584,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "History and Warfare Now",
-   "url": "https://amg00376-magellan-amg00376c19-samsung-nz-1735.playouts.now.amagi.tv/playlist/amg00376-magellantv-historyandwarfarenowaunzin-samsungnz/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Inside Outside",
    "url": "https://all3media-international-insideoutside-1-nz.samsung.wurl.tv/playlist.m3u8",
    "quality": "720p",
@@ -18702,16 +18606,6 @@
    "feed": null,
    "title": "MTRSPT 1",
    "url": "https://amg02873-kravemedia-mtrspt1-samsungnz-k70ln.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungnz/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "PBS History",
-   "url": "https://amg02333-pbs-amg02333c1-samsung-nz-1254.playouts.now.amagi.tv/playlist/amg02333-pbsdistributionfast-pbshistory-samsungnz/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -21034,16 +20928,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Curiosity Now",
-   "url": "https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynowrow-rakutenus/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Flipping Nation",
    "url": "https://a64543d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0ZsaXBwaW5nTmF0aW9uX0hMUw/playlist.m3u8",
    "quality": "720p",
@@ -21510,16 +21394,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "History Hunters",
-   "url": "https://amg00841-amg00841c9-samsung-gb-3032.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhunterssamsung-samsunggb/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Hoarders",
    "url": "https://eada4a55.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9Ib2FyZGVyc19ITFM/playlist.m3u8",
    "quality": "720p",
@@ -21632,16 +21506,6 @@
    "feed": null,
    "title": "Location Location Location",
    "url": "https://d30q6vjmdwhh1y.cloudfront.net/LocationLocationLocation_GB.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "LooLoo Kids",
-   "url": "https://amg02757-amg02757c5-samsung-gb-5765.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkenfast-samsunggb/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -22518,28 +22382,8 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Canela Kids",
-   "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=654",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Canela Music Presents",
    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2548",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Canela Telenovelas",
-   "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=1152",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -22590,16 +22434,6 @@
    "feed": null,
    "title": "Mundo Pequeño",
    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=3366",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Novelas Turcas",
-   "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5088",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -24372,18 +24206,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "American Pickers by History",
-   "url": "https://pb-k9ikw6ov8z4qi.akamaized.net/American_Pickers_by_History.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Ancient Aliens",
    "url": "https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
    "quality": "720p",
@@ -25010,18 +24832,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "History 365",
-   "url": "https://pb-162j8hrspp1iq.akamaized.net/History_365.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "History & Warfare Now",
    "url": "https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8",
    "quality": "1080p",
@@ -25118,18 +24928,6 @@
    "url": "https://d3l6x4fdwxv0np.cloudfront.net/In_Depth_With_Graham_Bensinger.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Intervention by A&E",
-   "url": "https://pb-5kduxc2en4kdz.akamaized.net/Intervention_by_AE.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -25382,18 +25180,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Modern Marvels Presented by History",
-   "url": "https://pb-m89wlp8flmjzf.akamaized.net/v1/aenetworks_modernmarvels_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "MotoGP Channel",
    "url": "https://d1kqz1q7knpsue.cloudfront.net/MotoGP.m3u8",
    "quality": "1080p",
@@ -25494,16 +25280,6 @@
    "labels": [
     "Geo-blocked"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Novelas Turcas",
-   "url": "https://d3p1t3yzbr6q5d.cloudfront.net/Novelas_Turcas.m3u8",
-   "quality": "1080p",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -25704,16 +25480,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Sensical Jr",
-   "url": "https://d1p10fe1a9f857.cloudfront.net/Sensical_Jr.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Sensical Makers",
    "url": "https://d2dxg18pxtlgy0.cloudfront.net/Sensical_Makers.m3u8",
    "quality": "1080p",
@@ -25724,28 +25490,8 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Series K Edge",
-   "url": "https://d3mznj2vub522l.cloudfront.net/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Series K Heart",
    "url": "https://d28efmnqar6ea8.cloudfront.net/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Series K Legacy",
-   "url": "https://d2uvezlpjwbhrx.cloudfront.net/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -26195,16 +25941,6 @@
    "title": "WWE Superstar Central",
    "url": "https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Xtreme Outdoor Presented by HISTORY",
-   "url": "https://dxagbr7yc4m1d.cloudfront.net/v1/aenetworks_skills_thrills_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -27664,34 +27400,10 @@
   {
    "channel": null,
    "feed": null,
-   "title": "A&E: Chaos on Cam",
-   "url": "https://amg00276-amg00276c19-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00276-amg00276c19-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "A&E: Live PD Greatest Shifts",
    "url": "https://fc88f384.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZVBER3JlYXRlc3RTaGlmdHNfSExT/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "A&E: Live PD Presents",
-   "url": "https://amg00276-amg00276c26-vizio-us-8687.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -28310,34 +28022,10 @@
   {
    "channel": null,
    "feed": null,
-   "title": "History & Warfare",
-   "url": "https://amg01515-amg01515c89-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01515-amg01515c89-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "History Channel: Ax Men",
    "url": "https://8d46229f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQXhNZW5fSExT/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "History Channel: Classic Car Auctions",
-   "url": "https://amg00276-amg00276c52-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00276-amg00276c52-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -28358,18 +28046,6 @@
    "url": "https://aenetworks.global.transmit.live/hls/67be3e4696054518835e5d04/v1/aenetworks_iceroadtruckers_1/vizio_us/latest/main/hls/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "History Channel: Modern Innovations",
-   "url": "https://amg00276-amg00276c4-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00276-amg00276c4-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -28694,18 +28370,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Novelas y Dramas",
-   "url": "https://amg00658-amg00658c99-vizio-us-7344.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "OAN Plus",
    "url": "https://oneamericanews-vizio.amagi.tv/playlist.m3u8",
    "quality": "1080p",
@@ -28842,18 +28506,6 @@
    "feed": null,
    "title": "Sensical Gaming",
    "url": "https://amg00722-commonsensenetw-sensical8up-vizious-x7zp2.amagi.tv/playlist/amg00722-commonsensenetw-sensical8up-vizious/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Sensical Jr.",
-   "url": "https://amg00722-commonsensenetw-sensical2up-vizious-o5v3c.amagi.tv/playlist/amg00722-commonsensenetw-sensical2up-vizious/playlist.m3u8",
    "quality": "1080p",
    "labels": [
     "Geo-blocked"
@@ -29348,18 +29000,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "WBTV: History Untold",
-   "url": "https://amg00136-amg00136c50-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00136-amg00136c50-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "WBTV: Hit Sitcoms",
    "url": "https://amg00136-amg00136c62-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00136-amg00136c62-amgplt0022/playlist.m3u8",
    "quality": "1080p",
@@ -29602,18 +29242,6 @@
    "feed": null,
    "title": "WBTV: Say Yes to the Dress",
    "url": "https://amg00136-wbd-amg00136c26-vizio-us-1808.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvsayyestothedress-vizious/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "WBTV: Science Is Amazing",
-   "url": "https://amg00136-wbd-amg00136c20-vizio-us-1803.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvscienceisamazing-vizious/playlist.m3u8",
    "quality": "1080p",
    "labels": [
     "Geo-blocked"
@@ -30598,18 +30226,6 @@
    "url": "https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "3ABNTVUganda.ug",
-   "feed": "SD",
-   "title": "3ABN TV Uganda",
-   "url": "https://3abn.bozztv.com/3abn/3abn_uganda_live/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -35480,16 +35096,6 @@
    "referrer": null
   },
   {
-   "channel": "AE.us",
-   "feed": "East",
-   "title": "A&E",
-   "url": "https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246",
-   "referrer": "https://tvnow.st"
-  },
-  {
    "channel": "AELatinAmerica.us",
    "feed": "Brazil",
    "title": "A&E Latin America Brazil",
@@ -35680,16 +35286,6 @@
    "feed": "SD",
    "title": "Afra Film",
    "url": "https://afrafhls.wns.live/hls/stream.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AfraSeries.ir",
-   "feed": "SD",
-   "title": "Afra Series",
-   "url": "https://afrashls.wns.live/hls/stream.m3u8",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -37446,54 +37042,6 @@
    "url": "http://stream.mcquack.net/131/index.m3u8",
    "quality": "576p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AlJazeeraDocumentary.qa",
-   "feed": "SD",
-   "title": "Al Jazeera Documentary",
-   "url": "https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AlJazeeraDocumentary.qa",
-   "feed": "SD",
-   "title": "Al Jazeera Documentary",
-   "url": "https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AlJazeeraDocumentary.qa",
-   "feed": "SD",
-   "title": "Al Jazeera Documentary",
-   "url": "https://live-hls-web-ajd-fa.thehlive.com/AJD/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AlJazeeraDocumentary.qa",
-   "feed": "SD",
-   "title": "Al Jazeera Documentary",
-   "url": "https://live-hls-web-ajd.getaj.net/AJD/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -40320,26 +39868,6 @@
    "referrer": null
   },
   {
-   "channel": "AnimalPlanet.ru",
-   "feed": "SD",
-   "title": "Animal Planet",
-   "url": "http://stream.mcquack.net/114/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AnimalPlanet.ru",
-   "feed": "SD",
-   "title": "Animal Planet",
-   "url": "http://s7.merlive.am/animalplanet/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "AnimalPlanet.us",
    "feed": "East",
    "title": "Animal Planet",
@@ -40353,29 +39881,7 @@
    "channel": "AnimalPlanetLatinAmerica.us",
    "feed": "HD",
    "title": "Animal Planet Latin America HD",
-   "url": "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AnimalPlanetLatinAmerica.us",
-   "feed": "HD",
-   "title": "Animal Planet Latin America HD",
    "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AnimalPlanetLatinAmerica.us",
-   "feed": "SD",
-   "title": "Animal Planet Latin America",
-   "url": "http://190.128.214.97:64333/play/a01n/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -40476,16 +39982,6 @@
    "labels": [
     "Geo-blocked"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AnixeHDSerie.de",
-   "feed": "SD",
-   "title": "Anixe HD Serie",
-   "url": "https://ma.anixa.tv/clips/stream/anixehd/index.m3u8",
-   "quality": "360p",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -44200,16 +43696,6 @@
    "referrer": null
   },
   {
-   "channel": "Aunar.ar",
-   "feed": "SD",
-   "title": "Aunar",
-   "url": "http://190.128.214.97:64333/play/a057/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "AupurTelevision.co",
    "feed": "SD",
    "title": "Aupur Television",
@@ -46014,16 +45500,6 @@
    "referrer": null
   },
   {
-   "channel": "BabySharkTV.us",
-   "feed": "SD",
-   "title": "BABY SHARK TV",
-   "url": "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US17000208H&channel_id=newid_346&tp=samsung_tvplus",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "BabyTime.ru",
    "feed": "SD",
    "title": "Baby Time",
@@ -46039,16 +45515,6 @@
    "title": "Baby Time",
    "url": "https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv",
    "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BabyTV.uk",
-   "feed": "LatinAmerica",
-   "title": "BabyTV Latin America",
-   "url": "http://38.44.109.41:8003/play/a0eh",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -46080,18 +45546,6 @@
    "url": "https://cdnbarinas.tvzamora.com/babytv/index.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BabyTV.uk",
-   "feed": "Turkiye",
-   "title": "BabyTV Turkiye",
-   "url": "https://saran-live.ercdn.net/babytv/index.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -49956,16 +49410,6 @@
    "referrer": null
   },
   {
-   "channel": "BeninTVJunior.bj",
-   "feed": "SD",
-   "title": "Benin TV Junior",
-   "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "BeninWebTV.bj",
    "feed": "SD",
    "title": "Bénin Web TV",
@@ -51516,16 +50960,6 @@
    "referrer": null
   },
   {
-   "channel": "BiznetKids.id",
-   "feed": "SD",
-   "title": "Biznet Kids",
-   "url": "http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "BiznetLifestyle.id",
    "feed": "SD",
    "title": "Biznet Lifestyle",
@@ -52836,18 +52270,6 @@
    "url": "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Boomerang.us",
-   "feed": "SD",
-   "title": "Boomerang",
-   "url": "http://212.5.144.156:8080/boomerang/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -55586,16 +55008,6 @@
    "referrer": null
   },
   {
-   "channel": "Canal6VientoRecio.ar",
-   "feed": "SD",
-   "title": "Canal 6 Viento Recio",
-   "url": "https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Canal7.gt",
    "feed": "SD",
    "title": "Canal 7",
@@ -57228,26 +56640,6 @@
    "feed": "SD",
    "title": "Canal Iglesia Luz y Verdad",
    "url": "https://stream.oursnetworktv.com/latin/IglesialuzyVerdad/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CanalInfantil.us",
-   "feed": "SD",
-   "title": "Canal Infantil",
-   "url": "http://179.1.196.222:9000/play/a02y/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CanalInfantil.us",
-   "feed": "SD",
-   "title": "Canal Infantil",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/canalinfantil/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -59470,16 +58862,6 @@
    "referrer": null
   },
   {
-   "channel": "CartoonClassics.pl",
-   "feed": "FAST",
-   "title": "Cartoon Classics",
-   "url": "https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CartoonClassics.ru",
    "feed": "SD",
    "title": "Cartoon Classics",
@@ -59550,26 +58932,6 @@
    "referrer": null
   },
   {
-   "channel": "CartoonitoCEE.uk",
-   "feed": "SD",
-   "title": "Cartoonito CEE",
-   "url": "http://193.33.39.108:9019/play/a00t",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonitoLatinAmerica.us",
-   "feed": "SD",
-   "title": "Cartoonito Latin America",
-   "url": "http://45.173.12.70:8000/play/a0hh",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CartoonitoLatinAmerica.us",
    "feed": "SD",
    "title": "Cartoonito Latin America",
@@ -59577,16 +58939,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetwork.it",
-   "feed": "SD",
-   "title": "Cartoon Network",
-   "url": "http://185.227.34.104/stream/122/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -59620,44 +58972,6 @@
    "referrer": null
   },
   {
-   "channel": "CartoonNetwork.us",
-   "feed": "East",
-   "title": "Cartoon Network",
-   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
-   "quality": null,
-   "labels": [
-    "Not 24/7",
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetwork.us",
-   "feed": "HDEast",
-   "title": "Cartoon Network HD East",
-   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Not 24/7",
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetwork.us",
-   "feed": "West",
-   "title": "Cartoon Network West",
-   "url": "http://212.5.144.156:8080/cartoon/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CartoonNetworkArabic.ae",
    "feed": "SD",
    "title": "Cartoon Network Arabic",
@@ -59675,26 +58989,6 @@
    "quality": "720p",
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkAsia.sg",
-   "feed": "Thailand",
-   "title": "Cartoon Network Asia Thailand",
-   "url": "http://103.148.210.190:8000/play/a14r",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkAsia.sg",
-   "feed": "Thailand",
-   "title": "Cartoon Network Asia Thailand",
-   "url": "http://103.253.74.210:7070/stream/118/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
    "referrer": null
   },
   {
@@ -59723,46 +59017,6 @@
    "title": "Cartoon Network CEE Czech Republic",
    "url": "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkCEE.uk",
-   "feed": "Germany",
-   "title": "Cartoon Network CEE Germany",
-   "url": "http://94.130.48.67:8042/stream/109/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkCEE.uk",
-   "feed": "Hungary",
-   "title": "Cartoon Network CEE",
-   "url": "http://193.33.39.108:9007/play/a00l",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkCEE.uk",
-   "feed": "Poland",
-   "title": "Cartoon Network CEE Poland",
-   "url": "http://92.114.85.87:8007/play/a009",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkCEE.uk",
-   "feed": "Romania",
-   "title": "Cartoon Network CEE Romania",
-   "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8",
-   "quality": "576i",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -59799,44 +59053,12 @@
   },
   {
    "channel": "CartoonNetworkLatinAmerica.us",
-   "feed": "Brazil",
-   "title": "Cartoon Network Latin America Brazil",
-   "url": "http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkLatinAmerica.us",
-   "feed": "NorthAtlantic",
-   "title": "Cartoon Network Latin America North Atlantic",
-   "url": "http://45.173.12.70:8000/play/a0fj",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkLatinAmerica.us",
    "feed": "SouthAtlantic",
    "title": "Cartoon Network Latin America South Atlantic",
    "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkLatinAmerica.us",
-   "feed": "SouthAtlanticHD",
-   "title": "Cartoon Network Latin America",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
    "referrer": null
   },
   {
@@ -59857,36 +59079,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkWesternEurope.uk",
-   "feed": "Portugal",
-   "title": "Cartoon Network Western Europe Portugal",
-   "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkWesternEurope.uk",
-   "feed": "Portugal",
-   "title": "Cartoon Network Western Europe Portugal",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F327818589842dbaee1327c",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CartoonNetworkWesternEurope.uk",
-   "feed": "Portugal",
-   "title": "Cartoon Network Western Europe Portugal",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2672740913728a31b548ec",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
    "referrer": null
   },
   {
@@ -65720,16 +64912,6 @@
    "referrer": null
   },
   {
-   "channel": "CiudadMagica.ar",
-   "feed": "SD",
-   "title": "Ciudad Magica",
-   "url": "https://lbgo.bozztv.com/ssh101/ssh101/verycoolfgr/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CiudadTVResistencia.ar",
    "feed": "SD",
    "title": "Ciudad TV Resistencia",
@@ -67040,18 +66222,6 @@
    "url": "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ColdCaseFiles.us",
-   "feed": "SD",
-   "title": "A&E: Cold Case Files",
-   "url": "https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -68530,34 +67700,12 @@
    "referrer": null
   },
   {
-   "channel": "CrimePlusInvestigation.ro",
-   "feed": "SD",
-   "title": "Crime + Investigation",
-   "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CrimePlusInvestigation.us",
    "feed": "SD",
    "title": "Crime + Investigation",
    "url": "http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CrimePlusInvestigationAsia.sg",
-   "feed": "SD",
-   "title": "Crime + Investigation Asia HD",
-   "url": "https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -68577,16 +67725,6 @@
    "title": "Crime + Investigation Polsat",
    "url": "http://185.227.34.179:8080/ci_polsat_hd/index.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CrimePlusInvestigationPolsat.pl",
-   "feed": "SD",
-   "title": "Crime + Investigation Polsat",
-   "url": "http://92.114.85.87:8015/play/a00d/index.m3u8",
-   "quality": "576i",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -69384,16 +68522,6 @@
    "feed": "EN",
    "title": "Curiosity NOW EN",
    "url": "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CuriosityNOW.de",
-   "feed": "EN",
-   "title": "Curiosity Now",
-   "url": "https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -71720,16 +70848,6 @@
    "referrer": null
   },
   {
-   "channel": "DeAKids.it",
-   "feed": "SD",
-   "title": "DeA Kids",
-   "url": "http://185.227.34.104/stream/113/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "DealorNoDeal.us",
    "feed": "SD",
    "title": "Deal or No Deal",
@@ -73068,26 +72186,6 @@
    "referrer": null
   },
   {
-   "channel": "DiscoveryAsiaTaiwan.tw",
-   "feed": "SD",
-   "title": "Discovery Asia Taiwan",
-   "url": "http://125.227.210.55:1004/VideoInput/play.ts",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryChannel.bg",
-   "feed": "SD",
-   "title": "Discovery Channel",
-   "url": "http://213.91.179.28:8000/play/a044",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "DiscoveryChannel.cz",
    "feed": "SD",
    "title": "Discovery Channel",
@@ -73095,26 +72193,6 @@
    "quality": null,
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryChannel.dk",
-   "feed": "SD",
-   "title": "Discovery Channel",
-   "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryChannel.fr",
-   "feed": "SD",
-   "title": "Discovery Channel",
-   "url": "http://192.99.186.30/stream/68/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -73154,38 +72232,6 @@
    "url": "http://46.149.222.219:18002/discoverychannel",
    "quality": null,
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryChannel.ro",
-   "feed": "SD",
-   "title": "Discovery Channel",
-   "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryChannel.ru",
-   "feed": "SD",
-   "title": "Discovery Channel",
-   "url": "http://stream.mcquack.net/177/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryChannel.us",
-   "feed": "East",
-   "title": "Discovery Channel",
-   "url": "http://212.5.144.156:8080/discovery/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -73281,18 +72327,6 @@
   },
   {
    "channel": "DiscoveryKidsLatinAmerica.us",
-   "feed": "Brazil",
-   "title": "Discovery Kids Latin America Brazil",
-   "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryKidsLatinAmerica.us",
    "feed": "Chile",
    "title": "Discovery Kids Latin America Chile",
    "url": "http://38.224.231.176:8000/play/a01j/index.m3u8",
@@ -73327,16 +72361,6 @@
    "title": "Discovery Kids Latin America",
    "url": "https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryScienceLatinAmerica.us",
-   "feed": "ColombiaPeru",
-   "title": "Discovery Science Latin America ColombiaPeru",
-   "url": "http://45.134.141.161:2200/ARG/Discovery_Science_HD/index.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -73392,18 +72416,6 @@
    "referrer": null
   },
   {
-   "channel": "DiscoveryTurbo.us",
-   "feed": "SD",
-   "title": "Discovery Turbo",
-   "url": "https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "DiscoveryTurboLatinAmerica.us",
    "feed": "Panregional",
    "title": "Discovery Turbo Latin America",
@@ -73425,31 +72437,9 @@
   },
   {
    "channel": "DiscoveryWorld.us",
-   "feed": "Brazil",
-   "title": "Discovery World Brazil",
-   "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryWorld.us",
    "feed": "LatinAmerica",
    "title": "Discovery World",
    "url": "http://168.196.127.137:6001/play/a097/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DiscoveryWorld.us",
-   "feed": "LatinAmerica",
-   "title": "Discovery World",
-   "url": "http://209.61.12.77:9000/play/a08v/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -73526,16 +72516,6 @@
    "referrer": null
   },
   {
-   "channel": "DisneyChannel.fr",
-   "feed": "SD",
-   "title": "Disney Channel",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "DisneyChannel.hu",
    "feed": "SD",
    "title": "Disney Channel",
@@ -73543,16 +72523,6 @@
    "quality": null,
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "DisneyChannel.hu",
-   "feed": "SD",
-   "title": "Disney Channel",
-   "url": "http://193.33.39.108:9019/play/a00n",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
    "referrer": null
   },
   {
@@ -73576,26 +72546,6 @@
    "referrer": null
   },
   {
-   "channel": "DisneyChannel.pt",
-   "feed": "SD",
-   "title": "Disney Channel",
-   "url": "http://151.80.18.177:86/Disney_Channel_HD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyChannel.pt",
-   "feed": "SD",
-   "title": "Disney Channel",
-   "url": "http://zntx.dyndns.org:8085/hls/disney.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
    "channel": "DisneyChannel.ro",
    "feed": "SD",
    "title": "Disney Channel",
@@ -73604,16 +72554,6 @@
    "labels": [],
    "user_agent": null,
    "referrer": null
-  },
-  {
-   "channel": "DisneyChannel.ro",
-   "feed": "SD",
-   "title": "Disney Channel",
-   "url": "https://galandriel1.thobias11.cfd/dysnee/usergendx0k2rnd.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
-   "referrer": "https://cool-tv.net/"
   },
   {
    "channel": "DisneyChannel.us",
@@ -73706,58 +72646,6 @@
    "referrer": null
   },
   {
-   "channel": "DisneyChannelLatinAmerica.ar",
-   "feed": "PanregionalHD",
-   "title": "Disney Channel Latin America Panregional HD",
-   "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJr.fr",
-   "feed": "SD",
-   "title": "Disney Jr.",
-   "url": "http://151.80.18.177:86/Disney_Junior_HD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJr.fr",
-   "feed": "SD",
-   "title": "Disney Jr.",
-   "url": "http://41.205.64.66/DISNEY-JUNIOR/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJr.tr",
-   "feed": "SD",
-   "title": "Disney Jr.",
-   "url": "https://saran-live.ercdn.net/disneyjunior/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJrLatinAmerica.ar",
-   "feed": "NorthHD",
-   "title": "Disney Jr. Latin America North HD",
-   "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "DisneyJrLatinAmerica.ar",
    "feed": "Panregional",
    "title": "Disney Jr. Latin America",
@@ -73828,46 +72716,6 @@
    "referrer": null
   },
   {
-   "channel": "DisneyJunior.ro",
-   "feed": "SD",
-   "title": "Disney Junior",
-   "url": "https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
-   "referrer": "https://cool-tv.net/"
-  },
-  {
-   "channel": "DisneyJunior.us",
-   "feed": "East",
-   "title": "Disney Junior",
-   "url": "http://tvsen5.aynascope.net/disney/index.m3u8",
-   "quality": "480p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJunior.us",
-   "feed": "East",
-   "title": "Disney Junior",
-   "url": "http://tvsen7.aynascope.net/disney/index.m3u8",
-   "quality": "480p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJunior.us",
-   "feed": "East",
-   "title": "Disney Junior",
-   "url": "http://tvsen7.aynascope.net/disneyjr/index.m3u8",
-   "quality": "480p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "DisneyJunior.us",
    "feed": "East",
    "title": "Disney Junior",
@@ -73876,28 +72724,6 @@
    "labels": [
     "Not 24/7"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJunior.us",
-   "feed": "East",
-   "title": "Disney Junior",
-   "url": "http://212.5.144.156/disneyjr/index.m3u8",
-   "quality": "576p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyTV.de",
-   "feed": "SD",
-   "title": "Disney TV",
-   "url": "https://s6.hopslan.com/disneyX/index.m3u8",
-   "quality": "576p",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -74599,26 +73425,6 @@
   },
   {
    "channel": "DocuBox.nl",
-   "feed": "Polska",
-   "title": "DocuBox Polska",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F28937292062f43eb29b758",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "DocuBox.nl",
-   "feed": "Russia",
-   "title": "DocuBox Russia",
-   "url": "http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DocuBox.nl",
    "feed": "Russia",
    "title": "DocuBox Russia",
    "url": "http://194.213.121.1:4321/udp/228.0.0.226:1234",
@@ -74652,36 +73458,6 @@
    "feed": "US",
    "title": "Documentary+",
    "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DocumentaryPlus.us",
-   "feed": "US",
-   "title": "Documentary+",
-   "url": "https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Docurama.us",
-   "feed": "SD",
-   "title": "Docurama",
-   "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Docurama.us",
-   "feed": "SD",
-   "title": "Docurama",
-   "url": "https://docurama-tcl.amagi.tv/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -75534,51 +74310,11 @@
    "referrer": null
   },
   {
-   "channel": "DreamWorksChannelAsia.us",
-   "feed": "SD",
-   "title": "DreamWorks Channel Asia",
-   "url": "https://cdn12.178.indevs.in/163189/dreamworks",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DreamWorksChannelLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "DreamWorks Channel Latin America",
-   "url": "https://barinaslive1.boldmss.com/DREAMWORKS/DREAMWORKS.isml/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
    "channel": "DreamWorksChannelLatinAmerica.us",
    "feed": "SD",
    "title": "DreamWorks Channel Latin America",
    "url": "http://138.121.15.230:9002/DREAMWORKS/index.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DreamWorksChannelLatinAmerica.us",
-   "feed": "SD",
-   "title": "DreamWorks Channel Latin America",
-   "url": "https://live.nxplay.com.br/DREAMWORKS/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DreamWorksChannelLatinAmerica.us",
-   "feed": "SD",
-   "title": "DreamWorks Channel Latin America",
-   "url": "https://cdn-5.nxplay.com.br/DREAMWORKS/index.m3u8",
-   "quality": "576p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -76008,18 +74744,6 @@
    "feed": "UK",
    "title": "Duck Dynasty",
    "url": "https://pb-mfmqu5e0fq1lb.akamaized.net/Duck_Dynasty.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DuckDynasty.us",
-   "feed": "UK",
-   "title": "A&E Duck Dynasty",
-   "url": "https://amg00276-amg00276c2-vizio-us-4044.playouts.now.amagi.tv/playlist.m3u8",
    "quality": "1080p",
    "labels": [
     "Geo-blocked"
@@ -76616,18 +75340,6 @@
    "url": "https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8",
    "quality": "360p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DynamicGospelTV.tg",
-   "feed": "SD",
-   "title": "Dynamic Gospel TV",
-   "url": "https://ssh101stream.ssh101.com/akamaissh101/ssh101/tvdynamicstream/playlist.m3u8",
-   "quality": "480p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -77781,16 +76493,6 @@
    "channel": "ElGourmet.ar",
    "feed": "Panregional",
    "title": "El Gourmet",
-   "url": "http://15.204.246.24:8080/ElGourmetHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ElGourmet.ar",
-   "feed": "Panregional",
-   "title": "El Gourmet",
    "url": "http://138.121.15.230:9002/EL-GOURMET/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -77812,16 +76514,6 @@
    "feed": "Panregional",
    "title": "El Gourmet",
    "url": "https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ElGourmet.ar",
-   "feed": "Panregional",
-   "title": "El Gourmet",
-   "url": "http://38.250.174.39:8199/play/a01e/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -78314,26 +77006,6 @@
    "referrer": null
   },
   {
-   "channel": "Encuentro.ar",
-   "feed": "SD",
-   "title": "Encuentro",
-   "url": "http://138.59.227.20:8000/play/a05s/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Encuentro.ar",
-   "feed": "SD",
-   "title": "Encuentro",
-   "url": "http://190.128.214.97:64333/play/a014/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Enelpuntodemira.us",
    "feed": "Spain",
    "title": "En el punto de mira",
@@ -78351,18 +77023,6 @@
    "quality": "1080p",
    "labels": [
     "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "EnerGeek.cl",
-   "feed": "SD",
-   "title": "EnerGeek",
-   "url": "https://backend.energeek.cl/webtv/egretroweb/index.m3u8?token=ZZDemoIPTVGH",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
    ],
    "user_agent": null,
    "referrer": null
@@ -81329,18 +79989,6 @@
   },
   {
    "channel": "EWTN.us",
-   "feed": "English",
-   "title": "EWTN",
-   "url": "https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "EWTN.us",
    "feed": "Europe",
    "title": "EWTN Europe",
    "url": "https://cdn3.wowza.com/1/T2NXeHF6UGlGbHY3/WFluRldQ/hls/live/playlist.m3u8",
@@ -81363,16 +80011,6 @@
    "channel": "EWTN.us",
    "feed": "LatinAmerica",
    "title": "EWTN Latin America",
-   "url": "http://45.228.234.9:8000/play/a06v/index.m3u8",
-   "quality": "480p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "EWTN.us",
-   "feed": "LatinAmerica",
-   "title": "EWTN Latin America",
    "url": "http://186.33.57.100:8000/play/a20k/index.m3u8",
    "quality": "576p",
    "labels": [],
@@ -81386,18 +80024,6 @@
    "url": "http://38.250.174.39:8199/play/a02y/index.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "EWTN.us",
-   "feed": "Spanish",
-   "title": "EWTN Spanish",
-   "url": "https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -81866,18 +80492,6 @@
    "url": "https://jmp2.uk/plu-554158e864526b29254ff105.m3u8",
    "quality": null,
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FailArmy.us",
-   "feed": "US",
-   "title": "FailArmy",
-   "url": "https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -83720,18 +82334,6 @@
    "referrer": null
   },
   {
-   "channel": "FilmRiseForensicFiles.us",
-   "feed": "SD",
-   "title": "Forensic Files",
-   "url": "https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "FilmRiseWestern.us",
    "feed": "SD",
    "title": "FilmRise Westerns",
@@ -84025,16 +82627,6 @@
    "title": "Flowers TV USA",
    "url": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/flowers_nim_https/050522/flowers/playlist.m3u8",
    "quality": "396p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FMHKids.us",
-   "feed": "SD",
-   "title": "FMH Kids",
-   "url": "http://38.87.224.19:2220/play/a03u/index.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -87460,26 +86052,6 @@
    "referrer": null
   },
   {
-   "channel": "GEMJunior.tr",
-   "feed": "SD",
-   "title": "GEM Junior",
-   "url": "https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GEMKids.tr",
-   "feed": "SD",
-   "title": "GEM Kids",
-   "url": "https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "GEMLife.tr",
    "feed": "SD",
    "title": "GEM Life",
@@ -87584,16 +86156,6 @@
    "feed": "SD",
    "title": "GEM Rubix Plus",
    "url": "https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GEMSeriesPlus.tr",
-   "feed": "SD",
-   "title": "GEM Series Plus",
-   "url": "https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -88596,46 +87158,6 @@
    "referrer": null
   },
   {
-   "channel": "GodStandsKidsClubTV.pk",
-   "feed": "Arabic",
-   "title": "God Stands Kids Club TV Arabic",
-   "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GodStandsKidsClubTV.pk",
-   "feed": "Chinese",
-   "title": "God Stands Kids Club TV Chinese",
-   "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GodStandsKidsClubTV.pk",
-   "feed": "English",
-   "title": "God Stands Kids Club TV English",
-   "url": "https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GodStandsKidsClubTV.pk",
-   "feed": "Urdu",
-   "title": "God Stands Kids Club TV Urdu",
-   "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "GodStandsTV.pk",
    "feed": "Arabic",
    "title": "God Stands TV Arabic",
@@ -88844,16 +87366,6 @@
    "labels": [
     "Not 24/7"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GoldenEagleCartoon.cn",
-   "feed": "SD",
-   "title": "Golden Eagle Cartoon",
-   "url": "http://1.24.190.98:10080/hls/51/index.m3u8",
-   "quality": null,
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -89860,18 +88372,6 @@
    "referrer": null
   },
   {
-   "channel": "GrjngoWesternMovies.de",
-   "feed": "SD",
-   "title": "Grjngo",
-   "url": "https://pb-rtme7tnh9wa6k.akamaized.net/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "GroovyTV.gr",
    "feed": "SD",
    "title": "Groovy TV",
@@ -90813,16 +89313,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "H2.bg",
-   "feed": "SD",
-   "title": "H2",
-   "url": "http://213.91.179.28:8000/play/a03r",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
    "referrer": null
   },
   {
@@ -93059,16 +91549,6 @@
   },
   {
    "channel": "History2LatinAmerica.us",
-   "feed": "Brazil",
-   "title": "History 2 Latin America Brazil",
-   "url": "http://45.177.114.114/HISTORY_2/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "History2LatinAmerica.us",
    "feed": "Panregional",
    "title": "History 2 Latin America",
    "url": "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
@@ -93188,16 +91668,6 @@
    "referrer": null
   },
   {
-   "channel": "History.si",
-   "feed": "HD",
-   "title": "History Channel",
-   "url": "https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "History.us",
    "feed": "East",
    "title": "History",
@@ -93268,28 +91738,6 @@
    "referrer": null
   },
   {
-   "channel": "HistoryHit.uk",
-   "feed": "SD",
-   "title": "History Hit",
-   "url": "https://lds-timeline-vizio.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HistoryLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "History Latin America",
-   "url": "http://15.204.246.24:8080/HistoryHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "HistoryLatinAmerica.us",
    "feed": "Panregional",
    "title": "History Latin America",
@@ -93324,40 +91772,6 @@
    "feed": "South",
    "title": "History Latin America South",
    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HistoryTV18.in",
-   "feed": "HD",
-   "title": "History TV18 HD",
-   "url": "https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HistoryTV18.in",
-   "feed": "HD",
-   "title": "History TV18 HD Hindi",
-   "url": "https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg01448-samsungindia-historychannelhindi-samsungin/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HistoryUkraine.ua",
-   "feed": "SD",
-   "title": "History Ukraine",
-   "url": "http://dtv.vol.net.ua/History_HD/index.m3u8",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -94378,41 +92792,11 @@
    "referrer": null
   },
   {
-   "channel": "HopeChannelAustralia.au",
-   "feed": "SD",
-   "title": "Hope Channel Australia",
-   "url": "https://videodelivery.net/9fb3596948ddf463fde0ec4b85625b24/manifest/video.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "HopeChannelBulgaria.bg",
    "feed": "SD",
    "title": "Hope Channel Bulgaria",
    "url": "https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HopeChannelGerman.de",
-   "feed": "SD",
-   "title": "Hope Channel German",
-   "url": "https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b0027813e0/manifest/video.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HopeChannelGhana.gh",
-   "feed": "SD",
-   "title": "Hope Channel Ghana",
-   "url": "https://videodelivery.net/dfbdca87f2a6291aa4fdc8fe3290769b/manifest/video.m3u8",
-   "quality": "480p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -98092,54 +96476,12 @@
    "referrer": null
   },
   {
-   "channel": "InvestigationDiscovery.fr",
-   "feed": "SD",
-   "title": "Investigation Discovery",
-   "url": "http://192.99.186.30/stream/81/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
    "channel": "InvestigationDiscovery.hu",
    "feed": "SD",
    "title": "Investigation Discovery",
    "url": "http://88.212.7.14/live/id_hun/index.m3u8",
    "quality": null,
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "InvestigationDiscovery.ru",
-   "feed": "SD",
-   "title": "Investigation Discovery",
-   "url": "http://stream.mcquack.net/205/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "InvestigationDiscovery.se",
-   "feed": "SD",
-   "title": "Investigation Discovery",
-   "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "InvestigationDiscovery.us",
-   "feed": "East",
-   "title": "Investigation Discovery",
-   "url": "http://212.5.144.156:8080/id/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -102317,26 +100659,6 @@
    "channel": "KanalDDrama.tr",
    "feed": "SD",
    "title": "Kanal D Drama",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD.stream/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "KanalDDrama.tr",
-   "feed": "SD",
-   "title": "Kanal D Drama",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD_principal_SRT/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "KanalDDrama.tr",
-   "feed": "SD",
-   "title": "Kanal D Drama",
    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -103667,26 +101989,6 @@
    "title": "Kids Movie Club",
    "url": "https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "KidsTV.id",
-   "feed": "SD",
-   "title": "Kids TV",
-   "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "KidsZone.pk",
-   "feed": "SD",
-   "title": "Kids Zone",
-   "url": "http://103.250.28.74:8000/play/a04m/index.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -109064,16 +107366,6 @@
    "referrer": null
   },
   {
-   "channel": "LostCartoonTreasures.us",
-   "feed": "SD",
-   "title": "Lost Cartoon Treasures",
-   "url": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8",
-   "quality": "480p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "LotPlusTV.pe",
    "feed": "SD",
    "title": "LotPlus TV",
@@ -109199,55 +107491,9 @@
    "channel": "LoveNature.ca",
    "feed": "SD",
    "title": "Love Nature",
-   "url": "https://bamus-klowdtv.amagi.tv/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "LoveNature.ca",
-   "feed": "SD",
-   "title": "Love Nature",
    "url": "https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "LoveNature.ca",
-   "feed": "SD",
-   "title": "Love Nature",
-   "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "LoveNature.ca",
-   "feed": "SD",
-   "title": "Love Nature",
-   "url": "https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "LoveNature.ca",
-   "feed": "SD",
-   "title": "Love Nature",
-   "url": "https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -109259,18 +107505,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-   "referrer": null
-  },
-  {
-   "channel": "LoveNatureenEspanol.us",
-   "feed": "SD",
-   "title": "Love Nature en Español",
-   "url": "https://amg01515-amg01515c17-vizio-us-10418.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
    "referrer": null
   },
   {
@@ -116220,16 +114454,6 @@
    "referrer": null
   },
   {
-   "channel": "MNetKids.mk",
-   "feed": "SD",
-   "title": "M-Net Kids",
-   "url": "http://ares.mnet.mk/hls/mnet-kids.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "MNews.pk",
    "feed": "SD",
    "title": "M News",
@@ -118004,18 +116228,6 @@
    "url": "https://mst3k-roku.amagi.tv/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MST3K.us",
-   "feed": "US",
-   "title": "Mystery Science Theater 3000",
-   "url": "https://amg00163-shoutfactory-mst3k-xumo-r2pwd.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -120045,16 +118257,6 @@
    "channel": "MysteryScienceTheater3000.us",
    "feed": "SD",
    "title": "Mystery Science Theater 3000",
-   "url": "https://d1c73nj8qxp55a.cloudfront.net/Mystery_Science_Theater_3000.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MysteryScienceTheater3000.us",
-   "feed": "SD",
-   "title": "Mystery Science Theater 3000",
    "url": "https://vizioaaaa-mst3k-vizio-eclzp.amagi.tv/playlist/vizioAAAA-mst3k-vizio/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -120920,16 +119122,6 @@
    "referrer": null
   },
   {
-   "channel": "NatGeoPeople.pl",
-   "feed": "SD",
-   "title": "Nat Geo People",
-   "url": "http://92.114.85.87:8016/play/a003/index.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "NatickEducationChannel.us",
    "feed": "SD",
    "title": "Natick Education Channel",
@@ -121000,38 +119192,6 @@
    "referrer": null
   },
   {
-   "channel": "NationalGeographic.dk",
-   "feed": "SD",
-   "title": "National Geographic",
-   "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographic.fi",
-   "feed": "SD",
-   "title": "National Geographic (Finland)",
-   "url": "https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographic.hr",
-   "feed": "SD",
-   "title": "National Geographic",
-   "url": "http://176.61.157.250/NationalGeographic/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "NationalGeographic.hu",
    "feed": "SD",
    "title": "National Geographic",
@@ -121049,16 +119209,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographic.nl",
-   "feed": "HD",
-   "title": "National Geographic HD",
-   "url": "http://46.32.176.50/NationalGeographicHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
    "referrer": null
   },
   {
@@ -121082,76 +119232,6 @@
    "referrer": null
   },
   {
-   "channel": "NationalGeographic.ru",
-   "feed": "SD",
-   "title": "National Geographic",
-   "url": "http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographic.ru",
-   "feed": "SD",
-   "title": "National Geographic",
-   "url": "http://s7.merlive.am/NationalGeographic/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographic.ru",
-   "feed": "SD",
-   "title": "National Geographic",
-   "url": "http://stream.mcquack.net/116/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographic.ru",
-   "feed": "SD",
-   "title": "National Geographic",
-   "url": "https://fs.uplink.kz/nat_geo/mono.m3u8?token=onlinetv",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographic.us",
-   "feed": "East",
-   "title": "National Geographic",
-   "url": "http://212.5.144.156:8080/natgeo/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographicLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "National Geographic Latin America",
-   "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographicLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "National Geographic Latin America",
-   "url": "http://45.173.231.22:8000/play/a05z/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "NationalGeographicLatinAmerica.us",
    "feed": "Panregional",
    "title": "National Geographic Latin America",
@@ -121166,16 +119246,6 @@
    "feed": "Panregional",
    "title": "National Geographic Latin America",
    "url": "http://190.93.224.42/NAT-GEO/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographicLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "National Geographic Latin America",
-   "url": "https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -121232,26 +119302,6 @@
    "referrer": null
   },
   {
-   "channel": "NationalGeographicWild.pl",
-   "feed": "SD",
-   "title": "National Geographic Wild",
-   "url": "http://92.114.85.87:8010/play/a005/index.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographicWild.ro",
-   "feed": "HD",
-   "title": "National Geographic Wild HD",
-   "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
-   "quality": "1080i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "NationalGeographicWild.ro",
    "feed": "SD",
    "title": "National Geographic Wild",
@@ -121260,58 +119310,6 @@
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
    "referrer": "https://cool-tv.net/"
-  },
-  {
-   "channel": "NationalGeographicWild.ru",
-   "feed": "HD",
-   "title": "National Geographic Wild HD",
-   "url": "http://178.76.68.60:7442/50/mpegts",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographicWild.ru",
-   "feed": "SD",
-   "title": "National Geographic Wild",
-   "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographicWild.tr",
-   "feed": "SD",
-   "title": "National Geographic Wild",
-   "url": "https://saran-live.ercdn.net/natgeowild/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographicWild.ua",
-   "feed": "SD",
-   "title": "National Geographic Wild",
-   "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NationalGeographicWild.ua",
-   "feed": "SD",
-   "title": "National Geographic Wild",
-   "url": "http://46.32.176.50/natgeowild/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
   },
   {
    "channel": "NationalIranianCongressTV.us",
@@ -121484,16 +119482,6 @@
   {
    "channel": "NatureTime.ca",
    "feed": "ES",
-   "title": "NatureTime",
-   "url": "https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NatureTime.ca",
-   "feed": "ES",
    "title": "Nature Time",
    "url": "https://jmp2.uk/plu-60dd6b1da79e4d0007309455.m3u8",
    "quality": "720p",
@@ -121566,16 +119554,6 @@
    "feed": "SD",
    "title": "NatureTime",
    "url": "https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NatureTime.ca",
-   "feed": "UK",
-   "title": "NatureTime",
-   "url": "https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -122324,16 +120302,6 @@
    "feed": "CA",
    "title": "NCIS: Los Angeles",
    "url": "https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NCMEducationalKidsChannel.us",
-   "feed": "SD",
-   "title": "NCM Educational & Kids Channel",
-   "url": "https://reflect-npa.cablecast.tv/live-9/live/live.m3u8",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -125274,18 +123242,6 @@
    "referrer": null
   },
   {
-   "channel": "Nickelodeon.au",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "https://i.mjh.nz/.r/10shake-nsw.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56",
-   "referrer": null
-  },
-  {
    "channel": "Nickelodeon.bg",
    "feed": "SD",
    "title": "Nickelodeon",
@@ -125326,16 +123282,6 @@
    "referrer": null
   },
   {
-   "channel": "Nickelodeon.cz",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "http://193.33.39.108:9011/play/a018",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Nickelodeon.de",
    "feed": "SD",
    "title": "Nickelodeon",
@@ -125356,16 +123302,6 @@
    "referrer": null
   },
   {
-   "channel": "Nickelodeon.hr",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Nickelodeon.hu",
    "feed": "SD",
    "title": "Nickelodeon",
@@ -125373,106 +123309,6 @@
    "quality": null,
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.hu",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "http://193.33.39.108:9011/play/a017",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.in",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "http://103.148.210.190:8000/play/a0zu",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.it",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "http://185.227.34.104/stream/117/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.it",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F30393892159798f5cebb7c",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.nl",
-   "feed": "HD",
-   "title": "Nickelodeon HD",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071",
-   "quality": "1080i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.nl",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "http://185.77.12.179:9981/stream/channelid/788918401?profile=pass",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.pl",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.pl",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5189779876700e71d303b",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.pt",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.pt",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F398241518529a84217dd1f",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
    "referrer": null
   },
   {
@@ -125486,51 +123322,11 @@
    "referrer": null
   },
   {
-   "channel": "Nickelodeon.ru",
-   "feed": "SD",
-   "title": "Nickelodeon",
-   "url": "http://stream.mcquack.net/443/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nickelodeon.us",
-   "feed": "East",
-   "title": "Nickelodeon",
-   "url": "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": "https://tvnow.st/"
-  },
-  {
    "channel": "NickelodeonArabia.ae",
    "feed": "SD",
    "title": "Nickelodeon Arabia",
    "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
    "quality": "1080i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NickelodeonAsia.sg",
-   "feed": "HD",
-   "title": "Nickelodeon Asia HD",
-   "url": "http://217.131.2.164:9999/stream/test/nickth/master.m3u8",
-   "quality": "1080i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NickelodeonAsia.sg",
-   "feed": "Indonesia",
-   "title": "Nickelodeon Asia Indonesia",
-   "url": "http://103.165.207.108:8000/play/a00v/index.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -125596,16 +123392,6 @@
    "referrer": null
   },
   {
-   "channel": "NickelodeonGlobal.uk",
-   "feed": "SD",
-   "title": "Nickelodeon Global",
-   "url": "http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "NickelodeonJunior.fr",
    "feed": "SD",
    "title": "Nickelodeon Junior",
@@ -125640,16 +123426,6 @@
    "feed": "Panregional",
    "title": "Nickelodeon Latin America",
    "url": "http://190.93.224.42/NICK/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NickelodeonLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "Nickelodeon Latin America",
-   "url": "https://barinaslive1.boldmss.com/NICK/NICK.isml/NICK.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -125726,36 +123502,6 @@
    "referrer": null
   },
   {
-   "channel": "NickJr.de",
-   "feed": "SD",
-   "title": "Nick Jr.",
-   "url": "http://94.130.48.67:8042/stream/111/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "NickJr.hr",
-   "feed": "SD",
-   "title": "Nick Jr.",
-   "url": "http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NickJr.hr",
-   "feed": "SD",
-   "title": "Nick Jr.",
-   "url": "http://176.61.157.250/NickJr/index.m3u8",
-   "quality": "540p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "NickJr.hu",
    "feed": "SD",
    "title": "Nick Jr.",
@@ -125799,52 +123545,10 @@
    "channel": "NickJr.ru",
    "feed": "SD",
    "title": "Nick Jr.",
-   "url": "http://stream.mcquack.net/220/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NickJr.ru",
-   "feed": "SD",
-   "title": "Nick Jr.",
    "url": "https://stream8.cinerama.uz/1501/playlist.m3u8",
    "quality": "576p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NickJr.us",
-   "feed": "East",
-   "title": "Nick Jr.",
-   "url": "http://212.5.144.156:8080/nickjr/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NickJr.us",
-   "feed": "East",
-   "title": "Nick Jr.",
-   "url": "http://tvsen7.aynascope.net/nickjr/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NickJrClub.au",
-   "feed": "AU",
-   "title": "Nick Jr Club",
-   "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56",
    "referrer": null
   },
   {
@@ -125940,32 +123644,10 @@
    "referrer": null
   },
   {
-   "channel": "NickSchweiz.ch",
-   "feed": "SD",
-   "title": "Nick Schweiz",
-   "url": "https://hostemea1236.s.gy/hostemea/nickschweiz/28/25/65/74/gg/locos.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "NickToons90s.au",
    "feed": "AU",
    "title": "NickToons 90s",
    "url": "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56",
-   "referrer": null
-  },
-  {
-   "channel": "NickToons.au",
-   "feed": "AU",
-   "title": "NickToons",
-   "url": "https://i.mjh.nz/.r/10-nicktoons.m3u8",
    "quality": null,
    "labels": [
     "Geo-blocked"
@@ -125981,16 +123663,6 @@
    "quality": null,
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nicktoons.de",
-   "feed": "SD",
-   "title": "Nicktoons",
-   "url": "http://94.130.48.67:8042/stream/112/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -126048,16 +123720,6 @@
    "feed": "East",
    "title": "Nicktoons",
    "url": "http://41.205.93.154/NICKTOONS/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Nicktoons.us",
-   "feed": "East",
-   "title": "Nicktoons",
-   "url": "https://tvsen7.aynascope.net/nicktoons/index.m3u8",
    "quality": "720p",
    "labels": [],
    "user_agent": null,
@@ -126188,26 +123850,6 @@
    "labels": [
     "Not 24/7"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NikiJunior.ua",
-   "feed": "SD",
-   "title": "Niki Junior",
-   "url": "http://stream.mcquack.net/262/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NikiKids.ua",
-   "feed": "SD",
-   "title": "Niki Kids",
-   "url": "http://stream.mcquack.net/271/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -127284,33 +124926,11 @@
    "referrer": null
   },
   {
-   "channel": "NovelaChannel.ci",
-   "feed": "SD",
-   "title": "Novela Channel",
-   "url": "https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Novelisima.us",
    "feed": "SD",
    "title": "Novelisima",
    "url": "http://138.59.177.78:9999/play/a0gg/index.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Novelisima.us",
-   "feed": "SD",
-   "title": "Novelisima",
-   "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2380",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -128813,26 +126433,6 @@
    "title": "NTV+",
    "url": "https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NTVSeries.ru",
-   "feed": "SD",
-   "title": "NTV Series",
-   "url": "http://s7.merlive.am/NTVSerial/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NTVSeries.ru",
-   "feed": "SD",
-   "title": "NTV Series",
-   "url": "http://stream.mcquack.net/301/index.m3u8",
-   "quality": "576p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -133770,31 +131370,11 @@
    "referrer": null
   },
   {
-   "channel": "PBSKids.us",
-   "feed": "SD",
-   "title": "PBS Kids",
-   "url": "https://tvsen7.aynascope.net/pbskids/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "PBSKidsAlaska.us",
    "feed": "SD",
    "title": "PBS Kids Alaska",
    "url": "https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "PBSKidsEasternCentral.us",
-   "feed": "SD",
-   "title": "PBS Kids Eastern/Central",
-   "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -139696,16 +137276,6 @@
    "referrer": null
   },
   {
-   "channel": "PolsatViasatHistory.pl",
-   "feed": "SD",
-   "title": "Polsat Viasat History",
-   "url": "http://92.114.85.87:8015/play/a005/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "PolsatViasatNature.pl",
    "feed": "SD",
    "title": "Polsat Viasat Nature",
@@ -139865,18 +137435,6 @@
    "quality": "1080p",
    "labels": [
     "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "PopularScience.us",
-   "feed": "SD",
-   "title": "Popular Science",
-   "url": "https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
    ],
    "user_agent": null,
    "referrer": null
@@ -144350,16 +141908,6 @@
    "referrer": null
   },
   {
-   "channel": "RadioMariaTV.ar",
-   "feed": "SD",
-   "title": "Radio Maria TV",
-   "url": "https://radiomaria.inovanex.stream/stream.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "RadioMaster.pe",
    "feed": "HD",
    "title": "Radio Master",
@@ -144758,16 +142306,6 @@
    "labels": [
     "Not 24/7"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "RadioSublimeGraciaTV.ar",
-   "feed": "SD",
-   "title": "Radio Sublime Gracia TV",
-   "url": "https://5f700d5b2c46f.streamlock.net/sublime/sublime/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -151256,16 +148794,6 @@
    "referrer": null
   },
   {
-   "channel": "RTHTV2Gospel.us",
-   "feed": "SD",
-   "title": "RTH-TV2 Gospel",
-   "url": "https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "RTI1.ci",
    "feed": "SD",
    "title": "RTI 1",
@@ -155822,16 +153350,6 @@
    "referrer": null
   },
   {
-   "channel": "RUTVKids.ru",
-   "feed": "SD",
-   "title": "RU.TV Kids",
-   "url": "https://rutvkids.ru/live/efir/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "RUV2.is",
    "feed": "SD",
    "title": "RÚV 2",
@@ -158922,16 +156440,6 @@
    "referrer": null
   },
   {
-   "channel": "SemillitasTV.us",
-   "feed": "SD",
-   "title": "Semillitas TV",
-   "url": "http://45.5.117.99:8000/play/a0g3/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "SemnanTV.ir",
    "feed": "SD",
    "title": "Semnan",
@@ -159012,16 +156520,6 @@
    "labels": [
     "Not 24/7"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SenalU.ar",
-   "feed": "SD",
-   "title": "Senal U",
-   "url": "https://live20.bozztv.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8",
-   "quality": null,
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -159198,16 +156696,6 @@
    "feed": "SD",
    "title": "Serie Club",
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SerieMax.ci",
-   "feed": "SD",
-   "title": "Serie Max",
-   "url": "https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8",
    "quality": "720p",
    "labels": [],
    "user_agent": null,
@@ -162638,16 +160126,6 @@
    "referrer": null
   },
   {
-   "channel": "SomosEntreRios.ar",
-   "feed": "SD",
-   "title": "Somos Entre Rios",
-   "url": "https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8",
-   "quality": "360p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "SomosTV.ve",
    "feed": "SD",
    "title": "Somos TV",
@@ -162809,16 +160287,6 @@
    "title": "Sony Aath",
    "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
    "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SonyCanalNovelas.us",
-   "feed": "SD",
-   "title": "Sony Canal Novelas",
-   "url": "https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -165150,16 +162618,6 @@
    "referrer": null
   },
   {
-   "channel": "StarTrekTheOriginalSeries.de",
-   "feed": "DACH",
-   "title": "Star Trek: The Original Series",
-   "url": "https://jmp2.uk/plu-69776b58036e883f39e5ab8a.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "StarTrekTheOriginalSeries.se",
    "feed": "DK",
    "title": "Star Trek: The Original Series",
@@ -166149,26 +163607,6 @@
     "Geo-blocked"
    ],
    "user_agent": "WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer",
-   "referrer": null
-  },
-  {
-   "channel": "STSkids.ru",
-   "feed": "SD",
-   "title": "STS kids",
-   "url": "http://stream.mcquack.net/197/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "STSkids.ru",
-   "feed": "SD",
-   "title": "STS kids",
-   "url": "http://31.148.48.15/STS_Kids_HD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
    "referrer": null
   },
   {
@@ -169490,39 +166928,9 @@
   {
    "channel": "TBN.us",
    "feed": "East",
-   "title": "TBN",
-   "url": "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TBN.us",
-   "feed": "East",
-   "title": "TBN",
-   "url": "http://212.5.144.156:8080/tbn/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TBN.us",
-   "feed": "East",
    "title": "TBN+",
    "url": "https://a-cdn.klowdtv.com/live3/tbn_720p/playlist.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TBNArmenia.us",
-   "feed": "SD",
-   "title": "TBN Armenia",
-   "url": "https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -169532,16 +166940,6 @@
    "feed": "SD",
    "title": "TBN Baltia",
    "url": "http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TBNInspire.us",
-   "feed": "SD",
-   "title": "TBN Inspire",
-   "url": "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -169987,26 +167385,6 @@
    "title": "Teen Mom",
    "url": "https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TeenNick.pl",
-   "feed": "SD",
-   "title": "TeenNick",
-   "url": "http://92.114.85.87:8010/play/a009/index.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TeenNick.us",
-   "feed": "East",
-   "title": "TeenNick",
-   "url": "http://tvsen7.aynascope.net/teennick/index.m3u8",
-   "quality": "432p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -171062,18 +168440,6 @@
    "referrer": null
   },
   {
-   "channel": "TelefeRosario.ar",
-   "feed": "SD",
-   "title": "Telefe Rosario",
-   "url": "https://smt-usr-edge01.sensa.com.ar/output/ARR2/TelefeRosarioH/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TelefeSalta.ar",
    "feed": "SD",
    "title": "Telefe Salta",
@@ -171747,16 +169113,6 @@
    "title": "TeleMistretta",
    "url": "https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TeleMIX.us",
-   "feed": "SD",
-   "title": "TeleMIX",
-   "url": "https://haititivi.com/haiti/telemix1/index.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -176628,16 +173984,6 @@
    "referrer": null
   },
   {
-   "channel": "TLC.de",
-   "feed": "SD",
-   "title": "TLC",
-   "url": "https://s6.hopslan.com/tlcX/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TLC.hu",
    "feed": "SD",
    "title": "TLC",
@@ -176653,26 +173999,6 @@
    "title": "TLC",
    "url": "http://91.235.165.117:8001/play/a08f/index.m3u8",
    "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TLC.ru",
-   "feed": "SD",
-   "title": "TLC",
-   "url": "http://stream.mcquack.net/168/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TLC.ru",
-   "feed": "SD",
-   "title": "TLC",
-   "url": "http://s7.merlive.am/tlc/index.m3u8",
-   "quality": "576p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -177372,16 +174698,6 @@
    "referrer": null
   },
   {
-   "channel": "TNTKidsTV.ba",
-   "feed": "SD",
-   "title": "TNT Kids",
-   "url": "https://restreamer1.tnt.ba/hls/tntkids.m3u8",
-   "quality": "288p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TNTLatinAmerica.us",
    "feed": "Argentina",
    "title": "TNT Latin America Argentina",
@@ -177455,29 +174771,9 @@
   },
   {
    "channel": "TNTNovelas.us",
-   "feed": "Colombia",
-   "title": "TNT Novelas Colombia",
-   "url": "http://190.61.47.54:8000/play/a02f/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNTNovelas.us",
    "feed": "ColombiaHD",
    "title": "TNT Novelas ColombiaHD",
    "url": "http://181.78.79.131:8000/play/a0na",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNTNovelas.us",
-   "feed": "Panregional",
-   "title": "TNT Novelas",
-   "url": "http://158.172.155.130:8000/play/a0at/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -177497,27 +174793,7 @@
    "channel": "TNTNovelas.us",
    "feed": "Panregional",
    "title": "TNT Novelas",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tntnovelas.stream/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
-   "referrer": null
-  },
-  {
-   "channel": "TNTNovelas.us",
-   "feed": "Panregional",
-   "title": "TNT Novelas",
    "url": "http://38.250.174.39:8199/play/a01k/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNTSeriesLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "TNT Series Latin America",
-   "url": "http://168.196.127.137:6001/play/a095/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -177531,16 +174807,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNTSeriesLatinAmerica.us",
-   "feed": "South",
-   "title": "TNT Series Latin America South",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
    "referrer": null
   },
   {
@@ -177921,16 +175187,6 @@
   },
   {
    "channel": "Tooncast.us",
-   "feed": "Argentina",
-   "title": "Tooncast Argentina",
-   "url": "http://45.134.141.161:2200/ARG/Tooncast/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Tooncast.us",
    "feed": "Brazil",
    "title": "Tooncast Brazil",
    "url": "http://170.83.16.50/TOONCAST/index.m3u8",
@@ -177985,16 +175241,6 @@
    "title": "Tooncast SouthAmerica",
    "url": "http://190.61.42.218:9000/play/a06i/index.m3u8",
    "quality": "480p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Tooncast.us",
-   "feed": "SouthAmerica",
-   "title": "Tooncast SouthAmerica",
-   "url": "http://45.173.231.22:8000/play/a01i/index.m3u8",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -179552,18 +176798,6 @@
    "url": "https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8",
    "quality": "576i",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TrinityTV.tt",
-   "feed": "SD",
-   "title": "Trinity TV",
-   "url": "https://5d00db0e0fcd5.streamlock.net/7410/7410/playlist.m3u8",
-   "quality": "480p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -183462,30 +180696,6 @@
    "referrer": null
   },
   {
-   "channel": "TVCARiBGospel.sx",
-   "feed": "SD",
-   "title": "TVCARiB Gospel",
-   "url": "https://cdn.mycloudstream.io/hls/live/broadcast/wokrhjkd/index.m3u8",
-   "quality": "480p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TVCARiBKidsTeens.sx",
-   "feed": "SD",
-   "title": "TVCARiB Kids & Teens",
-   "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TVCARiBLatino.sx",
    "feed": "SD",
    "title": "TVCARiB Latino",
@@ -185500,18 +182710,6 @@
    "url": "https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TVManaArgentina.ar",
-   "feed": "SD",
-   "title": "TV Maná Argentina",
-   "url": "https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8",
-   "quality": "576p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -189028,16 +186226,6 @@
    "referrer": null
   },
   {
-   "channel": "TVUniversidad.ar",
-   "feed": "SD",
-   "title": "TV Universidad",
-   "url": "https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TVUniversitaria.bo",
    "feed": "SD",
    "title": "TV Universitaria",
@@ -192228,16 +189416,6 @@
    "referrer": null
   },
   {
-   "channel": "VelvetSeriesHits.ru",
-   "feed": "HD",
-   "title": "Velvet. Series Hits",
-   "url": "https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "VelvetSovetskoeKino.ru",
    "feed": "HD",
    "title": "Velvet. Sovetskoe Kino",
@@ -192252,16 +189430,6 @@
    "feed": "HD",
    "title": "Velvet. Svaty",
    "url": "https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "VelvetWorldSeries.ru",
-   "feed": "HD",
-   "title": "Velvet. World Series",
-   "url": "https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -193086,16 +190254,6 @@
    "referrer": null
   },
   {
-   "channel": "ViasatHistory.bg",
-   "feed": "SD",
-   "title": "Viasat History",
-   "url": "https://shift03.isp.bg/ViasatHistory_HD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
    "channel": "ViasatHistory.cz",
    "feed": "SD",
    "title": "Viasat History",
@@ -193103,36 +190261,6 @@
    "quality": null,
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "ViasatHistory.hu",
-   "feed": "SD",
-   "title": "Viasat History",
-   "url": "http://193.33.39.108:9007/play/a00p",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ViasatHistory.ro",
-   "feed": "SD",
-   "title": "Viasat History",
-   "url": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ViasatHistory.tr",
-   "feed": "SD",
-   "title": "Viasat History",
-   "url": "https://nord.ayakkabiparti.lol/viasathistory/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -193486,36 +190614,6 @@
    "feed": "SD",
    "title": "viju Explore",
    "url": "https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "vijuHistory.ru",
-   "feed": "SD",
-   "title": "viju History",
-   "url": "http://178.124.179.122:8080/HistoryHD/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "vijuHistory.ru",
-   "feed": "SD",
-   "title": "viju History",
-   "url": "http://stream.mcquack.net/101/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "vijuHistory.ru",
-   "feed": "SD",
-   "title": "viju History",
-   "url": "https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv",
    "quality": "576p",
    "labels": [],
    "user_agent": null,
@@ -194849,16 +191947,6 @@
    "title": "Valley Shore Community Television (VSCTV) (Clinton CT)",
    "url": "https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "VSeries.se",
-   "feed": "SD",
-   "title": "V Series",
-   "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -198262,18 +195350,6 @@
    "referrer": "https://www.sccbolivia.com/"
   },
   {
-   "channel": "XtraTv.do",
-   "feed": "HD",
-   "title": "Xtra Tv",
-   "url": "https://edge.essastream.com/xtratv/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "XtremaAccion.ar",
    "feed": "SD",
    "title": "Xtrema Accion",
@@ -200702,16 +197778,6 @@
    "feed": "SD",
    "title": "ZooMoo",
    "url": "http://168.196.127.137:6001/play/a03k/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ZooMoo.sg",
-   "feed": "SD",
-   "title": "ZooMoo",
-   "url": "https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
