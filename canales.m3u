@@ -2352,10 +2352,6 @@ http://138.121.15.230:9002/SONY/index.m3u8
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 #EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-logo="" group-title="General",[AR] Telefe Internacional
 http://200.115.120.1:8000/play/ca016/index.m3u8
-#EXTINF:-1 tvg-id="TelefeSalta.ar" tvg-logo="" group-title="General",[AR] Telefe Salta
-https://canal11saltatv.unpocodeawita.workers.dev/
-#EXTINF:-1 tvg-id="TelefeTucuman.ar" tvg-logo="" group-title="General",[AR] Telefe Tucuman
-https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="Telesol.ar" tvg-logo="" group-title="General",[AR] Telesol
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 #EXTINF:-1 tvg-id="TelpinTVCanal2HD.ar" tvg-logo="" group-title="General",[AR] Telpin TV Canal 2 HD
