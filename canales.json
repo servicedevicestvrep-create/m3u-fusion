@@ -6884,16 +6884,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "TV Publica",
-   "url": "http://playcom.trapemn.tv:1935/transcoderip/tvpublica.stream/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Race Central TV",
    "url": "https://nrpus.bozztv.com/36bay2/gusa-racecentral/index.m3u8",
    "quality": "720p",
@@ -27244,16 +27234,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Fox Sports",
-   "url": "https://live-manifest.production-public.tubi.io/live/6035c7fd-efff-4ec7-93dc-aa0c7a58ba47/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Gardening With Monty Don",
    "url": "https://aegis-cloudfront-1.tubi.video/b82a751c-18e0-417c-92c1-d476319da423/playlist.m3u8",
    "quality": "720p",
@@ -30004,18 +29984,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "FOX Sports",
-   "url": "https://amg02855-foxsports-amg02855c1-xumo-us-1755.playouts.now.amagi.tv/Fox-Sports-AmazonNews/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Gardening with Monty Don",
    "url": "https://all3media-gardening-with-monty-don-us.xumo.wurl.tv/playlist.m3u8",
    "quality": "1080p",
@@ -30454,16 +30422,6 @@
    "referrer": "http://www.radio2m.ma/"
   },
   {
-   "channel": "2Plus2.ua",
-   "feed": "SD",
-   "title": "2+2",
-   "url": "http://stream.mcquack.net/173/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
    "channel": "2TV.ge",
    "feed": "SD",
    "title": "2TV",
@@ -30551,18 +30509,6 @@
    "quality": "576p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "2x2.ru",
-   "feed": "SD",
-   "title": "2х2",
-   "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8",
-   "quality": "450p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer",
    "referrer": null
   },
   {
@@ -32885,31 +32831,11 @@
    "channel": "A24.ar",
    "feed": "SD",
    "title": "A24",
-   "url": "http://138.59.227.20:8000/play/a05u/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "A24.ar",
-   "feed": "SD",
-   "title": "A24",
    "url": "https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8",
    "quality": "720p",
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36",
    "referrer": "https://vmf.edge-apps.net/"
-  },
-  {
-   "channel": "A24.ar",
-   "feed": "SD",
-   "title": "A24",
-   "url": "https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36",
-   "referrer": null
   },
   {
    "channel": "A24Paraguay.py",
@@ -36330,16 +36256,6 @@
    "referrer": null
   },
   {
-   "channel": "AiredeSantaFe.ar",
-   "feed": "SD",
-   "title": "Aire de Santa Fe",
-   "url": "https://unlimited1-us.dps.live/airedesantafetv/airedesantafetv.smil/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "AISTTV.ru",
    "feed": "SD",
    "title": "AIST TV",
@@ -36637,27 +36553,7 @@
    "channel": "Alarabiya.ae",
    "feed": "SD",
    "title": "Alarabiya",
-   "url": "http://185.9.2.18/chid_146/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Alarabiya.ae",
-   "feed": "SD",
-   "title": "Alarabiya",
    "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/alarabiapublish/alarabiya_1080p/chunks.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Alarabiya.ae",
-   "feed": "SD",
-   "title": "Alarabiya",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-alarabiya/7f90de73d777d04f3dada92f90d35c44/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -37122,16 +37018,6 @@
    "labels": [
     "Not 24/7"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AlHadath.sa",
-   "feed": "SD",
-   "title": "Al Hadath",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -53195,16 +53081,6 @@
    "channel": "BragadoTV.ar",
    "feed": "SD",
    "title": "Bragado TV",
-   "url": "https://mp.panelchs.com:1936/8028/ngrp:8028_all/playlist.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BragadoTV.ar",
-   "feed": "SD",
-   "title": "Bragado TV",
    "url": "https://vivo.solumedia.com:19360/bragadato/bragadato.m3u8",
    "quality": null,
    "labels": [],
@@ -53269,26 +53145,6 @@
    "title": "Bravo! Kids TV",
    "url": "https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BravoTV.ar",
-   "feed": "SD",
-   "title": "Bravo TV",
-   "url": "https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BravoTV.ar",
-   "feed": "SD",
-   "title": "Bravo TV",
-   "url": "https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8?did=b2201035844768f58630b7eef",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -54772,18 +54628,6 @@
   {
    "channel": "Cadena103TV.ar",
    "feed": "SD",
-   "title": "Cadena 103",
-   "url": "http://arcast.net:1935/cadena103/cadena103/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Cadena103TV.ar",
-   "feed": "SD",
    "title": "Cadena103.TV",
    "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8",
    "quality": "720p",
@@ -55320,16 +55164,6 @@
    "referrer": null
   },
   {
-   "channel": "Canal2deUshuaia.ar",
-   "feed": "SD",
-   "title": "Canal 2 de Ushuaia",
-   "url": "https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Canal2Gualeguay.ar",
    "feed": "SD",
    "title": "Canal 2 Gualeguay",
@@ -55355,16 +55189,6 @@
    "title": "Canal 2 Misiones",
    "url": "https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal2NexTVRafaela.ar",
-   "feed": "SD",
-   "title": "Canal 2 NexTV Rafaela",
-   "url": "https://edge.enhdtv.com/nexthd/index.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -55472,16 +55296,6 @@
    "referrer": null
   },
   {
-   "channel": "Canal3Pinamar.ar",
-   "feed": "SD",
-   "title": "Canal 3 Pinamar",
-   "url": "http://intelincloud01.com.ar/hls/cn3/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Canal3Tacural.ar",
    "feed": "SD",
    "title": "Canal 3 Tacural",
@@ -55529,26 +55343,6 @@
    "title": "Canal 4 Esquel",
    "url": "https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal4Jujuy.ar",
-   "feed": "SD",
-   "title": "Canal 4 Jujuy",
-   "url": "https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal4Posadas.ar",
-   "feed": "SD",
-   "title": "Canal 4 Posadas",
-   "url": "http://190.128.214.97:64333/play/a06l/index.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -55703,16 +55497,6 @@
    "title": "Canal 5 Santa Fe",
    "url": "https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8",
    "quality": "240p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal5TVChepes.ar",
-   "feed": "SD",
-   "title": "Canal 5 TV Chepes",
-   "url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -55924,18 +55708,6 @@
    "referrer": null
   },
   {
-   "channel": "Canal7TV.ar",
-   "feed": "SD",
-   "title": "Canal 7 TV",
-   "url": "https://k-fra32.x10.network/Clrs/test/hls/1158394/playlist.m3u8",
-   "quality": "576p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Canal8Catacaos.pe",
    "feed": "SD",
    "title": "Canal 8 Catacaos",
@@ -55954,30 +55726,6 @@
    "url": "https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8",
    "quality": null,
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal8MardelPlata.ar",
-   "feed": "SD",
-   "title": "Canal 8 Mar del Plata",
-   "url": "https://canal8mdq.unpocodeawita.workers.dev",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal8SanJuan.ar",
-   "feed": "SD",
-   "title": "Canal 8 San Juan",
-   "url": "https://live20.bozztv.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -56022,16 +55770,6 @@
    "referrer": "https://www.visioncomunicaciones.com.py/"
   },
   {
-   "channel": "Canal9.ch",
-   "feed": "SD",
-   "title": "Canal 9 en Français",
-   "url": "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Canal9.dk",
    "feed": "SD",
    "title": "Canal 9",
@@ -56074,16 +55812,6 @@
    "referrer": null
   },
   {
-   "channel": "Canal9Litoral.ar",
-   "feed": "SD",
-   "title": "Canal 9 Litoral",
-   "url": "https://stream.arcast.live/ahora/ahora/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Canal9Resistencia.ar",
    "feed": "SD",
    "title": "Canal 9 Resistencia",
@@ -56092,16 +55820,6 @@
    "labels": [],
    "user_agent": null,
    "referrer": null
-  },
-  {
-   "channel": "Canal9RioCuarto.ar",
-   "feed": "SD",
-   "title": "Canal 9 Rio Cuarto",
-   "url": "https://tv.streamcasthd.com:3249/live/canal9riocuartolive.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": "https://canal9riocuarto.com.ar/"
   },
   {
    "channel": "Canal10.cr",
@@ -56178,16 +55896,6 @@
    "labels": [
     "Not 24/7"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal10Cordoba.ar",
-   "feed": "SD",
-   "title": "Canal 10 Cordoba",
-   "url": "https://stream.arcast.net:4443/canal10/ngrp:canal10_all/playlist.m3u8",
-   "quality": null,
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -56336,18 +56044,6 @@
   {
    "channel": "Canal12Web.ar",
    "feed": "SD",
-   "title": "Canal 12 Puerto Madryn",
-   "url": "https://5f700d5b2c46f.streamlock.net/madryntv/madryntv/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal12Web.ar",
-   "feed": "SD",
    "title": "Canal 12 Web",
    "url": "https://nd106.republicaservers.com:4433/c7827.mp4",
    "quality": null,
@@ -56360,16 +56056,6 @@
    "feed": "SD",
    "title": "Canal 13",
    "url": "http://15.204.246.24:8080/Canal13HD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal13.cl",
-   "feed": "SD",
-   "title": "Canal 13",
-   "url": "http://38.250.127.17:9800/play/a067/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -56540,16 +56226,6 @@
    "referrer": null
   },
   {
-   "channel": "Canal13SanLuis.ar",
-   "feed": "SD",
-   "title": "Canal 13 San Luis",
-   "url": "https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Canal13Tabasco.mx",
    "feed": "SD",
    "title": "Canal 13 Tabasco",
@@ -56693,16 +56369,6 @@
    "channel": "Canal22.ar",
    "feed": "SD",
    "title": "Canal 22",
-   "url": "https://5f700d5b2c46f.streamlock.net/canal22/canal22/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal22.ar",
-   "feed": "SD",
-   "title": "Canal 22",
    "url": "https://media.cdnvid.com/public/7c3g8h159tip.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -56759,16 +56425,6 @@
    "title": "Canal 26",
    "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Canal26.ar",
-   "feed": "SD",
-   "title": "Canal 26",
-   "url": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -58104,16 +57760,6 @@
    "referrer": null
   },
   {
-   "channel": "CanalPulpoTV.ar",
-   "feed": "SD",
-   "title": "Canal Pulpo TV",
-   "url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CanalPyC.co",
    "feed": "SD",
    "title": "Canal PyC",
@@ -58331,16 +57977,6 @@
    "title": "Canal Sete",
    "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CanalShowsport.ar",
-   "feed": "SD",
-   "title": "Canal Showsport",
-   "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -61126,18 +60762,6 @@
    "referrer": null
   },
   {
-   "channel": "CBS.us",
-   "feed": "WVLTTV",
-   "title": "CBS 8 Knoxville TN (WVLT)",
-   "url": "https://amg00312-amg00312c37-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c37-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CBSenespanol.us",
    "feed": "SD",
    "title": "CBS en español",
@@ -62719,16 +62343,6 @@
    "title": "Chacra TV",
    "url": "https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ChacraTV.ar",
-   "feed": "SD",
-   "title": "Chacra TV",
-   "url": "https://5f700d5b2c46f.streamlock.net/chacratv/chacratv/playlist.m3u8",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -73018,26 +72632,6 @@
    "referrer": null
   },
   {
-   "channel": "DHE.us",
-   "feed": "SD",
-   "title": "DHE",
-   "url": "http://15.204.246.24:8080/DHEHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DHE.us",
-   "feed": "SD",
-   "title": "DHE",
-   "url": "https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "DheeranTV.in",
    "feed": "SD",
    "title": "Dheeran TV",
@@ -74075,16 +73669,6 @@
    "channel": "DisneyChannelLatinAmerica.ar",
    "feed": "Panregional",
    "title": "Disney Channel Latin America",
-   "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyChannelLatinAmerica.ar",
-   "feed": "Panregional",
-   "title": "Disney Channel Latin America",
    "url": "http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -74096,16 +73680,6 @@
    "feed": "Panregional",
    "title": "Disney Channel Latin America",
    "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyChannelLatinAmerica.ar",
-   "feed": "Panregional",
-   "title": "Disney Channel Latin America",
-   "url": "https://barinaslive1.boldmss.com/DISNEY/DISNEY.isml/DISNEY.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -74133,42 +73707,12 @@
   },
   {
    "channel": "DisneyChannelLatinAmerica.ar",
-   "feed": "Panregional",
-   "title": "Disney Channel Latin America",
-   "url": "http://190.14.10.19:16000/play/a06z/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyChannelLatinAmerica.ar",
    "feed": "PanregionalHD",
    "title": "Disney Channel Latin America Panregional HD",
    "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyChannelLatinAmerica.ar",
-   "feed": "PanregionalHD",
-   "title": "Disney Channel Latin America Panregional HD",
-   "url": "http://138.59.227.20:8000/play/a06w/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyChannelLatinAmerica.ar",
-   "feed": "South",
-   "title": "Disney Channel Latin America South",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/disney-channel-key/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
    "referrer": null
   },
   {
@@ -74200,16 +73744,6 @@
    "labels": [
     "Geo-blocked"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJrLatinAmerica.ar",
-   "feed": "North",
-   "title": "Disney Jr. Latin America",
-   "url": "http://190.14.10.19:16000/play/a02d/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -74258,16 +73792,6 @@
    "feed": "South",
    "title": "Disney Jr. Latin America South",
    "url": "https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "DisneyJrLatinAmerica.ar",
-   "feed": "SouthHD",
-   "title": "Disney Jr. Latin America South HD",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -83713,28 +83237,8 @@
    "channel": "FilmArts.ar",
    "feed": "Panregional",
    "title": "Film & Arts",
-   "url": "http://15.204.246.24:8080/FilmArtsHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FilmArts.ar",
-   "feed": "Panregional",
-   "title": "Film & Arts",
    "url": "http://200.115.120.1:8000/play/ca131/index.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FilmArts.ar",
-   "feed": "Panregional",
-   "title": "Film & Arts",
-   "url": "http://45.228.234.9:8000/play/a06g/index.m3u8",
-   "quality": "480p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -84614,16 +84118,6 @@
    "feed": "SD",
    "title": "Fokus TV",
    "url": "http://92.114.85.87:8018/play/a00i/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FolcloreandoTV.ar",
-   "feed": "SD",
-   "title": "Folcloreando TV",
-   "url": "https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -85787,26 +85281,6 @@
    "title": "Fox Sports HD",
    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FoxSports.ar",
-   "feed": "SD",
-   "title": "Fox Sports",
-   "url": "http://138.59.227.20:8000/play/a085/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FoxSports.ar",
-   "feed": "SD",
-   "title": "Fox Sports",
-   "url": "http://158.172.155.130:8000/play/a09x/index.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -112284,16 +111758,6 @@
    "referrer": null
   },
   {
-   "channel": "MarkizaTNLive.sk",
-   "feed": "SD",
-   "title": "Markiza TN Live",
-   "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "MarlaVision.do",
    "feed": "SD",
    "title": "Marla Vision",
@@ -114944,45 +114408,11 @@
    "referrer": null
   },
   {
-   "channel": "MetroTV.ar",
-   "feed": "SD",
-   "title": "Metro TV",
-   "url": "https://op-group1-swiftservehd-1.dens.tv/h/h12/index.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
-   "referrer": "https://www.dens.tv/"
-  },
-  {
-   "channel": "MetroTV.ar",
-   "feed": "SD",
-   "title": "Metro TV",
-   "url": "https://op-group1-swiftservehd-1.dens.tv/h/h211/index.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
-   "referrer": "https://www.dens.tv/"
-  },
-  {
    "channel": "MetroTV.hn",
    "feed": "SD",
    "title": "Metro TV",
    "url": "https://s.emisoras.tv:8081/metrotv/index.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MetroTV.id",
-   "feed": "SD",
-   "title": "Metro TV",
-   "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -122547,18 +121977,6 @@
   },
   {
    "channel": "NBC.us",
-   "feed": "WMCTV",
-   "title": "NBC 5 Memphis TN (WMC)",
-   "url": "https://amg00312-amg00312c58-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c58-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NBC.us",
    "feed": "WMGTTV",
    "title": "WMGT-TV News (Macon GA)",
    "url": "https://townnews.g-mana.live/media/e6909128-cd42-4690-8340-4b8a49455666/main.m3u8",
@@ -122612,18 +122030,6 @@
    "feed": "WPXI",
    "title": "NBC 11 Pittsburgh PA (WPXI)",
    "url": "https://amg00327-coxmediagroup-wpxibreakingnews-vizious-pmku2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wpxibreakingnews-vizious/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NBC.us",
-   "feed": "WSMVTV",
-   "title": "NBC 4 Nashville TN (WSMV)",
-   "url": "https://amg00312-amg00312c45-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c45-amgplt0022/playlist.m3u8",
    "quality": "1080p",
    "labels": [
     "Geo-blocked"
@@ -123587,16 +122993,6 @@
    "channel": "NeoTV.pe",
    "feed": "SD",
    "title": "Neo TV",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NeoTV.pe",
-   "feed": "SD",
-   "title": "Neo TV",
    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8",
    "quality": "720p",
    "labels": [],
@@ -123695,16 +123091,6 @@
    "title": "NET TV",
    "url": "http://45.226.205.96:48000/play/a09p/index.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NETTV.ar",
-   "feed": "SD",
-   "title": "NET TV",
-   "url": "http://45.134.141.161:2200/ARG/Net_TV/index.m3u8",
-   "quality": "720p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -127384,18 +126770,6 @@
    "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NorteTV.ar",
-   "feed": "SD",
-   "title": "Norte TV",
-   "url": "https://ntvcanal7.com.ar:81/dash/stream.mpd",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -133146,26 +132520,6 @@
    "referrer": null
   },
   {
-   "channel": "Pakapaka.ar",
-   "feed": "SD",
-   "title": "Pakapaka",
-   "url": "http://138.59.227.20:8000/play/a05t/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Pakapaka.ar",
-   "feed": "SD",
-   "title": "Pakapaka",
-   "url": "http://190.128.214.97:64333/play/a02r/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "PalenqueTV.bo",
    "feed": "SD",
    "title": "Palenque TV",
@@ -133402,18 +132756,6 @@
    "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
    "quality": null,
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "PancTV.ar",
-   "feed": "SD",
-   "title": "Panc TV",
-   "url": "https://panel.host-live.com:19360/20004/20004.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -152204,16 +151546,6 @@
    "referrer": null
   },
   {
-   "channel": "RTN.us",
-   "feed": "SD",
-   "title": "RTN",
-   "url": "http://4.59.210.197:8815/udp/127.0.0.1:6002",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "RTNBDivertissement.bi",
    "feed": "SD",
    "title": "RTNB Divertissement",
@@ -158206,16 +157538,6 @@
    "referrer": null
   },
   {
-   "channel": "SanLuisPlus.ar",
-   "feed": "SD",
-   "title": "San Luis +",
-   "url": "https://stream.radiosmundiales.com/hls/sanluismas/sanluismas.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "SanMarinoRTV.sm",
    "feed": "SD",
    "title": "San Marino RTV",
@@ -158232,18 +157554,6 @@
    "url": "https://v4.tustreaming.cl/sannicolastv/index.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SanPedroTV.ar",
-   "feed": "SD",
-   "title": "San Pedro TV",
-   "url": "https://iptv.ixfo.com.ar:30443/live/sanpedrotv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -158398,16 +157708,6 @@
    "labels": [
     "Not 24/7"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SantaFeCanal.ar",
-   "feed": "SD",
-   "title": "Santa Fe Canal",
-   "url": "https://canalsantaferts.argtelemax.workers.dev",
-   "quality": "1080p",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -162798,16 +162098,6 @@
    "referrer": null
   },
   {
-   "channel": "Smotrim100Detskoe.ru",
-   "feed": "SD",
-   "title": "Смотрим 100% Детское",
-   "url": "https://player.smotrim.ru/iframe/stream/live_id/29d87e02-f367-48b1-b63e-6ce7923ab089",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Smotrim100Fakty.ru",
    "feed": "SD",
    "title": "Smotrim 100% Fakty",
@@ -162823,16 +162113,6 @@
    "title": "Smotrim 100% Fakty",
    "url": "https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Smotrim100Fakty.ru",
-   "feed": "SD",
-   "title": "Смотрим 100% Факты",
-   "url": "https://player.smotrim.ru/iframe/stream/live_id/02cbebc5-c55d-4a02-9370-7330c9e5d34f",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -162878,16 +162158,6 @@
    "referrer": null
   },
   {
-   "channel": "Smotrim100Klassika.ru",
-   "feed": "SD",
-   "title": "Смотрим 100% Классика",
-   "url": "https://player.smotrim.ru/iframe/stream/live_id/78a66c7c-df38-4091-b2e1-9eeeb4c96338",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Smotrim100Lyubov.ru",
    "feed": "SD",
    "title": "Smotrim 100% Lyubov",
@@ -162903,16 +162173,6 @@
    "title": "Smotrim 100% Lyubov",
    "url": "https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Smotrim100Lyubov.ru",
-   "feed": "SD",
-   "title": "Смотрим 100% Любовь",
-   "url": "https://player.smotrim.ru/iframe/stream/live_id/0d85159d-e782-4260-ac99-ac8c55df4248",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -162938,16 +162198,6 @@
    "referrer": null
   },
   {
-   "channel": "Smotrim100Muzhskoe.ru",
-   "feed": "SD",
-   "title": "Смотрим 100% Мужское",
-   "url": "https://player.smotrim.ru/iframe/stream/live_id/30acd0b6-e010-4230-bad1-3af77619226d",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Smotrim100Prazdnik.ru",
    "feed": "SD",
    "title": "Smotrim 100% Prazdnik",
@@ -162963,16 +162213,6 @@
    "title": "Smotrim 100% Prazdnik",
    "url": "https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Smotrim100Prazdnik.ru",
-   "feed": "SD",
-   "title": "Смотрим 100% Праздник",
-   "url": "https://player.smotrim.ru/iframe/stream/live_id/0cff8c9f-76c8-4b4a-9f23-90aa5a542564",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -163598,16 +162838,6 @@
    "feed": "SD",
    "title": "Sony Channel",
    "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SonyChannel.br",
-   "feed": "SD",
-   "title": "Sony Channel",
-   "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
    "quality": "720p",
    "labels": [],
    "user_agent": null,
@@ -171578,16 +170808,6 @@
    "referrer": null
   },
   {
-   "channel": "Telecinco.ar",
-   "feed": "SD",
-   "title": "TeleCinco Trelew",
-   "url": "https://videohd.live:19360/8016/8016.m3u8",
-   "quality": "240p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TelecineAction.br",
    "feed": "SD",
    "title": "Telecine Action",
@@ -171805,16 +171025,6 @@
    "channel": "Telefe.ar",
    "feed": "SD",
    "title": "Telefe",
-   "url": "http://45.173.231.22:8000/play/a053/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Telefe.ar",
-   "feed": "SD",
-   "title": "Telefe",
    "url": "http://181.224.255.210:8001/play/a0q5",
    "quality": "720p",
    "labels": [],
@@ -171827,16 +171037,6 @@
    "title": "Telefe",
    "url": "https://cdnbarinas.tvzamora.com/telefe/index.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TelefeBuenosAires.ar",
-   "feed": "SD",
-   "title": "Telefe Buenos Aires",
-   "url": "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -172802,42 +172002,6 @@
    "referrer": null
   },
   {
-   "channel": "Telenord.ar",
-   "feed": "SD",
-   "title": "Telenord",
-   "url": "https://617c5175c970b.streamlock.net:4444/previsoratv/live/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Telenord.ar",
-   "feed": "SD",
-   "title": "Telenord Corrientes",
-   "url": "http://www.coninfo.net:1935/previsoratv/live/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Telenord.it",
-   "feed": "SD",
-   "title": "Telenord",
-   "url": "https://5db313b643fd8.streamlock.net/Telenord/Telenord/playlist.m3u8",
-   "quality": "576p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Telenorte.pr",
    "feed": "SD",
    "title": "Telenorte",
@@ -173123,30 +172287,6 @@
    "title": "Tele Poder TV",
    "url": "https://cdn.telepoder.online:3229/dash/stream.m3u8",
    "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TelePosadas.ar",
-   "feed": "HD",
-   "title": "Tele Posadas HD",
-   "url": "https://lbgo.bozztv.com/giatv/giatv-teleposadastv/teleposadastv/playlist.m3u8",
-   "quality": "576p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TelePosadas.ar",
-   "feed": "SD",
-   "title": "Tele Posadas SD",
-   "url": "https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8",
-   "quality": "576p",
    "labels": [
     "Not 24/7"
    ],
@@ -173986,16 +173126,6 @@
    "feed": "SD",
    "title": "Television Olanchana",
    "url": "https://viewhn.com/canal30/live/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TelevisionPublica.ar",
-   "feed": "SD",
-   "title": "Television Publica",
-   "url": "http://190.128.214.97:64333/play/a008/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -177811,16 +176941,6 @@
    "title": "TN8",
    "url": "http://190.61.101.11:7050/play/a07j/index.m3u8",
    "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TN.ar",
-   "feed": "SD",
-   "title": "TN",
-   "url": "http://158.172.155.130:8000/play/a0dp/index.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -189376,16 +188496,6 @@
    "referrer": null
   },
   {
-   "channel": "TVSolidaria.ar",
-   "feed": "SD",
-   "title": "TV Solidaria",
-   "url": "https://canadaremar2.todostreaming.es/live/argentina-web.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TVSPetParadeNetwork.us",
    "feed": "SD",
    "title": "TVS Pet Parade Network",
@@ -195438,16 +194548,6 @@
    "referrer": null
   },
   {
-   "channel": "Volver.ar",
-   "feed": "SD",
-   "title": "Volver",
-   "url": "http://138.121.113.175:8000/play/a04r/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "VoprosyiOtvety.ru",
    "feed": "SD",
    "title": "Voprosy i Otvety",
@@ -195982,18 +195082,6 @@
    "url": "https://dethich.pw/vtv10/index.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "VTV.ar",
-   "feed": "SD",
-   "title": "VerTV (VTV)",
-   "url": "https://5f700d5b2c46f.streamlock.net/vertv/vertv/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
