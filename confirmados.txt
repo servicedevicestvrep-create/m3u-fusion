@@ -1,0 +1,13 @@
+https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+https://amg27604-amg27604c1-amgplt0002.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0002/playlist.m3u8
+http://stream.mcquack.net/174/index.m3u8
+https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
+https://amg02278-amg02278c1-distrotv-us-7534.playouts.now.amagi.tv/playlist/amg02278-flosports-floracing24x7-distrotvus/playlist.m3u8
+https://d3cm8xyrjwa22p.cloudfront.net/30504/88896036/hls/master.m3u8?ads.xumo_channelId=88896036
+https://pb-l3ocdsysqugbb.akamaized.net/v1/aenetworks_crime247_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+https://pb-dq7godyssgjuz.akamaized.net/Mythical247.m3u8
+https://amg00275-amg00275c1-amgplt0022.playout.now3.amagi.tv/playlist/amg00275-amg00275c1-amgplt0022/playlist.m3u8
+https://amg00793-amg00793c35-vizio-us-9690.playouts.now.amagi.tv/playlist.m3u8
+https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8
+https://aegis-cloudfront-1.tubi.video/240e3917-5be6-4a26-a1a2-878c9d40b5cf/master.m3u8
