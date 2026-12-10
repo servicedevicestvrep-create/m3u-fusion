@@ -1063,22 +1063,6 @@
   },
   {
    "format": "m3u8",
-   "url": "https://ztnr.rtve.es/ztnr/6909845.m3u8",
-   "geo2": null,
-   "res": null,
-   "lang": null,
-   "group": "Eventuales"
-  },
-  {
-   "format": "m3u8",
-   "url": "https://rtvelivestream.rtve.es/eventual/gofast/playm6_main.m3u8",
-   "geo2": null,
-   "res": null,
-   "lang": null,
-   "group": "Eventuales"
-  },
-  {
-   "format": "m3u8",
    "url": "https://ztnr.rtve.es/ztnr/16656232.m3u8",
    "geo2": null,
    "res": null,
@@ -7052,16 +7036,6 @@
    "feed": null,
    "title": "Real Crime",
    "url": "https://lds-realcrime-samsungau.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Surf Cinema",
-   "url": "https://amg13231-actve-amg13231c4-samsung-au-2990.playouts.now.amagi.tv/playlist/amg13231-actvefast-surfer-samsungau/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -15628,16 +15602,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Rakuten TV Films Français",
-   "url": "https://499fde1f527c4ce9af8917b3ee7a217a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-fr_Local/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Rakuten TV Viki Europe",
    "url": "https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8",
    "quality": "720p",
@@ -18432,16 +18396,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Eros Universe Bollywood Cinema",
-   "url": "https://prod-runn.cdn.runn.tv/eros/stream/blywcm/playlist.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Eros Universe Entertainment",
    "url": "https://prod-runn.cdn.runn.tv/eros/stream/ersent/playlist.m3u8",
    "quality": null,
@@ -18637,16 +18591,6 @@
    "title": "Real Crime",
    "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realcrimebetanz-samsungnz/playlist.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Surf Cinema",
-   "url": "https://amg13231-actve-amg13231c4-samsung-nz-3093.playouts.now.amagi.tv/playlist/amg13231-actvefast-surfer-samsungnz/playlist.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -21484,16 +21428,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Lifetime Movies",
-   "url": "https://amg00276-amg00276c21-samsung-gb-5270.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Live PD Presents",
    "url": "https://amg26277-amg26277c11-samsung-gb-11286.playouts.now.amagi.tv/playlist.m3u8",
    "quality": "1080p",
@@ -22724,18 +22658,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Action Hollywood Movies",
-   "url": "https://actionhollywood-klowdtv.amagi.tv/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Adrenaline+",
    "url": "https://a-cdn.klowdtv.com/live3/adr_720p/playlist.m3u8",
    "quality": "720p",
@@ -22782,18 +22704,6 @@
    "url": "https://a-cdn.klowdtv.com/live3/blackenterprise_720p/playlist.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Cine en Espanol",
-   "url": "https://amg02724-somos-amg02724c1-klowdtv-us-2002.playouts.now.amagi.tv/playlist/amg02724-somosfast-cineenespanol-klowdtvus/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -25038,28 +24948,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Lifetime Movie Favorites",
-   "url": "https://pb-137agpk5fqieb.akamaized.net/v1/aenetworks_holidaymoviefavorites_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Lifetime Movies Love & Drama",
-   "url": "https://d1s7megtamek6r.cloudfront.net/Lifetime_Love_and_Drama.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Little Women LA",
    "url": "https://pb-dg3i75yovavc4.akamaized.net/Little_Women_LA.m3u8",
    "quality": "1080p",
@@ -25300,16 +25188,6 @@
    "feed": null,
    "title": "Operation Repo",
    "url": "https://d14kyo3ex6k293.cloudfront.net/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "OUTflix Movies",
-   "url": "https://dg37ei3o66x3s.cloudfront.net/OutTV_US.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -26950,16 +26828,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Cine Estrella",
-   "url": "https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Family Feud",
    "url": "https://aegis-cloudfront-1.tubi.video/e1638fe1-8df0-470a-9fa9-b515ca7ca18e/master.m3u8",
    "quality": "720p",
@@ -27074,16 +26942,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Todo Cine",
-   "url": "https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "TV One Crime & Justice",
    "url": "https://aegis-cloudfront-1.tubi.video/66353608-b293-407b-9e79-d69ba8b17594/playlist.m3u8",
    "quality": "1080p",
@@ -27104,32 +26962,8 @@
   {
    "channel": null,
    "feed": null,
-   "title": "WBTV At the Movies",
-   "url": "https://live-manifest.production-public.tubi.io/live/c24f15d1-f67e-4534-bfde-76b9a1b74360/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "WBTV Chasing Criminals",
    "url": "https://live-manifest.production-public.tubi.io/live/2bbace1f-ef14-4f1d-84f3-4fa07e4cf498/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "WBTV Classic Cinema",
-   "url": "https://live-manifest.production-public.tubi.io/live/c9a11be6-98bc-4a1b-a8f0-6236bffa7286/playlist.m3u8",
    "quality": "720p",
    "labels": [
     "Geo-blocked"
@@ -27191,18 +27025,6 @@
    "title": "WBTV Ghosts are Real",
    "url": "https://live-manifest.production-public.tubi.io/live/0893a942-6252-4604-9e43-147c920a3250/playlist.m3u8",
    "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "WBTV HBO Boxing",
-   "url": "https://live-manifest.production-public.tubi.io/live/9fe78734-1db2-49b4-af7b-3c89f5f256ad/playlist.m3u8",
-   "quality": "1080p",
    "labels": [
     "Geo-blocked"
    ],
@@ -27828,42 +27650,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Free Holiday Movies",
-   "url": "https://amg00346-vizioservicesll-oando2-vizious-ztssf.amagi.tv/playlist/amg00346-vizioservicesll-oando2-vizious/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Free Movie Network",
-   "url": "https://amg00346-amg00346c22-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00346-vizioinc-fear-vizious/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Free Movies+",
-   "url": "https://amg02042-amg02042c26-vizio-us-4381.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Free Romance Network",
    "url": "https://amg00346-amg00346c9-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00346-vizioinc-vizioromance-vizious/playlist.m3u8",
    "quality": "1080p",
@@ -28202,30 +27988,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Lifetime Movies: Love & Drama",
-   "url": "https://amg00276-amg00276c28-vizio-us-8688.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Lifetime: Dance Moms",
-   "url": "https://amg00276-amg00276c9-vizio-us-4061.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "MagellanTV Wildest",
    "url": "https://amg00376-magellan-amg00376c1-vizio-us-1377.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowmainus-vizious/playlist.m3u8",
    "quality": "1080p",
@@ -28374,18 +28136,6 @@
    "url": "https://oneamericanews-vizio.amagi.tv/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "OUTflix Movies",
-   "url": "https://amg00375-amg00375c29-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00375-amg00375c29-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -28572,18 +28322,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "Shout! Movies",
-   "url": "https://amg00163-amg00163c15-vizio-us-7500.playouts.now.amagi.tv/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "Silent Witness & New Tricks",
    "url": "https://linear-797.frequency.stream/mt/vizio/797/hls/master/playlist.m3u8",
    "quality": "1080p",
@@ -28688,18 +28426,6 @@
    "url": "https://linear-1675.frequency.stream/mt/vizio/1675/hls/master/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "The Hunger Games 5 Film Collection",
-   "url": "https://amg00353-amg00353c53-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00353-amg00353c53-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -28868,18 +28594,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "WBTV: At the Movies",
-   "url": "https://amg00136-amg00136c3-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00136-amg00136c3-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "WBTV: Bachelor Nation",
    "url": "https://amg00136-wbd-amg00136c28-vizio-us-1799.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvbachelornation-vizious/playlist.m3u8",
    "quality": "1080p",
@@ -28978,18 +28692,6 @@
    "feed": null,
    "title": "WBTV: Ghosts are Real",
    "url": "https://amg00136-amg00136c13-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00136-amg00136c13-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "WBTV: HBO Boxing",
-   "url": "https://amg00136-amg00136c41-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00136-amg00136c41-amgplt0022/playlist.m3u8",
    "quality": "1080p",
    "labels": [
     "Geo-blocked"
@@ -29252,18 +28954,6 @@
   {
    "channel": null,
    "feed": null,
-   "title": "WBTV: Space & Beyond",
-   "url": "https://amg00136-amg00136c56-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00136-amg00136c56-amgplt0022/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
    "title": "WBTV: Strangely Addicting",
    "url": "https://amg00136-amg00136c8-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00136-amg00136c8-amgplt0022/playlist.m3u8",
    "quality": "1080p",
@@ -29420,16 +29110,6 @@
    "feed": null,
    "title": "X Games TV",
    "url": "https://linear-916.frequency.stream/mt/vizio/916/hls/master/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": null,
-   "feed": null,
-   "title": "Zona TUDN",
-   "url": "https://linear-357.frequency.stream/mt/vizio/357/hls/master/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -30342,16 +30022,6 @@
    "feed": "SD",
    "title": "4E",
    "url": "http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "4everCinema.ua",
-   "feed": "SD",
-   "title": "4ever Cinema",
-   "url": "http://stream.mcquack.net/258/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -35222,16 +34892,6 @@
    "referrer": null
   },
   {
-   "channel": "AfghanNobelMovies.ca",
-   "feed": "SD",
-   "title": "Afghan Nobel Movies",
-   "url": "https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "AfghanNobelTV.ca",
    "feed": "SD",
    "title": "Afghan Nobel TV",
@@ -37626,16 +37286,6 @@
    "referrer": null
   },
   {
-   "channel": "alphaCinema.ru",
-   "feed": "HD",
-   "title": "alpha Cinema",
-   "url": "https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "AlphaDigital.ug",
    "feed": "SD",
    "title": "Alpha Digital",
@@ -38380,16 +38030,6 @@
    "referrer": null
   },
   {
-   "channel": "AMC.af",
-   "feed": "SD",
-   "title": "AMC",
-   "url": "https://amchls.wns.live/hls/stream.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "AMCanal.cl",
    "feed": "SD",
    "title": "AM Canal",
@@ -38405,18 +38045,6 @@
    "title": "AMC en Espanol",
    "url": "https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8",
    "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AMCenEspanol.us",
-   "feed": "SD",
-   "title": "AMC en Español",
-   "url": "https://pb-fmbyorn1d0n1n.akamaized.net/v1/amc_amcespanol_3/samsungheadend_us/latest/main/hls/playlist.m3u8",
-   "quality": "720p",
    "labels": [
     "Geo-blocked"
    ],
@@ -38474,36 +38102,6 @@
    "referrer": null
   },
   {
-   "channel": "AMCEurope.uk",
-   "feed": "Romania",
-   "title": "AMC Europe Romania",
-   "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AMCLatinAmerica.us",
-   "feed": "Brazil",
-   "title": "AMC Latin America Brazil",
-   "url": "http://170.83.49.66:8083/AMCHD/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AMCLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "AMC Latin America",
-   "url": "http://15.204.246.24:8080/AMCHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "AMCLatinAmerica.us",
    "feed": "Panregional",
    "title": "AMC Latin America",
@@ -38518,16 +38116,6 @@
    "feed": "Panregional",
    "title": "AMC Latin America",
    "url": "https://cdnbarinas.tvzamora.com/amc/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AMCLatinAmerica.us",
-   "feed": "SD",
-   "title": "AMC Latin America",
-   "url": "http://45.171.108.253:8888/AMC/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -44220,66 +43808,6 @@
    "referrer": null
   },
   {
-   "channel": "AXN.br",
-   "feed": "SD",
-   "title": "AXN",
-   "url": "http://170.83.49.66:8083/AXNHD/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXN.pt",
-   "feed": "SD",
-   "title": "AXN",
-   "url": "http://188.115.15.121:8000/play/a02z",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXN.pt",
-   "feed": "SD",
-   "title": "AXN",
-   "url": "http://znty.dyndns.org:5010/hls/axn.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "AXN.pt",
-   "feed": "SD",
-   "title": "AXN",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F538838100d0590731cf6d",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNAsia.sg",
-   "feed": "Indonesia",
-   "title": "AXN Asia Indonesia",
-   "url": "http://103.165.207.108:8000/play/a00n/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNAsia.sg",
-   "feed": "Taiwan",
-   "title": "AXN Asia Taiwan",
-   "url": "http://125.227.210.55:4050/VideoInput/play.ts",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "AXNAsia.sg",
    "feed": "Vietnam",
    "title": "AXN Asia Vietnam",
@@ -44311,16 +43839,6 @@
   },
   {
    "channel": "AXNBlack.us",
-   "feed": "Bulgary",
-   "title": "AXN Black",
-   "url": "http://85.14.32.26:8800/udp/239.100.10.17:5000",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
-   "channel": "AXNBlack.us",
    "feed": "CzechRepublic",
    "title": "AXN Black Czech Republic",
    "url": "http://88.212.15.50/live/test_black/playlist.m3u8",
@@ -44331,30 +43849,10 @@
   },
   {
    "channel": "AXNBlack.us",
-   "feed": "Hungary",
-   "title": "AXN Black Hungary",
-   "url": "http://141.94.193.53/axn_black/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNBlack.us",
    "feed": "Poland",
    "title": "AXN Black Poland",
    "url": "http://185.227.34.179:8080/axn-black/index.m3u8",
    "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNBlack.us",
-   "feed": "Romania",
-   "title": "AXN Black Romania",
-   "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8",
-   "quality": "576i",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -44483,16 +43981,6 @@
    "channel": "AXNLatinAmerica.us",
    "feed": "Panregional",
    "title": "AXN Latin America",
-   "url": "http://15.204.246.24:8080/AXNHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "AXN Latin America",
    "url": "http://190.93.224.42/AXN/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -44531,26 +44019,6 @@
   },
   {
    "channel": "AXNSpin.hu",
-   "feed": "Poland",
-   "title": "AXN Spin Poland",
-   "url": "https://polska.hach.workers.dev/14847.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-   "referrer": "https://ritsatv.ru/"
-  },
-  {
-   "channel": "AXNSpin.hu",
-   "feed": "SD",
-   "title": "AXN Spin",
-   "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNSpin.hu",
    "feed": "SD",
    "title": "AXN Spin",
    "url": "https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
@@ -44581,16 +44049,6 @@
   },
   {
    "channel": "AXNWhite.us",
-   "feed": "Bulgaria",
-   "title": "AXN White Bulgaria",
-   "url": "http://85.14.32.26:8800/udp/239.100.10.18:5000",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
-   "channel": "AXNWhite.us",
    "feed": "CzechRepublic",
    "title": "AXN White CzechRepublic",
    "url": "http://88.212.15.50/live/test_white/playlist.m3u8",
@@ -44605,46 +44063,6 @@
    "title": "AXN White Poland",
    "url": "http://185.227.34.179:8080/axn-white/index.m3u8",
    "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNWhite.us",
-   "feed": "Portugal",
-   "title": "AXN White Portugal",
-   "url": "http://188.115.15.121:8000/play/a01u",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNWhite.us",
-   "feed": "Portugal",
-   "title": "AXN White Portugal",
-   "url": "http://50.7.120.34:8080/AXN_WHITE/index.m3u8",
-   "quality": "480p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
-   "channel": "AXNWhite.us",
-   "feed": "Portugal",
-   "title": "AXN White Portugal",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "AXNWhite.us",
-   "feed": "SD",
-   "title": "AXN White",
-   "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8",
-   "quality": "576i",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -45194,36 +44612,6 @@
    "feed": "SD",
    "title": "B4U Kadak",
    "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "B4UMovies.in",
-   "feed": "India",
-   "title": "B4U Movies",
-   "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "B4UMovies.in",
-   "feed": "India",
-   "title": "B4U Movies",
-   "url": "http://66.102.126.10:8000/play/a01n/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "B4UMovies.in",
-   "feed": "India",
-   "title": "B4U Movies",
-   "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
    "quality": "576p",
    "labels": [],
    "user_agent": null,
@@ -50357,16 +49745,6 @@
    "channel": "BhojpuriCinema.in",
    "feed": "SD",
    "title": "Bhojpuri Cinema",
-   "url": "https://cdn.pishow.tv/ott/live/1033/master.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BhojpuriCinema.in",
-   "feed": "SD",
-   "title": "Bhojpuri Cinema",
    "url": "https://fta.ektv.in/live/646/master.m3u8",
    "quality": "576p",
    "labels": [],
@@ -50904,26 +50282,6 @@
    "feed": "SD",
    "title": "bitMe Latin America",
    "url": "https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BIZCinema.uz",
-   "feed": "SD",
-   "title": "BIZ Cinema",
-   "url": "https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BIZCinema.uz",
-   "feed": "SD",
-   "title": "BIZ Cinema",
-   "url": "https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -53134,26 +52492,6 @@
    "referrer": null
   },
   {
-   "channel": "BSFilm.pk",
-   "feed": "SD",
-   "title": "BS Film",
-   "url": "https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "BSFilm.pk",
-   "feed": "SD",
-   "title": "BS Film",
-   "url": "https://live20.bozztv.com/akamaissh101/ssh101/bsfilm/playlist.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "BST.ru",
    "feed": "SD",
    "title": "БСТ 24 (Братск)",
@@ -53466,16 +52804,6 @@
    "feed": "SD",
    "title": "bTV Action",
    "url": "http://213.91.179.28:8000/play/a04n",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
-   "channel": "bTVCinema.bg",
-   "feed": "SD",
-   "title": "bTV Cinema",
-   "url": "http://213.91.179.28:8000/play/a04i",
    "quality": null,
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
@@ -61098,16 +60426,6 @@
    "referrer": null
   },
   {
-   "channel": "CelestialMovies.hk",
-   "feed": "SD",
-   "title": "Celestial Movies",
-   "url": "http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CeltaTV.ar",
    "feed": "SD",
    "title": "Celta TV",
@@ -63444,28 +62762,6 @@
    "referrer": null
   },
   {
-   "channel": "Cine34.it",
-   "feed": "HD",
-   "title": "Cine34 HD",
-   "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Cine34.it",
-   "feed": "SD",
-   "title": "Cine 34",
-   "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Cine666byPlutoTV.de",
    "feed": "FR",
    "title": "Ciné 666 by Pluto TV",
@@ -63559,36 +62855,6 @@
    "channel": "Cinecanal.us",
    "feed": "Panregional",
    "title": "Cinecanal",
-   "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Cinecanal.us",
-   "feed": "Panregional",
-   "title": "Cinecanal",
-   "url": "http://190.61.47.54:8000/play/a02z/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Cinecanal.us",
-   "feed": "Panregional",
-   "title": "Cinecanal",
-   "url": "https://barinaslive1.boldmss.com/CINECANAL/CINECANAL.isml/CINECANAL.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Cinecanal.us",
-   "feed": "Panregional",
-   "title": "Cinecanal",
    "url": "https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -63636,16 +62902,6 @@
    "referrer": null
   },
   {
-   "channel": "CineFamiliar.us",
-   "feed": "SD",
-   "title": "Cine Familiar",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CineFriki.es",
    "feed": "SD",
    "title": "Zylo Cine Friki",
@@ -63666,16 +62922,6 @@
    "referrer": null
   },
   {
-   "channel": "CineHispano.us",
-   "feed": "SD",
-   "title": "Cine Hispano",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CineHorreurbyPlutoTV.de",
    "feed": "FR",
    "title": "Ciné Horreur by Pluto TV",
@@ -63686,40 +62932,10 @@
    "referrer": null
   },
   {
-   "channel": "CineJomjomat.in",
-   "feed": "SD",
-   "title": "Cine Jomjomat",
-   "url": "https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CineLatino.mx",
    "feed": "SD",
    "title": "CineLatino",
    "url": "http://168.196.127.137:6001/play/a08o/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CineLatino.mx",
-   "feed": "SD",
-   "title": "CineLatino",
-   "url": "http://200.115.120.1:8000/play/ca129/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CineLatino.mx",
-   "feed": "SD",
-   "title": "CineLatino",
-   "url": "http://206.135.11.174:8010/play/a0lq/index.m3u8",
    "quality": "720p",
    "labels": [],
    "user_agent": null,
@@ -63806,16 +63022,6 @@
    "referrer": null
   },
   {
-   "channel": "CineMaraton.ro",
-   "feed": "SD",
-   "title": "CineMaraton",
-   "url": "https://dokagents.site/live/cinemaraton/mono.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36",
-   "referrer": null
-  },
-  {
    "channel": "CinemaratonPlus.ro",
    "feed": "HD",
    "title": "Cinemaraton Plus",
@@ -63826,40 +63032,10 @@
    "referrer": null
   },
   {
-   "channel": "CinemaWorld.my",
-   "feed": "Vietnam",
-   "title": "CinemaWorld Vietnam",
-   "url": "http://antm.dynu.net:14285/rtp/232.84.1.44:8244",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Cinemax2.cz",
    "feed": "Czechia",
    "title": "Cinemax 2",
    "url": "http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Cinemax2.cz",
-   "feed": "Romania",
-   "title": "Cinemax 2 Romania",
-   "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Cinemax2CentralEurope.hu",
-   "feed": "SD",
-   "title": "Cinemax 2 Central Europe",
-   "url": "http://193.33.39.108:9009/play/a024",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -63897,42 +63073,10 @@
   },
   {
    "channel": "CinemaxAsia.sg",
-   "feed": "SD",
-   "title": "Cinemax Asia",
-   "url": "https://tinyurl.com/44efw2rx",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CinemaxAsia.sg",
-   "feed": "Taiwan",
-   "title": "Cinemax Asia Taiwan",
-   "url": "http://125.227.210.55:1001/VideoInput/play.ts",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CinemaxAsia.sg",
    "feed": "Vietnam",
    "title": "Cinemax Asia Vietnam",
    "url": "http://antm.dynu.net:14285/rtp/232.84.1.20:8094",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CinemaxCentralEurope.hu",
-   "feed": "SD",
-   "title": "Cinemax Central Europe",
-   "url": "http://193.33.39.108:9023/play/a01b",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -63988,51 +63132,11 @@
    "referrer": null
   },
   {
-   "channel": "CinePlusClassic.fr",
-   "feed": "SD",
-   "title": "Cine+ Classic",
-   "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CinePlusClassic.fr",
-   "feed": "SD",
-   "title": "Cine+ Classic",
-   "url": "http://99.27.51.147/CineClassic/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
-   "channel": "CinePlusFrisson.fr",
-   "feed": "SD",
-   "title": "Cine+ Frisson",
-   "url": "http://99.27.51.147:8080/CineFrisson/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
    "channel": "CinePremiere.us",
    "feed": "SD",
    "title": "Cine Premiere",
    "url": "https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CinePremium.us",
-   "feed": "SD",
-   "title": "Cine Premium",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -64091,16 +63195,6 @@
    "channel": "CineRomantico.us",
    "feed": "SD",
    "title": "Cine Romantico",
-   "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=656",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CineRomantico.us",
-   "feed": "SD",
-   "title": "Cine Romantico",
    "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011",
    "quality": "720p",
    "labels": [],
@@ -64133,16 +63227,6 @@
    "title": "Cine Sony",
    "url": "https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CineStar1Bulgaria.bg",
-   "feed": "SD",
-   "title": "CineStar 1 Bulgaria",
-   "url": "http://213.91.179.28:8000/play/a05h",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -65836,26 +64920,6 @@
    "referrer": null
   },
   {
-   "channel": "CNDFilmMiddleSchoolChannel.cn",
-   "feed": "SD",
-   "title": "CND Film Middle School Channel",
-   "url": "http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CNDFilmMiddleSchoolChannel.cn",
-   "feed": "SD",
-   "title": "CND Film Middle School Channel",
-   "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "CNews.fr",
    "feed": "SD",
    "title": "CNews",
@@ -66509,16 +65573,6 @@
    "title": "Comedy Central",
    "url": "http://team-tv.co:81/comedy/index.m3u8",
    "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ComedyCentral.ro",
-   "feed": "SD",
-   "title": "Comedy Central",
-   "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/comedi/usergenrx7zo1kr.m3u8",
-   "quality": "576i",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -68074,16 +67128,6 @@
    "feed": "SD",
    "title": "CTB Perth",
    "url": "https://live.ctbperth.net.au/hls/0/stream.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "CTBPerthMoviesChannel.au",
-   "feed": "SD",
-   "title": "CTB Perth Movies",
-   "url": "https://movies.ctbperth.net.au/hls/stream.m3u8",
    "quality": "720p",
    "labels": [],
    "user_agent": null,
@@ -71952,18 +70996,6 @@
    "referrer": null
   },
   {
-   "channel": "DigiNetCinema.az",
-   "feed": "SD",
-   "title": "DigiNet Cinema",
-   "url": "https://a8.radyotelekom.com.tr:3276/stream/play.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "Digital15.do",
    "feed": "SD",
    "title": "Digital 15",
@@ -75468,16 +74500,6 @@
    "referrer": null
   },
   {
-   "channel": "EBCForeignMovie.tw",
-   "feed": "SD",
-   "title": "EBC Foreign Movie",
-   "url": "http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "EBCGeneralEducation.kh",
    "feed": "SD",
    "title": "EBC General Education",
@@ -76465,16 +75487,6 @@
    "title": "Eleven Sports 1",
    "url": "http://92.114.85.87:8002/play/a00e/index.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ElevenSports2.pl",
-   "feed": "SD",
-   "title": "Eleven Sports 2",
-   "url": "http://92.114.85.87:8002/play/a00f/index.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -78020,16 +77032,6 @@
    "referrer": null
   },
   {
-   "channel": "ESPN2LatinAmerica.us",
-   "feed": "Colombia",
-   "title": "ESPN 2 Latin America Colombia",
-   "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "ESPN3.br",
    "feed": "SD",
    "title": "ESPN 3",
@@ -78120,16 +77122,6 @@
    "referrer": null
   },
   {
-   "channel": "ESPNLatinAmerica.us",
-   "feed": "Colombia",
-   "title": "ESPN Latin America Colombia",
-   "url": "http://181.78.211.244:8005/play/a08q/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "ESPNPremium.ar",
    "feed": "HD",
    "title": "ESPN Premium HD",
@@ -78156,30 +77148,6 @@
    "url": "https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Esport3.es",
-   "feed": "Originals",
-   "title": "Esport3",
-   "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Esport3.es",
-   "feed": "Originals",
-   "title": "Esport3",
-   "url": "https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Not 24/7"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -78794,16 +77762,6 @@
    "feed": "HD",
    "title": "ETV Cinema HD",
    "url": "https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ETVCinema.in",
-   "feed": "HD",
-   "title": "ETV Cinema HD",
-   "url": "https://mumbai-edge.smartplaytv.in/ETVCINEMA/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -79537,26 +78495,6 @@
    "channel": "EuropaEuropa.ar",
    "feed": "SD",
    "title": "Europa Europa",
-   "url": "http://38.252.238.18:8000/play/a01d/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "EuropaEuropa.ar",
-   "feed": "SD",
-   "title": "Europa Europa",
-   "url": "http://45.228.234.9:8000/play/a06z/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "EuropaEuropa.ar",
-   "feed": "SD",
-   "title": "Europa Europa",
    "url": "http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -79658,26 +78596,6 @@
    "feed": "Hungary",
    "title": "Eurosport 1 Hungary",
    "url": "http://88.212.7.14/live/esp1_hun/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Eurosport1.fr",
-   "feed": "Russia",
-   "title": "Eurosport 1 Russia",
-   "url": "https://s7.iptv-24.net/1439/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Eurosport2.fr",
-   "feed": "Bulgaria",
-   "title": "Eurosport 2 Bulgaria",
-   "url": "http://213.91.179.28:8000/play/a04b",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -82210,26 +81128,6 @@
    "referrer": null
   },
   {
-   "channel": "FilmCafe.hu",
-   "feed": "Romania",
-   "title": "Film Cafe Romania",
-   "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FilmCafe.hu",
-   "feed": "Romania",
-   "title": "Film Cafe Romania",
-   "url": "https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
-   "referrer": "https://cool-tv.net/"
-  },
-  {
    "channel": "FilmesSuspense.us",
    "feed": "BR",
    "title": "Filmes Suspense",
@@ -82260,36 +81158,6 @@
    "labels": [
     "Geo-blocked"
    ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FilmMania.hu",
-   "feed": "Poland",
-   "title": "Film Mania Poland",
-   "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FilmMania.hu",
-   "feed": "SD",
-   "title": "Film Mania",
-   "url": "http://205.237.104.26:8080/stream/340/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "FilmNow.ro",
-   "feed": "SD",
-   "title": "Film Now",
-   "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8",
-   "quality": "576i",
-   "labels": [],
    "user_agent": null,
    "referrer": null
   },
@@ -84923,16 +83791,6 @@
   },
   {
    "channel": "FuboSportsNetwork.us",
-   "feed": "HD",
-   "title": "Fubo Sports Network HD",
-   "url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FuboSportsNetwork.us",
    "feed": "SD",
    "title": "Fubo Sports Network",
    "url": "https://wurlfubo.global.transmit.live/hls/67eb094ee3ed1615e41629ae/v1/fubotv_fubo_sports_network_1/vizio_us/latest/main/hls/playlist.m3u8",
@@ -85196,53 +84054,11 @@
    "referrer": null
   },
   {
-   "channel": "FX1.ir",
-   "feed": "SD",
-   "title": "FX TV 1",
-   "url": "https://fxtvhls.wns.live/hls/stream.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "FX2.ir",
    "feed": "SD",
    "title": "FX TV 2",
    "url": "https://toonixhls.wns.live/hls/stream.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FX.tr",
-   "feed": "HD",
-   "title": "FX",
-   "url": "https://saran-live.ercdn.net/fx/index.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FX.us",
-   "feed": "East",
-   "title": "FX",
-   "url": "https://tvsen7.aynascope.net/fx/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FXLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "FX Latin America",
-   "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -85271,16 +84087,6 @@
    "channel": "FXLatinAmerica.us",
    "feed": "Panregional",
    "title": "FX Latin America",
-   "url": "https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FXLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "FX Latin America",
    "url": "https://cdnbarinas.tvzamora.com/fx/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -85295,16 +84101,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "FXLatinAmerica.us",
-   "feed": "South",
-   "title": "FX Latin America South",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -85922,16 +84718,6 @@
    "referrer": null
   },
   {
-   "channel": "GCOtv.us",
-   "feed": "SD",
-   "title": "Golden Community Television (GCO.tv) (Golden CO)",
-   "url": "https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "GEBNetwork.us",
    "feed": "KBPXLD",
    "title": "Geb Tv (KBPX LD5)",
@@ -86016,16 +84802,6 @@
    "feed": "SD",
    "title": "GEM Entertainment",
    "url": "https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GEMFilm.tr",
-   "feed": "SD",
-   "title": "GEM Film",
-   "url": "https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -87321,16 +86097,6 @@
    "channel": "Golden.mx",
    "feed": "Panregional",
    "title": "Golden",
-   "url": "http://38.19.41.46:8081/MTV/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Golden.mx",
-   "feed": "Panregional",
-   "title": "Golden",
    "url": "http://168.196.127.137:6001/play/a06y/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -87407,26 +86173,6 @@
    "channel": "GoldenEdge.mx",
    "feed": "Panregional",
    "title": "Golden Edge",
-   "url": "http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GoldenEdge.mx",
-   "feed": "Panregional",
-   "title": "Golden Edge",
-   "url": "http://38.19.41.46:8081/GOLDENEDGE/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GoldenEdge.mx",
-   "feed": "Panregional",
-   "title": "Golden Edge",
    "url": "http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -87458,16 +86204,6 @@
    "feed": "Panregional",
    "title": "Golden Edge",
    "url": "http://181.224.200.5:2277/play/a0bd/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "GoldenJade.hk",
-   "feed": "SD",
-   "title": "Golden Jade",
-   "url": "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -89530,18 +88266,6 @@
    "referrer": null
   },
   {
-   "channel": "HallmarkMoviesMore.us",
-   "feed": "SD",
-   "title": "Hallmark Movies & More",
-   "url": "https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "HallmarkMystery.us",
    "feed": "East",
    "title": "Hallmark Mystery",
@@ -90096,44 +88820,12 @@
    "referrer": null
   },
   {
-   "channel": "HBO2.ro",
-   "feed": "SD",
-   "title": "HBO 2",
-   "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "HBO2LatinAmerica.us",
    "feed": "HD",
    "title": "HBO 2 Latin America HD",
    "url": "http://45.171.64.30:6060/play/a00i/index.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBO2LatinAmerica.us",
-   "feed": "HD",
-   "title": "HBO 2 Latin America HD",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/Bantel_new/hbo2/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
-   "referrer": null
-  },
-  {
-   "channel": "HBO2LatinAmerica.us",
-   "feed": "HD",
-   "title": "HBO 2 Latin America HD",
-   "url": "http://15.204.246.24:8080/HBO2HD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -90168,73 +88860,11 @@
    "referrer": null
   },
   {
-   "channel": "HBO3.ro",
-   "feed": "SD",
-   "title": "HBO 3",
-   "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "HBO.cz",
    "feed": "SD",
    "title": "HBO",
    "url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBO.ro",
-   "feed": "SD",
-   "title": "HBO",
-   "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBO.us",
-   "feed": "East",
-   "title": "HBO",
-   "url": "http://tvsen7.aynascope.net/hbo/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBOAsia.sg",
-   "feed": "SD",
-   "title": "HBO Asia SD",
-   "url": "http://103.148.210.190:8000/play/a0s8/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBOAsia.sg",
-   "feed": "SD",
-   "title": "HBO Asia SD",
-   "url": "https://tinyurl.com/yn3d3rmd",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBOAsia.sg",
-   "feed": "Taiwan",
-   "title": "HBO Asia Taiwan",
-   "url": "http://125.227.210.55:1003/VideoInput/play.ts",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -90270,38 +88900,6 @@
    "referrer": null
   },
   {
-   "channel": "HBOFamilyLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Family Latin America",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Family/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "HBOFamilyLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Family Latin America",
-   "url": "http://15.204.246.24:8080/HBOFamilyHD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBOHits.us",
-   "feed": "East",
-   "title": "HBO Hits",
-   "url": "http://tvsen7.aynascope.net/hbo2/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "HBOLatinAmerica.us",
    "feed": "HD",
    "title": "HBO Latin America",
@@ -90322,60 +88920,6 @@
    "referrer": null
   },
   {
-   "channel": "HBOLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Latin America",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO/chunks.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "HBOLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Latin America",
-   "url": "http://15.204.246.24:8080/HBOHD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBOMundiLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Mundi Latin America",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
-   "referrer": null
-  },
-  {
-   "channel": "HBOPlusLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO+ Latin America",
-   "url": "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBOPlusLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO+ Latin America",
-   "url": "http://15.204.246.24:8080/HBOPlusHD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "HBOPlusLatinAmerica.us",
    "feed": "SD",
    "title": "HBO+ Latin America",
@@ -90389,32 +88933,10 @@
    "channel": "HBOPopLatinAmerica.us",
    "feed": "SD",
    "title": "HBO Pop Latin America",
-   "url": "http://15.204.246.24:8080/HBOPOPHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBOPopLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Pop Latin America",
    "url": "https://cdnbarinas.tvzamora.com/hbopop/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "HBOSignatureLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Signature Latin America",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
    "referrer": null
   },
   {
@@ -90434,28 +88956,6 @@
    "url": "http://181.78.61.202:8000/play/a02a",
    "quality": null,
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "HBOXtremeLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Xtreme Latin America",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Xtreme/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
-   "referrer": null
-  },
-  {
-   "channel": "HBOXtremeLatinAmerica.us",
-   "feed": "SD",
-   "title": "HBO Xtreme Latin America",
-   "url": "http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -97782,16 +96282,6 @@
    "referrer": null
   },
   {
-   "channel": "JalshaMovies.in",
-   "feed": "SD",
-   "title": "Jalsha Movies",
-   "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "JalwaTV.pk",
    "feed": "SD",
    "title": "Jalwa TV",
@@ -98576,16 +97066,6 @@
    "referrer": null
   },
   {
-   "channel": "JiangxiMovieChannel.cn",
-   "feed": "SD",
-   "title": "Jiangxi Movie Channel",
-   "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "JiangxiPublicAgricultureChannel.cn",
    "feed": "SD",
    "title": "Jiangxi Public & Agriculture Channel",
@@ -98750,16 +97230,6 @@
    "feed": "SD",
    "title": "Jilin Lifestyle Channel",
    "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "JilinMovieChannel.cn",
-   "feed": "SD",
-   "title": "Jilin Movie Channel",
-   "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -103932,16 +102402,6 @@
    "referrer": null
   },
   {
-   "channel": "KTVSport.kw",
-   "feed": "SD",
-   "title": "KTV Sport",
-   "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "KTVSportPlus.kw",
    "feed": "SD",
    "title": "KTV Sport Plus",
@@ -106333,16 +104793,6 @@
    "title": "Lietuvos Rytas TV",
    "url": "https://live.lietuvosryto.tv/live/hls/eteris.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Lifetime.us",
-   "feed": "East",
-   "title": "Lifetime",
-   "url": "https://tvsen7.aynascope.net/lifetime/index.m3u8",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -110667,16 +109117,6 @@
    "channel": "MaverickBlackCinema.us",
    "feed": "SD",
    "title": "Maverick Black Cinema",
-   "url": "https://aegis-cloudfront-1.tubi.video/55607a73-d5bd-4a09-979e-5933354469ee/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MaverickBlackCinema.us",
-   "feed": "SD",
-   "title": "Maverick Black Cinema",
    "url": "https://wurlmaverickentertainment.global.transmit.live/hls/699df6f877454f2624d7653d/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -110813,16 +109253,6 @@
    "quality": null,
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MaxSport4.bg",
-   "feed": "SD",
-   "title": "Max Sport 4",
-   "url": "http://213.91.179.28:8000/play/a05n",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
    "referrer": null
   },
   {
@@ -112242,36 +110672,6 @@
    "referrer": null
   },
   {
-   "channel": "MeiAhMovieChannel.hk",
-   "feed": "SD",
-   "title": "Mei Ah Movie Channel",
-   "url": "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MeiAhMovieChannel.hk",
-   "feed": "SD",
-   "title": "Mei Ah Movie Channel",
-   "url": "http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MeiAhMovieChannel.hk",
-   "feed": "SD",
-   "title": "Mei Ah Movie Channel",
-   "url": "http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "MeiAlaiTV.in",
    "feed": "SD",
    "title": "Mei Alai TV",
@@ -112923,16 +111323,6 @@
    "quality": "576p",
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "MHOneMovies.in",
-   "feed": "SD",
-   "title": "MH One Movies",
-   "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
    "referrer": null
   },
   {
@@ -115590,26 +113980,6 @@
    "referrer": null
   },
   {
-   "channel": "Movies.us",
-   "feed": "SD",
-   "title": "Movies!",
-   "url": "https://bozztv.com/dvrfl03/hdirect/hdirect-ovair1-movies!/index.m3u8",
-   "quality": "480p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MoviesAction.sa",
-   "feed": "SD",
-   "title": "Movies Action",
-   "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "MovieSmartTurk.tr",
    "feed": "SD",
    "title": "MovieSmart Turk",
@@ -115728,36 +114098,6 @@
    "feed": "WFXT",
    "title": "WFXT-DT2",
    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MovieStar.bg",
-   "feed": "SD",
-   "title": "Movie Star",
-   "url": "https://shift03.isp.bg/MovieStar/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "MovieStar.bg",
-   "feed": "SD",
-   "title": "Movie Star",
-   "url": "http://85.14.32.26:8800/udp/239.100.10.160:5000",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
-   "channel": "MoviesThriller.sa",
-   "feed": "SD",
-   "title": "Movies Thriller",
-   "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -118166,18 +116506,6 @@
    "referrer": null
   },
   {
-   "channel": "MyCinema.id",
-   "feed": "SD",
-   "title": "My Cinema",
-   "url": "https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
-   "referrer": "https://www.dens.tv/"
-  },
-  {
    "channel": "MyCinemaEurope.ch",
    "feed": "SD",
    "title": "My Cinema Europe",
@@ -118186,18 +116514,6 @@
    "labels": [],
    "user_agent": null,
    "referrer": null
-  },
-  {
-   "channel": "MyCinemaEurope.ch",
-   "feed": "SD",
-   "title": "My Cinema Europe",
-   "url": "https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8",
-   "quality": null,
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
-   "referrer": "https://www.dens.tv/"
   },
   {
    "channel": "MyDestinationTV.us",
@@ -118402,18 +116718,6 @@
    "url": "https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "MyTimeMovieNetwork.uk",
-   "feed": "SD",
-   "title": "MyTime Movie Network",
-   "url": "https://appletree-mytimeuk-samsung.amagi.tv/playlist.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -122907,16 +121211,6 @@
    "title": "Nexo TV",
    "url": "https://vs20.live.opencaster.com/nexotv_7576198a/index.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "NextHD.py",
-   "feed": "SD",
-   "title": "Next HD",
-   "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
-   "quality": "480p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -128194,16 +126488,6 @@
    "referrer": null
   },
   {
-   "channel": "ONCine.vn",
-   "feed": "SD",
-   "title": "ON Cine",
-   "url": "https://freem3u.xyz/api/live/play.m3u8?vid=176",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "ONDADIGITAL.pe",
    "feed": "SD",
    "title": "ONDA DIGITAL",
@@ -129450,16 +127734,6 @@
    "feed": "SD",
    "title": "ОСН",
    "url": "http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "OSNMoviesAction.ae",
-   "feed": "SD",
-   "title": "OSN Movies Action",
-   "url": "http://116.90.120.151:8000/play/a0ax/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -132016,16 +130290,6 @@
    "feed": "SD",
    "title": "Persiana Cinema",
    "url": "https://cinehls.persiana.live/hls/stream.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "PersianaCinema.fr",
-   "feed": "SD",
-   "title": "Persiana Cinema",
-   "url": "https://todayhls.wns.live/hls/stream.m3u8",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -136734,16 +134998,6 @@
    "referrer": null
   },
   {
-   "channel": "PocketFilms.in",
-   "feed": "SD",
-   "title": "Pocket Films",
-   "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "pocketwatch.us",
    "feed": "SD",
    "title": "pocket.watch Game On",
@@ -137066,16 +135320,6 @@
    "referrer": null
   },
   {
-   "channel": "PolsatFilm.pl",
-   "feed": "HD",
-   "title": "Polsat Film HD",
-   "url": "http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "PolsatGames.pl",
    "feed": "HD",
    "title": "Polsat Games HD",
@@ -137231,26 +135475,6 @@
    "title": "Polsat Seriale",
    "url": "http://57.128.210.196:8080/196/index.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "PolsatSportPremium1.pl",
-   "feed": "SD",
-   "title": "Polsat Sport Premium 1",
-   "url": "http://46.149.222.219:18002/polsatsportpremium1",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "PolsatSportPremium2.pl",
-   "feed": "SD",
-   "title": "Polsat Sport Premium 2",
-   "url": "http://46.149.222.219:18002/polsatsportpremium2",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -138745,16 +136969,6 @@
    "quality": "720p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ProCinema.ro",
-   "feed": "SD",
-   "title": "Pro Cinema",
-   "url": "https://dokagents.site/live/procinema/mono.m3u8",
-   "quality": "576i",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -158241,16 +156455,6 @@
    "channel": "ShubhCinemaTV.in",
    "feed": "SD",
    "title": "Shubh Cinema TV",
-   "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ShubhCinemaTV.in",
-   "feed": "SD",
-   "title": "Shubh Cinema TV",
    "url": "https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8",
    "quality": "576p",
    "labels": [],
@@ -159091,66 +157295,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SkyCinemaAction.it",
-   "feed": "SD",
-   "title": "Sky Cinema Action",
-   "url": "http://109.169.87.42:8080/stream/26/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "SkyCinemaCollection.it",
-   "feed": "SD",
-   "title": "Sky Cinema Collection",
-   "url": "http://109.169.87.42:8080/stream/18/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "SkyCinemaDue.it",
-   "feed": "SD",
-   "title": "Sky Cinema Due",
-   "url": "http://109.169.87.42:8080/stream/10/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "SkyCinemaFamily.it",
-   "feed": "SD",
-   "title": "Sky Cinema Family",
-   "url": "http://109.169.87.42:8080/stream/22/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "SkyCinemaSuspense.it",
-   "feed": "SD",
-   "title": "Sky Cinema Suspense",
-   "url": "http://109.169.87.42:8080/stream/30/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "SkyCinemaUno.it",
-   "feed": "SD",
-   "title": "Sky Cinema Uno",
-   "url": "http://109.169.87.42:8080/stream/2/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -160282,16 +158426,6 @@
    "referrer": null
   },
   {
-   "channel": "SonyAath.in",
-   "feed": "SD",
-   "title": "Sony Aath",
-   "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "SonyChannel.ar",
    "feed": "SD",
    "title": "Sony Channel",
@@ -160325,30 +158459,10 @@
    "channel": "SonyChannelAndes.us",
    "feed": "SD",
    "title": "Sony Channel Andes",
-   "url": "http://15.204.246.24:8080/SonyHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SonyChannelAndes.us",
-   "feed": "SD",
-   "title": "Sony Channel Andes",
    "url": "http://190.93.224.42/SONY-CHANNEL/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SonyChannelAndes.us",
-   "feed": "SD",
-   "title": "Sony Channel Andes",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -160385,16 +158499,6 @@
    "channel": "SonyMovies.br",
    "feed": "SD",
    "title": "Sony Movies",
-   "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SonyMovies.br",
-   "feed": "SD",
-   "title": "Sony Movies",
    "url": "http://170.83.16.50/SONY_MOVIES/index.m3u8",
    "quality": "720p",
    "labels": [],
@@ -160406,26 +158510,6 @@
    "feed": "SD",
    "title": "Sony Movies",
    "url": "https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SonyMoviesLatinAmerica.us",
-   "feed": "SD",
-   "title": "Sony Movies Latin America",
-   "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SonyMoviesLatinAmerica.us",
-   "feed": "SD",
-   "title": "Sony Movies Latin America",
-   "url": "https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8",
    "quality": "720p",
    "labels": [],
    "user_agent": null,
@@ -161241,16 +159325,6 @@
    "channel": "SpaceTV.az",
    "feed": "SD",
    "title": "Space TV",
-   "url": "https://az.tvstream.az/hls/stream8/stream.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-   "referrer": "https://tvstream.az/"
-  },
-  {
-   "channel": "SpaceTV.az",
-   "feed": "SD",
-   "title": "Space TV",
    "url": "https://operativmm.az/tvs/space/stream8/index.m3u8",
    "quality": null,
    "labels": [],
@@ -161606,16 +159680,6 @@
    "feed": "SD",
    "title": ":Šport",
    "url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Sport.uz",
-   "feed": "SD",
-   "title": "Sport",
-   "url": "https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -162166,36 +160230,6 @@
    "referrer": null
   },
   {
-   "channel": "StarChannel.co",
-   "feed": "SD",
-   "title": "Star Channel",
-   "url": "http://190.61.47.54:8000/play/a035/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "STARChannel.fi",
-   "feed": "SD",
-   "title": "STAR Channel",
-   "url": "https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
-   "referrer": null
-  },
-  {
-   "channel": "STARChannel.fi",
-   "feed": "SD",
-   "title": "STAR Channel (Finland)",
-   "url": "https://live-fi.tvkaista.net/star-channel/live.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "StarChannel.gr",
    "feed": "SD",
    "title": "STAR HD",
@@ -162203,26 +160237,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "StarChannel.pt",
-   "feed": "SD",
-   "title": "Star Channel",
-   "url": "http://znty.dyndns.org:5010/hls/fox.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "StarChannel.si",
-   "feed": "SD",
-   "title": "Star Channel",
-   "url": "http://92.36.202.5:10001/play/a01s",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
    "referrer": null
   },
   {
@@ -162243,26 +160257,6 @@
    "quality": "720p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "StarChannelLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "Star Channel Latin America",
-   "url": "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "StarChannelLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "Star Channel Latin America",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/StarChannel.stream/playlist.m3u8",
-   "quality": "1080i",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
    "referrer": null
   },
   {
@@ -162291,16 +160285,6 @@
    "title": "Star Channel Latin America South",
    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8",
    "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "StarCinema.ru",
-   "feed": "SD",
-   "title": "Star Cinema",
-   "url": "http://s7.merlive.am/starsinema/index.m3u8",
-   "quality": "576p",
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -162396,26 +160380,6 @@
    "referrer": null
   },
   {
-   "channel": "StarLife.pt",
-   "feed": "SD",
-   "title": "Star Life",
-   "url": "http://znty.dyndns.org:5010/hls/foxlife.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "StarLife.si",
-   "feed": "SD",
-   "title": "Star Life",
-   "url": "http://92.36.202.5:10001/play/a02n",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
    "channel": "StarMaa.in",
    "feed": "HD",
    "title": "Star Maa HD",
@@ -162433,26 +160397,6 @@
    "quality": "720p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "StarMovies.pt",
-   "feed": "SD",
-   "title": "Star Movies",
-   "url": "http://znty.dyndns.org:5010/hls/foxm.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "StarMovies.si",
-   "feed": "SD",
-   "title": "Star Movies",
-   "url": "http://92.36.202.5:10001/play/a01o",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
    "referrer": null
   },
   {
@@ -163816,16 +161760,6 @@
    "feed": "Colombia",
    "title": "Studio Universal Latin America Colombia",
    "url": "http://45.171.64.30:2000/play/a04o/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "StudioUniversalLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "Studio Universal Latin America",
-   "url": "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -165868,30 +163802,10 @@
    "referrer": null
   },
   {
-   "channel": "Syfy.fr",
-   "feed": "SD",
-   "title": "Syfy",
-   "url": "http://99.27.51.147:8080/SYFY/index.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-   "referrer": null
-  },
-  {
    "channel": "SYFY.us",
    "feed": "East",
    "title": "SYFY",
    "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "SYFY.us",
-   "feed": "East",
-   "title": "SYFY",
-   "url": "http://tvsen7.aynascope.net/syfy/index.m3u8",
    "quality": "720p",
    "labels": [],
    "user_agent": null,
@@ -165993,16 +163907,6 @@
    "title": "Szolnok TV",
    "url": "https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8",
    "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "T2Movies.ir",
-   "feed": "SD",
-   "title": "T2 Movies",
-   "url": "https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202",
-   "quality": null,
    "labels": [],
    "user_agent": null,
    "referrer": null
@@ -166996,30 +164900,6 @@
    "referrer": null
   },
   {
-   "channel": "TBS.us",
-   "feed": "East",
-   "title": "TBS",
-   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TBS.us",
-   "feed": "West",
-   "title": "TBS West",
-   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TBSTV.kr",
    "feed": "SD",
    "title": "TBS Seoul",
@@ -167036,30 +164916,6 @@
    "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
    "quality": "1080p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TCM.us",
-   "feed": "East",
-   "title": "TCM",
-   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TCM.us",
-   "feed": "West",
-   "title": "TCM West",
-   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -167088,16 +164944,6 @@
    "feed": "Panregional",
    "title": "TCM Latin America",
    "url": "https://cdnbarinas.tvzamora.com/tcm/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TCMLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "TCM Latin America",
-   "url": "https://tinyurl.com/COLtcm",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -171590,16 +169436,6 @@
    "referrer": null
   },
   {
-   "channel": "TheAsylum.us",
-   "feed": "US",
-   "title": "The Asylum",
-   "url": "https://d1i3g4v4xlfhad.cloudfront.net/The_Asylum.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TheBeverlyHillbillies.us",
    "feed": "CA",
    "title": "The Beverly Hillbillies",
@@ -174531,66 +172367,6 @@
   },
   {
    "channel": "TNT.ru",
-   "feed": "HD",
-   "title": "TNT HD",
-   "url": "http://45.153.24.78/TNT/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNT.ru",
-   "feed": "HD",
-   "title": "TNT HD",
-   "url": "http://s7.merlive.am/tnthd/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNT.ru",
-   "feed": "SD",
-   "title": "TNT",
-   "url": "http://31.148.5.241/kanal_19/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNT.ru",
-   "feed": "SD",
-   "title": "TNT",
-   "url": "http://176.118.197.101/THT/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNT.ru",
-   "feed": "SD",
-   "title": "TNT",
-   "url": "http://flussonic.linkintel.ru/tnt/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNT.ru",
-   "feed": "SD",
-   "title": "TNT SD",
-   "url": "http://stream.mcquack.net/135/index.m3u8",
-   "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNT.ru",
    "feed": "SD",
    "title": "TNT",
    "url": "https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8",
@@ -174642,52 +172418,6 @@
    "referrer": null
   },
   {
-   "channel": "TNT.us",
-   "feed": "East",
-   "title": "TNT",
-   "url": "http://212.5.144.156/tnt/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNT.us",
-   "feed": "East",
-   "title": "TNT",
-   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNT.us",
-   "feed": "West",
-   "title": "TNT West",
-   "url": "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNTInternational.ru",
-   "feed": "Europe",
-   "title": "TNT International",
-   "url": "http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:",
-   "quality": "480p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TNTInternational.ru",
    "feed": "SD",
    "title": "ТНТ International",
@@ -174695,28 +172425,6 @@
    "quality": "480p",
    "labels": [],
    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "TNTLatinAmerica.us",
-   "feed": "Argentina",
-   "title": "TNT Latin America Argentina",
-   "url": "http://45.134.141.161:2200/ARG/TNT/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNTLatinAmerica.us",
-   "feed": "Brazil",
-   "title": "TNT Latin America Brazil",
-   "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
    "referrer": null
   },
   {
@@ -174757,16 +172465,6 @@
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TNTLatinAmerica.us",
-   "feed": "South",
-   "title": "TNT Latin America South",
-   "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
    "referrer": null
   },
   {
@@ -176696,16 +174394,6 @@
    "feed": "SD",
    "title": "Trece",
    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
-   "quality": null,
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "Trece.py",
-   "feed": "SD",
-   "title": "Trece",
-   "url": "https://tv.mitvparaguay.com/hls?id=trece&type=hls",
    "quality": null,
    "labels": [],
    "user_agent": null,
@@ -180676,18 +178364,6 @@
    "feed": "SD",
    "title": "TVCARiB",
    "url": "https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8",
-   "quality": "720p",
-   "labels": [
-    "Not 24/7"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "TVCARiBCinema.sx",
-   "feed": "SD",
-   "title": "TVCARiB Cinema",
-   "url": "https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8",
    "quality": "720p",
    "labels": [
     "Not 24/7"
@@ -185412,16 +183088,6 @@
    "referrer": null
   },
   {
-   "channel": "TVSFilmNoirNetwork.us",
-   "feed": "SD",
-   "title": "TVS Film Noir Network",
-   "url": "https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8",
-   "quality": "720p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "TVSFlashbackNetwork.us",
    "feed": "SD",
    "title": "TVS Flashback Network",
@@ -187758,26 +185424,6 @@
    "referrer": null
   },
   {
-   "channel": "UniversalComedy.us",
-   "feed": "SD",
-   "title": "Universal Comedy",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
-   "channel": "UniversalCrime.us",
-   "feed": "East",
-   "title": "Universal Crime",
-   "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
    "channel": "UniversalCrime.us",
    "feed": "East",
    "title": "Universal Crime",
@@ -187811,16 +185457,6 @@
    "channel": "UniversalTVLatinAmerica.us",
    "feed": "Panregional",
    "title": "Universal TV Latin America",
-   "url": "http://15.204.246.24:8080/UniversalHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "UniversalTVLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "Universal TV Latin America",
    "url": "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
    "quality": "1080p",
    "labels": [],
@@ -187832,16 +185468,6 @@
    "feed": "Panregional",
    "title": "Universal TV Latin America",
    "url": "https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "UniversalTVLatinAmerica.us",
-   "feed": "Panregional",
-   "title": "Universal TV Latin America",
-   "url": "http://38.250.174.39:8199/play/a01f/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -189376,26 +187002,6 @@
    "referrer": null
   },
   {
-   "channel": "VelvetEuropeanMovies.ru",
-   "feed": "HD",
-   "title": "Velvet. European Movies",
-   "url": "https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "VelvetGoldenCollection.ru",
-   "feed": "HD",
-   "title": "Velvet. Golden Collection",
-   "url": "https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
    "channel": "VelvetMentovskiyeSerialy.ru",
    "feed": "HD",
    "title": "Velvet. Mentovskiye Serialy",
@@ -190664,16 +188270,6 @@
    "feed": "HD",
    "title": "viju+ Planet HD",
    "url": "http://stream.mcquack.net/240/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "vijuPlusPremiere.ru",
-   "feed": "HD",
-   "title": "viju+ Premiere HD",
-   "url": "http://stream.mcquack.net/202/index.m3u8",
    "quality": "1080p",
    "labels": [],
    "user_agent": null,
@@ -192633,28 +190229,6 @@
   },
   {
    "channel": "WarnerChannel.us",
-   "feed": "Colombia",
-   "title": "Warner Channel Colombia",
-   "url": "https://tinyurl.com/COLwarnerchannel",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "WarnerChannel.us",
-   "feed": "Mexico",
-   "title": "Warner Channel Mexico",
-   "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "WarnerChannel.us",
    "feed": "Panregional",
    "title": "Warner Channel",
    "url": "http://181.78.197.59:8000/play/a07s/index.m3u8",
@@ -193398,18 +190972,6 @@
    "url": "https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8",
    "quality": "720p",
    "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "wedotvMovies.ch",
-   "feed": "UK",
-   "title": "wedotv Movies",
-   "url": "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8",
-   "quality": "1080p",
-   "labels": [
-    "Geo-blocked"
-   ],
    "user_agent": null,
    "referrer": null
   },
@@ -195676,16 +193238,6 @@
    "referrer": null
   },
   {
-   "channel": "YesMoviesAction.il",
-   "feed": "SD",
-   "title": "Yes Movies Action",
-   "url": "http://stream.mcquack.net/380/index.m3u8",
-   "quality": "1080p",
-   "labels": [],
-   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
-   "referrer": null
-  },
-  {
    "channel": "YesNetwork.us",
    "feed": "SD",
    "title": "Yes Network",
@@ -196861,16 +194413,6 @@
    "title": "Zee Business",
    "url": "https://dwby15d04agvq.cloudfront.net/index_1.m3u8",
    "quality": "576p",
-   "labels": [],
-   "user_agent": null,
-   "referrer": null
-  },
-  {
-   "channel": "ZeeCineClassic.in",
-   "feed": "SD",
-   "title": "Zee Cine Classic",
-   "url": "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8",
-   "quality": "1080p",
    "labels": [],
    "user_agent": null,
    "referrer": null

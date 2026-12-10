@@ -206,3 +206,47 @@ https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
 https://edge.essastream.com/xtratv/index.m3u8
 #EXTINF:-1 tvg-id="Encuentro.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Encuentro [respaldo 2]
 http://190.128.214.97:64333/play/a014/index.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Movies",Cinecanal (1080p)
+http://15.204.246.24:8080/CinecanalHD/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports",ESPN 2 Latin America Colombia (1080p)
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Entertainment",FX Latin America (1080p)
+http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:-1 tvg-id="StarChannel.co@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Movies;Series",Star Channel (Colombia) (1080p)
+http://190.61.47.54:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/cine_friki_latino_resized.png",710 Cinefriki Latino
+https://amg00711-zylo-amg00711c13-lg-mx-8935.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinefrikilatino-lgmx/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/670ed8dfc7626f000884c3a8/logoAlt.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png",726 Pluto TV Cine Estelar
+https://jmp2.uk/plu-670ed8dfc7626f000884c3a8.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/670edb8149c4060008e3aec8/logo.png?w=380&h=110&trim=auto&trim-sd=10&trim-md=0&fit=clip&fm=png",727 Pluto TV Cine Acción
+https://jmp2.uk/plu-670edb8149c4060008e3aec8.m3u8
+#EXTINF:-1 tvg-id="cines-verdi" tvg-name="Cines Verdi" tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/04082023_logo_verdi_tv_fila_canales_1920x1080.jpg" group-title="Runtime", Cines Verdi
+https://daiconnect.com/live/hls/tvup/rt-cv/.m3u8?DAdID={{DEVICE_ID}}&USrGDPRC={{CONSENT}}
+#EXTINF:-1 tvg-id="RTVE_SomosCine.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="Películas",[ES] Somos Cine (RTVE)
+https://ztnr.rtve.es/ztnr/6909845.m3u8
+#EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-logo="" group-title="Películas",[MX] Golden Edge
+http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
+#EXTINF:-1 tvg-id="NextHD.py" tvg-logo="" group-title="Películas",[PY] Next HD
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
+#EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-logo="" group-title="Series",[AR] Europa Europa
+http://38.252.238.18:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="Esport3.es" tvg-logo="" group-title="Deportes",[ES] Esport3
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 tvg-id="RTVE_SomosCine.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="Respaldos manuales",[ES] Somos Cine (RTVE) [respaldo 2]
+https://rtvelivestream.rtve.es/eventual/gofast/playm6_main.m3u8
+#EXTINF:-1 tvg-id="CineLatino.mx" tvg-logo="" group-title="Respaldos manuales",[MX] CineLatino [respaldo 2]
+http://200.115.120.1:8000/play/ca129/index.m3u8
+#EXTINF:-1 tvg-id="CineLatino.mx" tvg-logo="" group-title="Respaldos manuales",[MX] CineLatino [respaldo 3]
+http://206.135.11.174:8010/play/a0lq/index.m3u8
+#EXTINF:-1 tvg-id="Golden.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Golden [respaldo 2]
+http://38.19.41.46:8081/MTV/index.m3u8
+#EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-logo="" group-title="Respaldos manuales",[MX] Golden Edge [respaldo 2]
+http://38.19.41.46:8081/GOLDENEDGE/index.m3u8
+#EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-logo="" group-title="Respaldos manuales",[AR] Europa Europa [respaldo 2]
+http://45.228.234.9:8000/play/a06z/index.m3u8
+#EXTINF:-1 tvg-id="Esport3.es" tvg-logo="" group-title="Respaldos manuales",[ES] Esport3 [respaldo 2]
+https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8
+#EXTINF:-1 tvg-id="13.TV" tvg-logo="https://graph.facebook.com/TRECEtves/picture?width=200&height=200" group-title="Respaldos manuales",[PY] TRECE [respaldo 6]
+https://tv.mitvparaguay.com/hls?id=trece&type=hls
