@@ -136,6 +136,11 @@ def main():
     urls = [l.strip() for l in (ROOT / "sources.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
     m3u, js, epg_m, epg_j = [], [], [], []
     seen_m, seen_j = set(), set()
+    # excluidos.txt (lo escribe limpiar_canales.py): URLs que NO deben volver a entrar en la fusión
+    ex = ROOT / "excluidos.txt"
+    excluidos = set(ex.read_text(encoding="utf-8").split()) if ex.exists() else set()
+    if excluidos:
+        print(f"Excluidos: {len(excluidos)} URLs")
     queue = [(u, 0) for u in urls]
     visited = set()
     while queue:
@@ -153,7 +158,7 @@ def main():
                 epg_j += e
                 for st in chs:
                     k = st_url(st)
-                    if k and k not in seen_j:
+                    if k and k not in seen_j and k not in excluidos:
                         seen_j.add(k); js.append(st)
                 print(f"   JSON: {len(chs)} canales, {len(links)} enlaces a otras listas")
                 if depth < 2:
@@ -163,7 +168,7 @@ def main():
                 epg_m += e
                 for en in ents:
                     k = en[-1]
-                    if k not in seen_m:
+                    if k not in seen_m and k not in excluidos:
                         seen_m.add(k); m3u.append(en)
                 print(f"   M3U: {len(ents)} canales")
         except Exception as ex:
