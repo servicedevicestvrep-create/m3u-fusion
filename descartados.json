@@ -1,0 +1,22 @@
+[
+  {
+    "channel": "ElPitucoTV.do",
+    "feed": "HD",
+    "title": "El Pituco TV",
+    "url": "https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8",
+    "quality": "720p",
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  },
+  {
+    "channel": "NeoTV.ar",
+    "feed": "SD",
+    "title": "Neo TV",
+    "url": "https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8",
+    "quality": null,
+    "labels": [],
+    "user_agent": null,
+    "referrer": null
+  }
+]

@@ -1,0 +1,4 @@
+#EXTINF:-1 tvg-id="NeoTV.ar" tvg-logo="" group-title="Entretenimiento",[AR] Neo TV
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+#EXTINF:-1 tvg-id="ElPitucoTV.do" tvg-logo="" group-title="General",[DO] El Pituco TV
+https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8
