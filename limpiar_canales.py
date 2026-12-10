@@ -14,7 +14,9 @@ import json
 import os
 import sys
 
-CONF, M3U, JSN = 'confirmados.txt', 'canales.m3u', 'canales.json'
+# Acepta el archivo con cualquiera de los dos nombres (el de la app se llama confirmados_fusion.txt)
+CONFS = ['confirmados.txt', 'confirmados_fusion.txt']
+M3U, JSN = 'canales.m3u', 'canales.json'
 
 
 def leer(path):
@@ -77,10 +79,13 @@ def limpiar_json(nodo, conf, borradas, descartado):
 
 
 def main():
-    if not os.path.exists(CONF):
-        print('No hay confirmados.txt: nada que hacer.')
+    presentes = [c for c in CONFS if os.path.exists(c)]
+    if not presentes:
+        print('No hay confirmados.txt ni confirmados_fusion.txt: nada que hacer.')
         return 0
-    conf = {l.strip() for l in leer(CONF).splitlines() if l.strip() and not l.startswith('#')}
+    conf = set()
+    for c in presentes:
+        conf |= {l.strip() for l in leer(c).splitlines() if l.strip() and not l.startswith('#')}
     print(f'URLs a eliminar: {len(conf)}')
     borradas = set()
 
@@ -121,7 +126,8 @@ def main():
         previas = set(leer('excluidos.txt').split()) if os.path.exists('excluidos.txt') else set()
         with open('excluidos.txt', 'w', encoding='utf-8', newline='\n') as f:
             f.write('\n'.join(sorted(previas | conf)) + '\n')
-    os.remove(CONF)  # para no repetir la limpieza
+    for c in presentes:
+        os.remove(c)  # para no repetir la limpieza
     return 0
 
 
